@@ -163,3 +163,13 @@ wording is read and accepted.
   - `asyncapi/parser-js` (50% merge, TypeScript, clean `CONTRIBUTING.md`)
   - `openwisp/openwisp-controller` (59% merge, Python, `AGENTS.md` project guide)
   - `apache/dolphinscheduler` (53% merge, Java, `AGENTS.md` project guide)
+
+## Gate notes (2026-12-02)
+
+- `kornia/kornia`: some issues are marked "reserved for a maintainer implementation; outside PRs will be closed" (e.g. #6791).
+  Treat such an issue as blocked. Read the issue body before picking any kornia issue.
+- `soxoj/maigret`: the maintainer pings a contributor on his own bug issues, and the contributors claim them quickly
+  (#3546 and #3547 were both taken within a day). Check the comments and the cross-referenced PRs first.
+- `OWASP/owasp-mastg` was renamed to `OWASP/mastg` (API 301). Update `repos.allow` in the config.
+- The open-PR/claim check should read issue comments plus the timeline, because on `openwisp-controller` a maintainer's
+  own "I have a fix" comment is the blocker (#1424), not an assignee field.
