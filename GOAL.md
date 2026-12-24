@@ -17,6 +17,8 @@ oss-scout autopilot runs 24/7 solely on GitHub Actions, autonomously contributin
 - Main risk: gh OAuth token as write secret is broader than public_repo PAT; account spam-flagging if volume/q gates slip; cron+chain double-dispatch mitigated by concurrency group.
 ## Current state
 - 2026-12-25 recon verified: real repo sarthakdev143/oss-scout (public), main e7a355c; local baeb69a 3 behind; old remote sarthakdev143-lite 404 (account gone); secrets list empty; daily-ops never ran on real repo.
+- 2026-12-25 commit 3108f56 pushed; secrets provisioned (3, pipe-only). Smoke run 51679046811 SUCCESS (chain off, 3-min window): Credentials/model-verify/Doctor/window/assert/summary/showcase all green.
+- Fresh reviewer verdict NOT YET; 3 majors being fixed: (1) chain hot-loop guard !failure() + authoritative ledger count [done modulo commit], (2) gate-selftest fixture PR doomscroller#1 created + workflow repointed [done modulo CI proof], (3) showcase snapshot ops/predecessor-prs.json + write guard + MERGED-PRS.md restored to 7 PRs [done modulo commit+CI proof].
 ## Next 3 tasks
 - [ ] Account migration + 24/7 scheduling edits
 - [ ] Provision secrets (pipe-only) + push

@@ -172,24 +172,35 @@ jobs:
           echo "window OK: cycles=$cycles quota_met=$quota"
 
       - name: Chain next run (24/7 continuity)
-        if: ${{ !cancelled() && (github.event_name == 'schedule' || inputs.chain) }}
+        # !failure(): a persistent early-step failure must NOT self-restart in a hot loop;
+        # failures are left to the 4-hourly cron (and alarms), the chain only continues health.
+        if: ${{ !cancelled() && !failure() && (github.event_name == 'schedule' || inputs.chain) }}
         env:
           GH_TOKEN: ${{ secrets.OSS_SCOUT_WRITE_TOKEN }}
           MAX_SUBMITS: ${{ github.event_name == 'workflow_dispatch' && inputs.max_submits || '10' }}
+          RUN_MINUTES_IN: ${{ github.event_name == 'workflow_dispatch' && inputs.run_minutes || '210' }}
         run: |
           set -uo pipefail
-          # Daily quota is the ledger count on today's ops branch (checked out by the cycle).
-          # If it is met, do not chain: the 4-hourly cron restarts tomorrow's chain. A PAT
-          # dispatch (unlike GITHUB_TOKEN) does start a new run.
-          f="docs/daily/SUBMITTED-$(date -u +%F).md"
+          # Daily quota is the ledger line count on today's ops branch. Count from the pushed
+          # branch (authoritative), not the working tree: a failed cycle-end push or a stray
+          # checkout must not undercount and overshoot the daily cap. A PAT dispatch (unlike
+          # GITHUB_TOKEN) does start a new run. If quota is met, do not chain: the cron
+          # backstop restarts the chain against the next UTC day's ledger.
+          BR="dev/vps-$(date -u +%F)"
+          F="docs/daily/SUBMITTED-$(date -u +%F).md"
           n=0
-          [ -f "$f" ] && n=$(grep -c . "$f" || true)
+          git fetch -q origin "$BR" 2>/dev/null || true
+          if git show "origin/$BR:$F" >/dev/null 2>&1; then
+            n=$(git show "origin/$BR:$F" | grep -c . || true)
+          elif [ -f "$F" ]; then
+            n=$(grep -c . "$F" || true)
+          fi
           if [ "${n:-0}" -ge "${MAX_SUBMITS:-10}" ]; then
             echo "daily quota met ($n/$MAX_SUBMITS); cron backstop restarts the chain"
             exit 0
           fi
           gh workflow run daily-ops.yml --ref main \
-            -f run_minutes=210 -f max_submits=10 -f chain=true -f force_window=true \
+            -f run_minutes="${RUN_MINUTES_IN:-210}" -f max_submits="${MAX_SUBMITS:-10}" -f chain=true -f force_window=true \
           && echo "next run dispatched (ledger today: $n)" \
           || echo "::warning::chain dispatch failed; the 4-hourly cron backstop will restart"
         continue-on-error: true
@@ -255,4 +266,5 @@ jobs:
           git config user.email "sarthakdev143.official@gmail.com"
           git add MERGED-PRS.md
           git commit -m "docs: update MERGED-PRS.md showcase"
+          git pull --rebase origin main
           git push

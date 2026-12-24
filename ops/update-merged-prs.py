@@ -9,6 +9,9 @@ Usage:
 
 With the default author, merged PRs from the predecessor account `sarthakdev143-lite`
 are unioned in (deduplicated by URL) so earlier merged contributions stay showcased.
+The live author search for the predecessor no longer resolves, so its PRs come from the
+committed snapshot `ops/predecessor-prs.json`. A write guard refuses to publish a showcase
+that would drop URLs already in the committed file (a fetch outage must never erase history).
 """
 from __future__ import annotations
 
@@ -333,14 +336,31 @@ def main() -> int:
 
     prs = fetch_merged_prs(args.author, args.min_stars)
     if args.author == "sarthakdev143":
-        # Predecessor account: union its merged PRs so history survives the rename.
-        try:
-            seen = {p["url"] for p in prs}
-            prs += [p for p in fetch_merged_prs("sarthakdev143-lite", args.min_stars) if p["url"] not in seen]
-            prs.sort(key=lambda p: p.get("mergedAt") or "", reverse=True)
-        except Exception as exc:  # account gone/unsearchable: showcase still works without it
-            print(f"warning: predecessor-author fetch failed: {exc}")
+        # Predecessor account: union the committed snapshot so history survives the rename.
+        # (The live author search errors now; a failed fetch must never silently drop PRs.)
+        snap = Path("ops/predecessor-prs.json")
+        if snap.exists():
+            try:
+                snap_prs = json.loads(snap.read_text(encoding="utf-8")).get("prs") or []
+                seen = {p["url"] for p in prs}
+                prs += [p for p in snap_prs if p.get("url") and p["url"] not in seen]
+                prs.sort(key=lambda p: p.get("mergedAt") or "", reverse=True)
+            except Exception as exc:
+                print(f"warning: predecessor snapshot unreadable ({exc}); write guard still applies")
+        else:
+            print("warning: ops/predecessor-prs.json missing; predecessor PRs not unioned")
     out_path = Path(args.out)
+
+    # Write guard: never publish a showcase that drops PR URLs already in the committed file.
+    # A search/API outage returns an empty or partial set; publishing it would erase history
+    # (this actually happened once). Fail loudly instead — the next run retries.
+    if out_path.exists() and not args.force:
+        existing = existing_pr_urls(out_path)
+        new_urls = {p["url"] for p in prs}
+        dropped = existing - new_urls
+        if dropped:
+            print(f"error: refusing to write showcase; it would drop {len(dropped)} already-published PR(s): {sorted(dropped)[:5]}")
+            return 2
 
     if args.only_if_prs_changed and not args.force and out_path.exists():
         current_urls = {p["url"] for p in prs}

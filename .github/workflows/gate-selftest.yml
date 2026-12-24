@@ -4,6 +4,9 @@ name: gate-selftest
 # pin its behaviour against known cases, so an edit that makes it silently lenient fails here.
 #   known_good: a fix that genuinely works must be VERIFIED.
 #   known_bad : a command that passes with and without the fix must be rejected.
+# Fixture: sarthakdev143/doomscroller PR #1 adds opencv-python-headless to requirements.txt
+# (base master lacks it, so `import cv2` fails on base and passes with the PR). Keep it open;
+# if it is ever closed, open a replacement PR with the same shape and update both jobs.
 on:
   schedule:
     - cron: "0 6 * * 1"   # Mondays; catches rot in the verifier or in the repos it depends on
@@ -30,7 +33,7 @@ jobs:
           rc=0
           bash ops/verify-claim.sh \
             "sarthakdev143/doomscroller" \
-            "https://github.com/sarthakdev143/doomscroller/pull/17" \
+            "https://github.com/sarthakdev143/doomscroller/pull/1" \
             "requirements.txt" "master" \
             "python -m pip install -r requirements.txt && python -c 'import cv2'" || rc=$?
           if [ "$rc" -ne 0 ]; then echo "::error::gate rejected a known-good fix (exit $rc)"; exit 1; fi
@@ -54,7 +57,7 @@ jobs:
           rc=0
           bash ops/verify-claim.sh \
             "sarthakdev143/doomscroller" \
-            "https://github.com/sarthakdev143/doomscroller/pull/17" \
+            "https://github.com/sarthakdev143/doomscroller/pull/1" \
             "requirements.txt" "master" "true" || rc=$?
           if [ "$rc" -ne 1 ]; then echo "::error::gate did not reject an unprovable claim (exit $rc, wanted 1)"; exit 1; fi
           echo "SELFTEST known_bad OK"

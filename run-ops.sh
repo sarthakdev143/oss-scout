@@ -49,7 +49,7 @@ fi
 START_HOUR_UTC=${START_HOUR_UTC:-1}
 START_MIN_UTC=${START_MIN_UTC:-0}
 MAX_SUBMITS_PER_DAY=${MAX_SUBMITS_PER_DAY:-10}
-RUN_MINUTES=${RUN_MINUTES:-240}   # 4h/day CI window; exits early once daily quota is met
+RUN_MINUTES=${RUN_MINUTES:-210}   # per-window length; exits early once daily quota is met
 RUN_ONCE=${RUN_ONCE:-0}           # 1 = exit when the window ends or the quota is met (GitHub Actions)
 FORCE_WINDOW=${FORCE_WINDOW:-0}   # 1 = treat process start as the window start
 MODEL="${MODEL:-anthropic/claude-sonnet-5-5}"
