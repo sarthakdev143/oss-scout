@@ -5,7 +5,10 @@ Fetches merged pull requests authored by `--author` outside their own repos usin
 groups and ranks them for resume/portfolio presentation, and writes `MERGED-PRS.md`.
 
 Usage:
-  python3 ops/update-merged-prs.py [--author sarthakdev143-lite] [--out MERGED-PRS.md] [--only-if-prs-changed]
+  python3 ops/update-merged-prs.py [--author sarthakdev143] [--out MERGED-PRS.md] [--only-if-prs-changed]
+
+With the default author, merged PRs from the predecessor account `sarthakdev143-lite`
+are unioned in (deduplicated by URL) so earlier merged contributions stay showcased.
 """
 from __future__ import annotations
 
@@ -220,7 +223,7 @@ def render_markdown(author: str, prs: list[dict]) -> str:
     lines: list[str] = [
         "# Open Source Contributions — Merged PRs",
         "",
-        f"Curated showcase of merged external pull requests authored by [@{author}](https://github.com/{author}).",
+        f"Curated showcase of merged external pull requests authored by [@{author}](https://github.com/{author}) (earlier ones under the predecessor account @sarthakdev143-lite).",
         "",
         "## At a Glance",
         "",
@@ -321,7 +324,7 @@ def existing_pr_urls(path: Path) -> set[str]:
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--author", default="sarthakdev143-lite")
+    ap.add_argument("--author", default="sarthakdev143")
     ap.add_argument("--out", default="MERGED-PRS.md")
     ap.add_argument("--min-stars", type=int, default=10)
     ap.add_argument("--only-if-prs-changed", action="store_true")
@@ -329,6 +332,14 @@ def main() -> int:
     args = ap.parse_args()
 
     prs = fetch_merged_prs(args.author, args.min_stars)
+    if args.author == "sarthakdev143":
+        # Predecessor account: union its merged PRs so history survives the rename.
+        try:
+            seen = {p["url"] for p in prs}
+            prs += [p for p in fetch_merged_prs("sarthakdev143-lite", args.min_stars) if p["url"] not in seen]
+            prs.sort(key=lambda p: p.get("mergedAt") or "", reverse=True)
+        except Exception as exc:  # account gone/unsearchable: showcase still works without it
+            print(f"warning: predecessor-author fetch failed: {exc}")
     out_path = Path(args.out)
 
     if args.only_if_prs_changed and not args.force and out_path.exists():

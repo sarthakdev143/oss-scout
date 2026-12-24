@@ -245,7 +245,7 @@ def main() -> int:
     ap.add_argument("--gsoc-orgs", default="ops/gsoc-orgs.txt")
     ap.add_argument("--gsoc-min-stars", type=int, default=100)
     ap.add_argument("--gsoc-min-rate", type=int, default=35)
-    ap.add_argument("--gsoc-limit", type=int, default=40)
+    ap.add_argument("--gsoc-limit", type=int, default=80)
     ap.add_argument("--max-total", type=int, default=45)
     ap.add_argument("--min-rate", type=int, default=40, help="merge-rate floor for automatic inclusion")
     ap.add_argument("--min-supply", type=int, default=5, help="labeled-issue floor for automatic inclusion")

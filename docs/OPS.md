@@ -2,23 +2,30 @@
 
 The 8x VPS is gone. The contributor loop now runs on GitHub Actions, free for this public repo.
 
-## Schedule
+## Schedule (24/7)
 
-`.github/workflows/daily-ops.yml`
+`.github/workflows/daily-ops.yml` runs around the clock as `sarthakdev143`:
 
-- Cron `0 1 * * *` (01:00 UTC = 06:30 IST), plus manual dispatch.
-- `concurrency: oss-scout-daily` — never two runs at once.
+- **Self-chaining:** each run dispatches its own successor at the end (PAT-triggered
+  `workflow_dispatch`), unless the daily PR quota (10/day) is already met. GitHub caps jobs at
+  6h and cron is routinely delayed/dropped, so the chain — not cron — provides continuity.
+- Cron `7 */4 * * *` is the backstop: if a chain dispatch is ever lost, the next 4-hourly tick
+  restarts it. Plus manual dispatch (`chain=false` for short tests).
+- `concurrency: oss-scout-daily` — never two runs at once; a queued successor waits its turn.
 - `timeout-minutes: 340` — under the 6h job ceiling.
 - **A run opens its own window from when the job actually starts.** GitHub's scheduler is late in
   practice (observed 6.5h), so a wall-clock window would already be closed and the job would do
   nothing while reporting success. `RUN_ONCE=1` implies `FORCE_WINDOW=1`.
-- Window length 240 min by default; the loop exits early when the daily PR quota (4) is met.
+- Window length 210 min by default; the loop exits early when the daily PR quota (10) is met.
+  Quota met → no chain dispatch; the cron backstop restarts the chain next window (next UTC day's
+  ledger file resets the count). The 24/7 cadence raises *coverage* (more cycles, PR follow-ups
+  answered sooner), not the quality bar: cream-only gate, verify-claim audit and caps are unchanged.
 
 ## What one cycle does
 
 0. Read `docs/ORG-FEASIBILITY.md` (known per-repo gates) and, for a repo it has never contributed to,
    read that repo's AI policy first. A repo that forbids unsolicited autonomous-agent PRs is skipped.
-1. Check PR follow-ups first, then check issues already assigned to `sarthakdev143-lite` in allow-listed
+1. Check PR follow-ups first, then check issues already assigned to `sarthakdev143` in allow-listed
    repos (priority queue for assignment-gated repos). Otherwise pick an org by rotation (least recently
    submitted).
 2. Build a candidate pool: up to 100 open, unassigned issues per org carrying a target label (pinned OWASP/* repos may also include unlabeled open, unassigned maintainer-filed issues).
@@ -94,8 +101,8 @@ command that proves nothing (`true`) must be rejected. It runs weekly.
 ```bash
 gh run list --workflow=daily-ops.yml --limit 5
 gh run view <id> --log
-gh pr list --author sarthakdev143-lite --state all
-gh api "repos/sarthakdev143-lite/oss-scout/commits?sha=dev/vps-$(date -u +%F)&per_page=10"
+gh pr list --author sarthakdev143 --state all
+gh api "repos/sarthakdev143/oss-scout/commits?sha=dev/vps-$(date -u +%F)&per_page=10"
 ```
 
 ## Stop it
@@ -104,7 +111,8 @@ gh api "repos/sarthakdev143-lite/oss-scout/commits?sha=dev/vps-$(date -u +%F)&pe
 gh workflow disable daily-ops
 ```
 
-Per-run: cancel from the Actions tab. Nothing else is scheduled.
+Per-run: cancel from the Actions tab. To stop the 24/7 chain entirely, disable the workflow
+(`gh workflow disable daily-ops`) — chained dispatches cannot restart a disabled workflow.
 
 ## Limits worth remembering
 

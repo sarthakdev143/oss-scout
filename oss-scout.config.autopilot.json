@@ -78,7 +78,7 @@
   "caps": {
     "maxOpenPrsPerRepo": 1,
     "repoCooldownDays": 1,
-    "maxSubmittedPrsPerWeek": 28,
+    "maxSubmittedPrsPerWeek": 42,
     "maxPendingQueueItems": 10,
     "maxConcurrentTasks": 2
   },

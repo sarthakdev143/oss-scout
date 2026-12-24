@@ -43,7 +43,7 @@ human presence in their community.
 
 ## Intro message draft (edit before sending)
 
-> Hi — I'm Sarthak (GitHub: sarthakdev143-lite). I work mostly in Python and TypeScript with a focus on
+> Hi — I'm Sarthak (GitHub: sarthakdev143). I work mostly in Python and TypeScript with a focus on
 > application security, and I'd like to contribute to OWASP through GSoC.
 >
 > I've already landed a fix in OWASP-Hunting: the duplicate checker skipped any payload starting with

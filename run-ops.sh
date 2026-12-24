@@ -1,6 +1,7 @@
 #!/bin/bash
 # Autonomous daily contributor loop. Works on a VPS or in a GitHub Codespace.
-# Fixed start 01:00 UTC (06:30 IST). Up to 4 auto-submitted PRs/day, then sleep.
+# GitHub Actions mode (RUN_ONCE=1): chained back-to-back windows, 24/7; the daily ledger
+# quota (MAX_SUBMITS_PER_DAY) is the only stop. On a long-lived host it loops daily windows.
 set -u
 
 # ---- workspace + state (GitHub Actions, Codespace, or plain box) ----
@@ -47,7 +48,7 @@ fi
 # Overridable so one script serves a box, a codespace, and a single-run CI job.
 START_HOUR_UTC=${START_HOUR_UTC:-1}
 START_MIN_UTC=${START_MIN_UTC:-0}
-MAX_SUBMITS_PER_DAY=${MAX_SUBMITS_PER_DAY:-4}
+MAX_SUBMITS_PER_DAY=${MAX_SUBMITS_PER_DAY:-10}
 RUN_MINUTES=${RUN_MINUTES:-240}   # 4h/day CI window; exits early once daily quota is met
 RUN_ONCE=${RUN_ONCE:-0}           # 1 = exit when the window ends or the quota is met (GitHub Actions)
 FORCE_WINDOW=${FORCE_WINDOW:-0}   # 1 = treat process start as the window start
@@ -186,7 +187,7 @@ while true; do
     echo "    provable, the issue is ELIGIBLE."
     echo "s2b) ASSIGNMENT-GATED REPOS (no AI ban, no CLA - e.g. OWASP/Nest, OWASP/owasp-mastg, layer5io/layer5,"
     echo "     sugarlabs/musicblocks-v4): NEVER open an unassigned PR. Instead, if we have no open PR, no issue already"
-    echo "     assigned to sarthakdev143-lite, and no unanswered assignment request from us in that repo within 14 days:"
+    echo "     assigned to sarthakdev143, and no unanswered assignment request from us in that repo within 14 days:"
     echo "     pick ONE unblocked cream defect, inspect the code first to confirm we can genuinely fix and test it within"
     echo "     these limits, and post ONE concise gh issue comment summarizing the root cause / planned fix and politely"
     echo "     asking to be assigned. Cap at 4 new assignment requests per day across all repos (max 1 pending per repo)."
@@ -228,7 +229,7 @@ while true; do
     echo "8. FOLLOW-UP FIRST, before any new work: every cycle, check EVERY open PR you authored for new review activity since your last check. Read maintainer comments, reviews and requested changes, AND bot code-review comments (Copilot, CodeRabbit, Sourcery, etc.), including INLINE review comments, not just top-level ones. Bot code-review feedback that asks for a change ('blocking', 'changes requested', a concrete code suggestion) is ACTIONABLE: address it, never dismiss it as bot noise. Only skip genuinely non-actionable bots (CLA assistant, welcome/greeting bots, pure coverage or status summaries). A maintainer comment that raises a concern, even a question or a risk label, must be investigated and answered. The exact commands are in step 8b of this prompt."
     echo "8b. Address actionable feedback within 24h by updating the PR: push a fix commit to the SAME branch (never force-push, never rewrite history) and/or post a specific reply; re-run the relevant tests before pushing. The inline review comments where bot reviewers post are: gh api repos/OWNER/REPO/pulls/N/comments (top-level: issues/N/comments; reviews: pulls/N/reviews). Record each follow-up (PR, what was asked, what you changed or replied) in docs/daily/$TODAY.md; if a PR needs no action, say so briefly. Responsiveness is part of the quality bar."
     echo "8c. ASSIGNED ISSUES PRIORITY: after PR follow-ups and before general rotation, run"
-    echo "    gh search issues --assignee sarthakdev143-lite --state open --json repository,number,title,url"
+    echo "    gh search issues --assignee sarthakdev143 --state open --json repository,number,title,url"
     echo "    and filter to repos in repos.allow. If any allow-listed repo has an issue already assigned to us (with no"
     echo "    open PR from us in that repo yet and no s2 blocker), implement and submit that issue first (use git commit -s"
     echo "    if the repo requires DCO, e.g. layer5io/layer5)."

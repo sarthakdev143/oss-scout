@@ -64,7 +64,7 @@ jobs:
             echo "allow-list unchanged"
             exit 0
           fi
-          git config user.name "sarthakdev143-lite"
+          git config user.name "sarthakdev143"
           git config user.email "sarthakdev143.official@gmail.com"
           git add oss-scout.config.autopilot.json
           git commit -m "config: weekly repo-scout refresh of the allow-list"

@@ -39,7 +39,7 @@ A copy of all of that box state is on the laptop at
 - Steps:
   1. `actions/checkout` with `fetch-depth: 0`; then `ln -s "$GITHUB_WORKSPACE" "$HOME/oss-scout"`
      so `run-ops.sh` finds the repo at the path it expects.
-  2. Git identity for the daily commits: `sarthakdev143-lite` /
+  2. Git identity for the daily commits: `sarthakdev143` /
      `sarthakdev143.official@gmail.com`.
   3. `oven-sh/setup-bun`, then `bun install`.
   4. Install opencode **2.0.24** (pin the version the box ran) and log it in to OpenCode Go

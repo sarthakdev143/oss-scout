@@ -1,10 +1,12 @@
 name: daily-ops
 
-# One contributor window per day on a free public-repo runner: no quota to track and nothing to
-# start by hand. run-ops.sh runs in RUN_ONCE mode and exits when the window or the daily PR quota ends.
+# 24/7 autonomous contributor loop on free public-repo runners. GitHub caps any job at 6h and
+# cron is routinely delayed/dropped, so continuity comes from self-chaining: each run dispatches
+# its own successor (unless the daily PR quota is met) and this 4-hourly cron is the backstop
+# that restarts the chain if a dispatch is ever lost. run-ops.sh runs in RUN_ONCE mode.
 on:
   schedule:
-    - cron: "0 1 * * *"   # 01:00 UTC = 06:30 IST, same window the VPS used
+    - cron: "7 */4 * * *"   # backstop every 4h; the chain step below keeps windows back-to-back
   workflow_dispatch:
     inputs:
       force_window:
@@ -14,11 +16,15 @@ on:
       run_minutes:
         description: "Window length in minutes"
         type: string
-        default: "240"
+        default: "210"
       max_submits:
-        description: "Max PRs this run"
+        description: "Max PRs per UTC day (ledger quota; quality gates unchanged)"
         type: string
-        default: "4"
+        default: "10"
+      chain:
+        description: "Dispatch the next run when this one ends (24/7 continuity; manual tests set false)"
+        type: boolean
+        default: true
 
 concurrency:
   group: oss-scout-daily
@@ -39,7 +45,7 @@ jobs:
 
       - name: Git identity for daily commits
         run: |
-          git config user.name "sarthakdev143-lite"
+          git config user.name "sarthakdev143"
           git config user.email "sarthakdev143.official@gmail.com"
 
       - name: Bun
@@ -141,8 +147,8 @@ jobs:
         env:
           RUN_ONCE: "1"
           FORCE_WINDOW: ${{ github.event_name == 'workflow_dispatch' && '1' || '0' }}
-          RUN_MINUTES: ${{ github.event_name == 'workflow_dispatch' && inputs.run_minutes || '240' }}
-          MAX_SUBMITS_PER_DAY: ${{ github.event_name == 'workflow_dispatch' && inputs.max_submits || '4' }}
+          RUN_MINUTES: ${{ github.event_name == 'workflow_dispatch' && inputs.run_minutes || '210' }}
+          MAX_SUBMITS_PER_DAY: ${{ github.event_name == 'workflow_dispatch' && inputs.max_submits || '10' }}
           OSS_SCOUT_STATE_DIR: ${{ github.workspace }}/../.oss-scout
           VERIFIER_PATH: ${{ runner.temp }}/verify-claim.sh
         run: |
@@ -165,6 +171,29 @@ jobs:
           fi
           echo "window OK: cycles=$cycles quota_met=$quota"
 
+      - name: Chain next run (24/7 continuity)
+        if: ${{ !cancelled() && (github.event_name == 'schedule' || inputs.chain) }}
+        env:
+          GH_TOKEN: ${{ secrets.OSS_SCOUT_WRITE_TOKEN }}
+          MAX_SUBMITS: ${{ github.event_name == 'workflow_dispatch' && inputs.max_submits || '10' }}
+        run: |
+          set -uo pipefail
+          # Daily quota is the ledger count on today's ops branch (checked out by the cycle).
+          # If it is met, do not chain: the 4-hourly cron restarts tomorrow's chain. A PAT
+          # dispatch (unlike GITHUB_TOKEN) does start a new run.
+          f="docs/daily/SUBMITTED-$(date -u +%F).md"
+          n=0
+          [ -f "$f" ] && n=$(grep -c . "$f" || true)
+          if [ "${n:-0}" -ge "${MAX_SUBMITS:-10}" ]; then
+            echo "daily quota met ($n/$MAX_SUBMITS); cron backstop restarts the chain"
+            exit 0
+          fi
+          gh workflow run daily-ops.yml --ref main \
+            -f run_minutes=210 -f max_submits=10 -f chain=true -f force_window=true \
+          && echo "next run dispatched (ledger today: $n)" \
+          || echo "::warning::chain dispatch failed; the 4-hourly cron backstop will restart"
+        continue-on-error: true
+
       - name: Summary
         if: always()
         env:
@@ -181,7 +210,7 @@ jobs:
             echo
             echo "**Recent PRs by this account** (open / merged / closed):"
             echo '```'
-            gh pr list --author sarthakdev143-lite --state all --limit 25 \
+            gh pr list --author sarthakdev143 --state all --limit 25 \
               --json repository,number,state,title,createdAt \
               --template '{{range .}}{{.repository.name}}#{{.number}} {{.state}} {{.createdAt}} {{.title}}{{"\n"}}{{end}}' 2>/dev/null | head -25 || echo "(unavailable)"
             echo '```'
@@ -222,7 +251,7 @@ jobs:
             echo "MERGED-PRS.md unchanged"
             exit 0
           fi
-          git config user.name "sarthakdev143-lite"
+          git config user.name "sarthakdev143"
           git config user.email "sarthakdev143.official@gmail.com"
           git add MERGED-PRS.md
           git commit -m "docs: update MERGED-PRS.md showcase"

@@ -26,7 +26,7 @@ constraint you must plan around: **compute is metered**.
    ```
 
 2. **Add two Codespaces secrets** at <https://github.com/settings/codespaces> → *New secret*,
-   each granted to `sarthakdev143-lite/oss-scout`:
+   each granted to `sarthakdev143/oss-scout`:
 
    | Secret | What it is |
    |---|---|
@@ -60,8 +60,8 @@ Create a codespace just before 01:00 UTC. `postStartCommand` runs automatically 
 inside the window, starts the loop in tmux:
 
 ```bash
-gh codespace create -R sarthakdev143-lite/oss-scout -m basicLinux32gb --idle-timeout 240m
-gh codespace code -R sarthakdev143-lite/oss-scout --web   # or: gh codespace ssh
+gh codespace create -R sarthakdev143/oss-scout -m basicLinux32gb --idle-timeout 240m
+gh codespace code -R sarthakdev143/oss-scout --web   # or: gh codespace ssh
 ```
 
 In the codespace:
