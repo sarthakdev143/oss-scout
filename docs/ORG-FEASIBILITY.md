@@ -163,3 +163,22 @@ wording is read and accepted.
   - `asyncapi/parser-js` (50% merge, TypeScript, clean `CONTRIBUTING.md`)
   - `openwisp/openwisp-controller` (59% merge, Python, `AGENTS.md` project guide)
   - `apache/dolphinscheduler` (53% merge, Java, `AGENTS.md` project guide)
+
+## Gate updates (2026-12-24)
+
+- **OWASP/Threat-Dragon — AI-policy gate (do not touch).** `AGENTS.md`: "Agents must not open issues,
+  comment on GitHub, open PRs, approve PRs, merge, release, or publish." Its 67-item unassigned pool is
+  unusable by this loop; asked the owner to add the repo to `repos.deny`.
+- **kornia/kornia — issue-level reservation + linked PR.** #6791 (the only open labeled issue in the
+  pool) has open PR #7100 and a maintainer comment reserving implementation for the maintainer team;
+  `AI_POLICY.md` forbids AI work on `good first issue`. Keep the repo, but skip reserved/GFI issues.
+- **openwisp/openwisp-controller — validated-issue/assignment gate.** The companion bot comments that
+  issues are not available to external contributors unless validated; no validated open pool was found
+  on 2026-12-24. Treat as assignment-gated until a validated issue appears.
+- **OWASP/pytm — #373 already fixed.** Verified in Docker against current `main`: container/HTTPS `443`
+  case already returns `'HTTPS' 443 True`, findings `AC05, CR06, DE01, DE03`; merged PR #411 fixed it.
+  Other candidate issues currently have open PRs (#400/#401/#382).
+- **OpenRefine/OpenRefine — works; E2E environment note.** #230 → PR #8191 submitted 2026-12-24
+  (scatterplot matrix axis swap) with Cypress regression coverage and harness-verified claim. E2E needs
+  JDK 21 + Maven 3.9+ (Ubuntu 24.04 `apt` Maven 3.8 is too old for build-helper 3.9) + Node 24/Cypress
+  and Xvfb; Docker recipe in `SUBMITTED-2026-12-24.md` verify_cmd runs build + Cypress Electron.
