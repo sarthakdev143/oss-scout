@@ -556,3 +556,29 @@ wording is read and accepted.
     (`#1146` assigned `WadekarPrashant`; `#1147`→OPEN PR `#1155`; `#1151`→OPEN PR `#1156`)
     and `#1046` subissues fixed/open PR `#1062`/`#1106`; no new assignment request target.
     No new gates discovered.
+- **Cycle 27 verification (2026-12-25 21:17–21:25Z).**
+  - Follow-ups: `OpenRefine/OpenRefine#8191` OPEN/mergeable `blocked`, updated `11:57:26Z`
+    unchanged, 0 comments/reviews/inline; own-repo `umbra#35` (updated 20:38:46Z) and
+    `doomscroller#3` unchanged with 0 review activity; `neomjs/neo#24784` merged. Assigned
+    open issues for `sarthakdev143`: 0.
+  - `OWASP/pytm#373` (maintainer-filed `TM.check()` overwrites explicit flow protocol/port/
+    isEncrypted) is **already fixed on master**: fresh clone at `e94b80a69c` contains PR
+    `#392` (`cf70429`) and `tests/test_flow_defaults.py`; do not re-investigate as a live
+    defect. `#396`/`#397` remain blocked by OPEN PRs `#400`/`#401`.
+  - Pool recount at 21:19Z (23 repos, `OWASP/mastg` canonical): **793 unassigned eligible**,
+    **279 maintainer-filed**. Fresh since 16:43Z only Neo `#24930` (updated 21:19Z), `#24949`
+    (claim comment by `tadatrolai` 20:14Z + maintainer body repair 21:13Z), `#24954`, `#24915`,
+    `#24899`, `#24923`; `#24836` closed. All Neo cream bugs remain blocked by rule 7b
+    one-submission-per-repo-per-day/1-day cooldown (today's slot used by `#24784`).
+  - Re-verified OPEN linked PRs: `asyncapi/parser-js#1182`/`#1184`/`#1268`,
+    `OWASP/pytm#400`/`#401`, `apache/dolphinscheduler#18878`,
+    `openwisp/openwisp-controller#1252`/`#1574`/`#1433` (+ netjsonconfig `#448`),
+    `OpenRefine#8020`/`#8176`, `kornia/kornia#7100`, `neomjs/neo#24710`,
+    `soxoj/maigret#3663`/`#3705`/`#3882`, and musicblocks
+    `#1067`/`#1154`/`#1155`/`#1156`/`#1063`/`#1148`/`#1062`/`#1106`/`#916`/`#1069`/`#1176`/
+    `#1037`/`#1087`. `OWASP/Nest#3483` still unassigned with our pending request (07:54Z)
+    unanswered and external claimant comment (09:29Z) unchanged; one-pending cap holds.
+    `soxoj/maigret#3547` has owner-requested/acknowledged claimant `hakarrr` plus OPEN PRs.
+    `OWASP/wrongsecrets#2845` maintainer-assigned comment stands; `kornia#6791` AI/reserved;
+    `OWASP/Threat-Dragon` AI-policy ban stands; `openwisp` validation/AI-policy gate stands.
+    No new gates discovered.
