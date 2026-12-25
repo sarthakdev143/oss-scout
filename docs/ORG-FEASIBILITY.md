@@ -470,3 +470,27 @@ wording is read and accepted.
     external comment 09:29Z unchanged); `#4045` remains assignment-gated (14 comments, latest
     external claim 2026-12-22; timeline only cross-references issue `#2701`, no open linked PR).
     Prior blocker re-verifications stand (no new gates).
+- **Cycle 24 verification (2026-12-25 16:27–16:32Z).**
+  - `neomjs/neo#24784` head `dbe86fcd25`: OPEN, mergeable, `updatedAt` 16:21:47Z, reviewDecision
+    APPROVED with no new maintainer/bot review activity; 53 checks at 16:31Z — 49 SUCCESS, 1
+    SKIPPED (`automerge`), 2 pending (`components (1/3)`, `components (3/3)`), 0 failures.
+    Awaiting exact-head confirmation / human merge; no action needed. `OpenRefine/OpenRefine#8191`
+    unchanged (0 comments/reviews/inline).
+  - Full REST pool re-sweep at 16:27–16:29Z (23 allow-listed repos, `OWASP/mastg` canonical):
+    **788** unassigned pool issues (**721** excluding gated Threat-Dragon), **272**
+    maintainer-filed (**220** excluding Threat-Dragon). New since Cycle 23: maintainer-filed
+    `neomjs/neo#24839` (16:27:43Z; labels `bug,ai,testing`; `unowned-rationale:` maintainer-
+    tracked e2e CI timing flake, not labeled `good first issue`). `neomjs/neo#24836`/`#24837`
+    remain unassigned/0 comments; both plus `#24839` are blocked by Neo's open PR `#24784`,
+    one-submission-per-repo-per-day (already used) and one-open-claim cap (`#24780`).
+    `neomjs/neo#24829` assigned `KetanKeshava` (s2 assigned blocker). `kornia/kornia#7154`
+    external author comment 16:24:22Z, still external-filed (`NONE`), not eligible;
+    `freeCodeCamp#65122` is Renovate. No other fresh maintainer-filed target issue.
+  - Re-verified OPEN linked-PR blockers at 16:30Z: `OpenRefine#8020`/`#8176`,
+    `asyncapi/parser-js#1182`/`#1184`/`#1268`, `OWASP/pytm#400`/`#401`/`#382`,
+    `apache/dolphinscheduler#18878`, `openwisp/openwisp-controller#1574`/`#1433`/`#1252`,
+    `soxoj/maigret#3663`/`#3705`/`#3882`/`#3864`/`#3865`, `kornia/kornia#7100`,
+    `neomjs/neo#24710`. `OWASP/Nest#3483` still has no maintainer reply to our pending request
+    (07:54Z; external claimant 09:29Z unchanged); `#4045` remains assignment-gated with the
+    one-pending-request cap. `OWASP/mastg` unblocked maint items are content/tests/demos/tools
+    tasks (`#3960`, `#3899`, `#3906`); no cream target. No new gates discovered.
