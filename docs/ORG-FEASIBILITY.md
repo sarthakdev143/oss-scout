@@ -161,7 +161,7 @@ wording is read and accepted.
   - `asyncapi/generator` (62% merge, JS, `AGENTS.md` AI checkbox + `Generated-by:`)
   - `asyncapi/studio` (56% merge, TypeScript, clean `CONTRIBUTING.md`)
   - `asyncapi/parser-js` (50% merge, TypeScript, clean `CONTRIBUTING.md`)
-  - `openwisp/openwisp-controller` (59% merge, Python, `AGENTS.md` project guide)
+  - `openwisp/openwisp-controller` (59% merge, Python, `AGENTS.md` + validated-board gate + Anti AI Spam Policy; see gate updates)
   - `apache/dolphinscheduler` (53% merge, Java, `AGENTS.md` project guide)
 
 ## Gate updates (2026-12-24/25 cycles)
@@ -181,6 +181,17 @@ wording is read and accepted.
   Rechecked 2026-12-25: #1617 is on neither board (public issue page shows
   `projectItems.edges: []` / `Projects: No projects`) and its attempted PR #1618 was
   auto-closed by the bot as unvalidated; do not request or PR it.
+- **openwisp/openwisp-controller — Anti AI Spam Policy + validation timeline evidence (2026-12-25).**
+  CONTRIBUTING links and the PR template require the OpenWISP Anti AI Spam Policy
+  (`docs/dev/general/code-of-conduct.html#anti-ai-spam-policy`): AI assistance is permitted only
+  when the contributor understands, tests and explains every change; unsolicited/unvalidated PRs
+  and "artificial issue-to-pull-request workflows" are prohibited, and non-members must wait for
+  an issue to be on project 42 or 37 before opening a PR. Timeline audit: #744 and #864 have
+  Aug-2024 `added_to_project_v2` events (validated) but are blocked by open upstream PR
+  `openwisp/netjsonconfig#448` and open PR #1252 respectively; #1428 was removed from both
+  projects on 2026-10-07 and carries `blocked`; #1478, #1424, #1396, #1419 and #1339 have no
+  project-add events and remain unvalidated (#1424 also has open PR #1433). No actionable
+  openwisp issue this cycle.
 - **asyncapi/generator — only `Approved Issue` state workable.** Issues in `Awaiting Approval`
   are auto-closed when a PR references them; current approved issues (#2308, #2303, #2289,
   #2271) all have open linked PRs (#2378, #2373, #2391, #2372). Check the approval state before
