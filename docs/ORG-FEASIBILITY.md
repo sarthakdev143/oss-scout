@@ -265,3 +265,20 @@ wording is read and accepted.
   Note `Sorter#reapplyOnRecordChange`
   actually defaults to `false` on `dev` (ticket prose said `true`); match against `Sorter.config`
   defaults.
+- **neomjs/neo claim-cap throughput (2026-12-25 12:16Z).** Fresh maintainer-filed curated
+  bug #24776 (`YearComponent` marks day 1 selected and skips `changeYear` when
+  `useAnimations: false`) is unassigned with 0 comments and is a valid cream defect, but the
+  one-open-curated-claim cap remains consumed by #24780 / open PR #24784. No second Neo PR or
+  claim can be opened until #24784 merges or closes, and the one-submission-per-repo-per-day
+  rule also applies. Recheck #24776 after #24784 resolves.
+- **OWASP/Nest assignment request cap (2026-12-25 12:16Z).** #3483 still has no maintainer
+  reply to our single pending request (07:54Z, `issuecomment-8060278198`). #4045 (program/module
+  date-window data-integrity bug; maintainer-filed, unassigned) has no open linked PR (PR #5101
+  is closed) but Nest remains assignment-gated and max 1 pending request per repo forbids a
+  second request; the 12-22 comment is an external claim. No new Nest request or PR.
+- **False-positive audit note (2026-12-25 cycle 12).** Post-cycle audit of
+  `neomjs/neo#24784` flagged `disclosure: VIOLATION` and `tests: NONE` because the audit shell
+  resolved `GH_TOKEN` to the rate-limited `sarthakdev143-lite` token and `gh pr view` returned
+  empty. Re-verified with valid `GITHUB_TOKEN` (`sarthakdev143`): exact disclosure line present,
+  diff includes `src/collection/Base.mjs` + `test/playwright/unit/collection/SorterReconciliation.spec.mjs`.
+  Violation cleared; no PR body change needed.
