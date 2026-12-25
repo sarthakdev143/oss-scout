@@ -303,3 +303,19 @@ wording is read and accepted.
   and `asyncapi/generator#2405`/`#2406` bugs are all external-filed (`NONE`) with no target
   labels (`generator` items only carry `Awaiting Approval`), so they fail the maintainer-filed
   rule/s1 and generator's approval gate. No actionable asyncapi target.
+- **Cycle 16 gate updates (2026-12-25 12:45–12:52Z).**
+  - `neomjs/neo#24791` and `#24792` were claimed/assigned externally at 12:42Z (`xandev641`,
+    `Lazorisnotgood`); `#24789`/`#24790`/`#24776`/`#24738` remained unassigned with 0 comments
+    at 12:46Z, still blocked by Neo's open PR `#24784`, one-submission-per-repo-per-day rule and
+    one-open-claim cap. Prerequisite PR `#24710` for `#24738` is still OPEN/blocked (updated
+    12:48:37Z, head `a23c917e6c10a300459a608b9a2a4898508272a3`).
+  - `asyncapi/generator#2191` carries `Approved Issue` (approved 2026-11-28) but maintainer
+    acknowledged claimant `devxdh` (comments 2026-11-28) and the issue is held pending
+    maintainer discussion; it is also a CI-workflow feature, not cream. Not available.
+  - `kornia/kornia#6601` and `#6319` are maintainer-filed, unassigned, labels
+    `bug :bug:,size:S`, updated 2026-12-02, and their bodies explicitly retain maintainer-only
+    scope ("maintainer-only scope remains in force" / "Remaining maintainer work"). Treat like
+    `#6791` (maintainer-reserved; PR `#7100` still open): no outside work.
+  - Pool count at 12:46Z with case-insensitive target labels: 783 unassigned s1 pool (716
+    excluding gated Threat-Dragon), 270 maintainer-filed (218 excluding Threat-Dragon). No new
+    maintainer-filed target items.
