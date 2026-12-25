@@ -299,3 +299,7 @@ wording is read and accepted.
   maintainer also confirmed it and opened PR #7146 to implement the Canny fix. #4555 is a
   maintainer-filed design discussion without a target label, so it is not eligible under s1/s3b.
   No actionable kornia target.
+- **asyncapi fresh external items (2026-12-25 12:40–12:41Z).** New `asyncapi/cli#2402`/`#2403`
+  and `asyncapi/generator#2405`/`#2406` bugs are all external-filed (`NONE`) with no target
+  labels (`generator` items only carry `Awaiting Approval`), so they fail the maintainer-filed
+  rule/s1 and generator's approval gate. No actionable asyncapi target.
