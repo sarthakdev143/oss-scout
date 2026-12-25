@@ -640,3 +640,35 @@ wording is read and accepted.
     maintainer-assigned comment stands; `kornia#6791` maintainer-reserved + open PR;
     `OWASP/Threat-Dragon` AI-policy ban; `openwisp` validation/AI-policy gate; no new
     gates discovered.
+- **Cycle 30 verification (2026-12-25 21:36–21:43Z).**
+  - Follow-ups: `OpenRefine/OpenRefine#8191` OPEN/mergeable/BLOCKED, updated
+    11:57:26Z unchanged, 0 issue comments/reviews/inline comments; own-repo `umbra#35`
+    (updated 21:21Z) and `doomscroller#3` unchanged with 0 review activity; `neomjs/neo#24784`
+    merged. Assigned open issues for `sarthakdev143`: 0. Scheduler tick at 21:36:37Z clean
+    (0 PRs polled, no tasks, selection skipped: no LLM host).
+  - Pool recount at 21:38Z (23 repos, `OWASP/mastg` canonical): **793 unassigned eligible**,
+    **279 maintainer-filed** (OWASP 557/179, DTrack 43/14, OpenRefine 22/18, apache 37/21,
+    asyncapi 54/4, openwisp 21/8, musicblocks 15/15, layer5 16/3, freeCodeCamp 9/1, neo
+    13/13, xerial 3/0, maigret 2/2, kornia 1/1).
+  - Fresh Neo cream bugs `#24954` (canvas.GraphScene/Header/RoundTable bypass clearGraph
+    ownership guard), `#24949` (util.Rectangle NaN on DOMRect), `#24915`, `#24899`,
+    `#24842`, `#24843`, `#24833`, `#24799`, `#24738` are all blocked by rule 7b one
+    submission per repo per day (today's `#24784` merged 16:35Z) and the 1-day cooldown
+    until 2026-12-26 16:35Z; `#24930` also has acknowledged claimant `musaaak`/PR `#24953`.
+  - `OWASP/Nest#6333` (health badge spacing, maintainer-filed bug) is under the assignment
+    gate/one-pending cap (our `#3483` request unanswered since 07:54Z) and layout-thin
+    under s3b. `OWASP/mastg` maint pool is content/tests/demos/tools, mostly
+    TEMPORARILY-BLOCKED; `sugarlabs/musicblocks-v4#886` assigned to dead
+    `sarthakdev143-lite` (blocked), `#885`→OPEN `#1067`, `#1145` subissues assigned/open-PR
+    or closed, `#1052`→`#1063`/`#1148`, `#1046`→`#1062`, `#876`→`#916`, `#880`→`#1069`/
+    `#1176`, `#874`→`#1037`, `#878`→`#1087`, `#679`→`#945`; `layer5` `#7337`/`#8298`/
+    `#4918` non-cream layout/epic/enhancement.
+  - Re-verified OPEN blockers: `OWASP/pytm#401`/`#400` (plus `#395`), `asyncapi/parser-js`
+    `#1135`/`#1182`/`#1184`/`#1268`, `apache/dolphinscheduler#18878`,
+    `openwisp/openwisp-controller` `#744`→`netjsonconfig#448`, `#864`→`#1252`,
+    `#1478`→`#1574`, `#1424`→`#1433` (`#1428` blocked, `#1396`/`#1419`/`#1339` unvalidated),
+    `kornia#7100`, `soxoj/maigret#3663`/`#3705`/`#3882`, musicblocks `#1067`/`#1154`/
+    `#1155`/`#1156`/`#1063`/`#1148`/`#1062`/`#916`/`#1069`/`#1176`/`#1037`/`#1087`/`#945`.
+    `OWASP/wrongsecrets#2845` maintainer-assigned comment stands; `soxoj/maigret#3794`
+    remaining sites verified no public profiles; `OWASP/Threat-Dragon` AI ban;
+    `openwisp` validation/AI-policy gate; no new gates discovered.
