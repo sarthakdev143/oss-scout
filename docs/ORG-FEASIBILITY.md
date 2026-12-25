@@ -439,3 +439,34 @@ wording is read and accepted.
     `OWASP/Nest#4045` assignment-gated with 14 comments (latest external claim 2026-12-22) and
     the one-pending-request cap (`#3483` pending); `OpenRefine/OpenRefine#6289` linked open
     PRs `#8020`/`#8176` plus repo open-PR slot/cap (`#8191`). All other prior blockers stand.
+- **Cycle 23 verification (2026-12-25 16:18–16:25Z).**
+  - `neomjs/neo#24784` became conflicted (`mergeable: false` / dirty) after base `dev` advanced
+    27 commits to `4eb1222239` (head `235e5bcee2`). Resolved by merging `upstream/dev` into the
+    fork branch without force-push and pushing merge commit `dbe86fcd25` (author/committer
+    `sarthakdev143 <148764141+sarthakdev143@users.noreply.github.com>`). Only conflict:
+    `buildScripts/util/file-size-baseline.json` (`dev` 1007 vs our removed row when Base.mjs was
+    1000); merged `src/collection/Base.mjs` measures 1002 code lines, baseline reconciled to
+    1002. Docker `node:24-bookworm`: collection unit suite 119 passed (8 SorterReconciliation),
+    `check-file-sizes.mjs --base upstream/dev` 0 violations, `check-block-alignment` exit 0,
+    `check-coding-guidelines` OK. PR now mergeable on base `4eb1222239`; reply
+    https://github.com/neomjs/neo/pull/24784#issuecomment-8070961584; maintainer
+    `neo-gemini-julia` at 16:21:47Z verified the clean merge diff and approved all 6 CI runs
+    pending green checks before exact-head approval. `OpenRefine/OpenRefine#8191` unchanged
+    (updated 11:57Z; 0 comments/reviews/inline). Own-repo PRs outside allowlist unchanged.
+  - Fresh maintainer-filed unassigned Neo cream bugs at 16:19:47–48Z: `#24836` (`selection.
+    GalleryModel` logical-record/useInternalId selection corruption) and `#24837`
+    (`grid.header.Button#resizable = false` leaves resizable plugin mounted/active), both
+    labels `bug,help wanted,good first issue,ai,...`, 0 comments, no linked PR. Both blocked by
+    Neo open PR `#24784` (max 1 open PR/repo), one-submission-per-repo-per-day already used,
+    and one-open-curated-claim cap (`#24780`). `neomjs/neo#24829` was assigned to
+    `KetanKeshava` at 16:19:22Z (s2 assigned blocker); `#24824`/`#24832`/`#24804`/`#24835` are
+    PRs. Fresh `kornia/kornia#7154` (`bug :bug:`, 16:16:52Z) and `#7153` are external-filed
+    (`NONE`), failing the maintainer-filed rule; `freeCodeCamp#65122` is Dependabot.
+  - Pool re-sweep at 16:18–16:22Z (23 allow-listed repos, `OWASP/mastg` canonical):
+    **787** unassigned (**720** excluding gated Threat-Dragon), **271** maintainer-filed
+    (**219** excluding Threat-Dragon). OpenRefine target-labeled unassigned pool recounted at
+    16 (prior cycles listed 22); all other totals reconcile with Cycle 22 plus Neo +1.
+    `OWASP/Nest#3483` still unassigned with no maintainer reply to our pending request (07:54Z;
+    external comment 09:29Z unchanged); `#4045` remains assignment-gated (14 comments, latest
+    external claim 2026-12-22; timeline only cross-references issue `#2701`, no open linked PR).
+    Prior blocker re-verifications stand (no new gates).
