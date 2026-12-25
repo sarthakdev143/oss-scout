@@ -148,11 +148,11 @@ wording is read and accepted.
   `OpenCTI-Platform/opencti` (signed commits + heavy full-stack test dependencies).
 - **Assignment-gated repos unlocked via `s2b` / `8c` (request assignment first, implement once assigned):**
   - `OWASP/Nest` (42% merge, Python, no CLA; PR template includes an AI checkbox — fill truthfully)
-  - `OWASP/owasp-mastg` (42% merge, Python, no CLA; unassigned issues often lack target labels)
+  - `OWASP/owasp-mastg` (42% merge, Python, no CLA; unassigned issues often lack target labels; canonical repo name is now `OWASP/mastg`)
   - `layer5io/layer5` (61% merge, JS, DCO `git commit -s` required, assignment required)
   - `sugarlabs/musicblocks-v4` (TS, assignment required; PR #1041 currently open)
 - **Newly pinned open-contribution GSoC/OWASP repos (no CLA, AI-permissive):**
-  - `OWASP/Threat-Dragon` (67% merge, JS, `AGENTS.md` operating contract)
+  - `OWASP/Threat-Dragon` (67% merge, JS, `AGENTS.md` operating contract — **prohibits agent GitHub actions; do not touch, see 2026-12-25 gate updates**)
   - `OWASP/wrongsecrets` (91% merge, no CLA/AI ban; prefer non-challenge bugs/fixes)
   - `asyncapi/cli` (75% merge, TypeScript, clean `CONTRIBUTING.md`)
   - `kornia/kornia` (64% merge, Python, pro-AI `AI_POLICY.md`, PR #6809 merged)
@@ -163,3 +163,41 @@ wording is read and accepted.
   - `asyncapi/parser-js` (50% merge, TypeScript, clean `CONTRIBUTING.md`)
   - `openwisp/openwisp-controller` (59% merge, Python, `AGENTS.md` project guide)
   - `apache/dolphinscheduler` (53% merge, Java, `AGENTS.md` project guide)
+
+## Gate updates (2026-12-24/25 cycles)
+
+- **OWASP/Threat-Dragon — DO NOT TOUCH (AI policy prohibits autonomous agents).**
+  `AGENTS.md` lines 38–48: "Humans create issues, comment on issues, submit PRs…";
+  "Agents must not open issues, comment on GitHub, open PRs, approve PRs, merge, release, or
+  publish"; "Agents must not commit or push unless a human explicitly asks for that exact git
+  action." Also agents must not author docs or demo model JSON. Even though its merge rate is
+  67%, no PR, issue, or comment is permitted from this loop. Owner should add it to
+  `ops/denied-repos.txt`.
+- **openwisp/openwisp-controller — validation/assignment gate.** Maintainer bot says issues are
+  not available unless on the contributor board (project 42) or priorities board (project 37).
+  Current unassigned target-labeled bugs on those boards: #864 (open linked PR #1252) and #744
+  (root cause is upstream `openwisp/netjsonconfig#448`, still open; not fixable in this repo
+  within scope). Treat as gated unless an issue is explicitly on a validated board and free.
+- **asyncapi/generator — only `Approved Issue` state workable.** Issues in `Awaiting Approval`
+  are auto-closed when a PR references them; current approved issues (#2308, #2303, #2289,
+  #2271) all have open linked PRs (#2378, #2373, #2391, #2372). Check the approval state before
+  considering an asyncapi/generator issue.
+- **layer5io/layer5 — assignment required before PR.** CONTRIBUTING.md requires commenting with
+  the intended approach and waiting for assignment; unassigned issues with no activity for 2
+  weeks may be re-assigned. Current unassigned bug pool: #8197's responsive modal/contact form
+  is already addressed on master (`src/sections/app.style.js` `.form-frame`/`.Modal` media
+  queries), #8652 is a multi-file accessibility epic with slices already claimed/PR #8930, #8033
+  is not reproducible in the repo, and #8298 is a meta placeholder. No new assignment request
+  posted this cycle.
+- **sugarlabs/musicblocks-v4 — assignment required.** All current cream bugs in the unassigned
+  pool have open PRs or are claimed/assigned: #1052 → #1063/#1148, #878 → #1087, #876 →
+  #916/#1069, #874 → #1037, #885 → #1067, #880 → #1069; #1046's subissues are closed, assigned,
+  or have open PRs (#1050 → #1062, #1051 closed, #1100 → #1106); #1145's subissues are closed,
+  assigned, or have open PRs (#1146 → #1154, #1147 → #1155, #1149/#1150 closed, #1151 → #1156).
+  No new assignment request posted this cycle.
+- **OWASP/owasp-mastg is now `OWASP/mastg`** (GitHub redirects the old name, but REST search
+  requires the canonical name). The allow-list entry is stale and should be updated by the owner
+  (there is an existing `feat/2026-11-15-canonical-mastg` branch). Current open unassigned pool
+  is mostly `TEMPORARILY-BLOCKED-FROM-ASSIGNMENT` content/tests/demo items; #4034 has the issue
+  author's own pending assignment-request comment and no open PR; #4077/#4052/#4039 are
+  author-claimed content/test tasks. Assignment-gated; no clean request target this cycle.
