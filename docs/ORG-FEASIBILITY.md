@@ -494,3 +494,37 @@ wording is read and accepted.
     (07:54Z; external claimant 09:29Z unchanged); `#4045` remains assignment-gated with the
     one-pending-request cap. `OWASP/mastg` unblocked maint items are content/tests/demos/tools
     tasks (`#3960`, `#3899`, `#3906`); no cream target. No new gates discovered.
+- **Cycle 25 verification and Neo merge (2026-12-25 16:33–16:40Z).**
+  - `neomjs/neo#24784` merged at `16:35:27Z` by `tobiu` (merge commit
+    `f4ff7a48ca70c1c804fbff844400123315ef8b55`; 54 checks success, 1 skipped, 0 failures);
+    issue `neomjs/neo#24780` closed. Follow-up resolved, no action needed. Neo's open-PR slot
+    and one-open curated-claim cap are now free, but Neo already used its one submission for
+    2026-12-25 (`#24784`) and the 1-day repo cooldown applies, so fresh unassigned cream
+    bugs `neomjs/neo#24836`/`#24837` (and `#24833`) remain blocked until 2026-12-26. The
+    post-merge bot comment suggests `#24836` and `#24738`; `#24738` still needs prerequisite
+    PR `#24710` (OPEN, updated 15:23Z). `neomjs/neo#24840` (maintainer-filed `tab.Container
+    #insert()`, labels bug/ai/core) was assigned to `neo-gemini-julia` at 16:29:51Z.
+    `neomjs/neo#24837` received an external claim-style comment (`TuanChill`, 16:37:05Z); not
+    maintainer-acknowledged, but Neo's caps block it regardless.
+  - Pool recount at `16:35Z` (23 allow-listed repos, `OWASP/mastg` canonical):
+    **794** unassigned (**727** excluding gated Threat-Dragon), **277** maintainer-filed
+    (**225** excluding Threat-Dragon). Correction: OpenRefine target-label matching must be
+    case-insensitive — capitalized `Good First Issue` yields **22** pool / **18** maint
+    (Cycles 23–24 undercounted at 16). `OpenRefine#230` (scatterplot axis labels) is already
+    fixed by our OPEN PR `#8191` (base `master`, updated `11:57:26Z`, 0 comments/reviews),
+    which also occupies OpenRefine's one-open-PR slot; `#6289` still has OPEN linked PRs
+    `#8020`/`#8176`.
+  - Re-verified blockers: `neomjs/neo#24710`, `OWASP/pytm#400`/`#401`/`#382`,
+    `apache/dolphinscheduler#18878`, `asyncapi/parser-js#1182`/`#1184`/`#1268`,
+    `openwisp/openwisp-controller#1252`/`#1574`/`#1433`, `OpenRefine#8020`/`#8176`,
+    `soxoj/maigret#3663`/`#3705`/`#3882`/`#3864`/`#3865`, `kornia/kornia#7100`,
+    `sugarlabs/musicblocks-v4#1067`/`#1063`/`#1148`/`#1087`/`#916`/`#1069`/`#1037`/`#1154`/
+    `#1155`/`#1062`/`#1106`/`#1176` all OPEN. `OWASP/Nest#3483` still unassigned with no
+    maintainer reply to our pending request (07:54Z; external comment 09:29Z unchanged);
+    `#4045` remains assignment-gated with the one-pending-request cap.
+    `sugarlabs/musicblocks-v4` has no pending request from us but every cream item has an
+    OPEN PR/claim; `layer5io/layer5` maint pool has no cream item; `OWASP/mastg` fresh maint
+    items are content/tests/demos; `OWASP/wrongsecrets#2845` maintainer-assigned to
+    `@shreyapatil22-hub`; `DependencyTrack` maint pool is features/spikes/docs; `apache`
+    dolphinscheduler has no unblocked cream bug; `soxoj/maigret#3547` acknowledged claimant
+    + OPEN PRs; `kornia/kornia#6791` maintainer-reserved. No new gates discovered.
