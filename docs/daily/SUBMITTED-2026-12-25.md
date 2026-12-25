@@ -1,0 +1,1 @@
+- neomjs/neo https://github.com/neomjs/neo/pull/24784 42f975579c67e9659bfb0f3d23c182e10536d5f1 code+tests https://github.com/neomjs/neo/issues/24780 src/collection/Base.mjs npm run test-unit -- test/playwright/unit/collection/SorterReconciliation.spec.mjs

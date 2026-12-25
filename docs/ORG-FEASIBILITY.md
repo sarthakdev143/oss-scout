@@ -257,3 +257,11 @@ wording is read and accepted.
   batch #24755–#24770 was claimed/assigned within minutes. `OWASP/Nest` #3483 still has no
   maintainer reply to our single pending assignment request (07:54Z); #6333/#5184 remain
   thin cosmetic/layout items with multiple claimants.
+- **neomjs/neo claim→assignment→PR path (2026-12-25 12:00–12:08Z).** On curated #24780, the
+  claim comment (12:00:32Z) was assigned to `sarthakdev143` by the claim bot at 12:00:48Z; one
+  open curated claim at a time still applies until PR #24784 merges or closes. PRs target `dev`
+  (never `main`), carry a standalone `Resolves #<id>` line plus §9 anchors, `Deletes:`, and
+  `Authored by`, and pass `node node_modules/neo-agent-skills/scripts/check-pr-body.mjs --body-file`.
+  Note `Sorter#reapplyOnRecordChange`
+  actually defaults to `false` on `dev` (ticket prose said `true`); match against `Sorter.config`
+  defaults.
