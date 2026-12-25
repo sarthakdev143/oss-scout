@@ -233,3 +233,15 @@ wording is read and accepted.
   bug now has an open linked PR #1574 (2026-12-23) and still has no validated-project membership;
   blocked by both s2 (open linked PR) and the recorded validation/AI-policy gate. Recheck open PRs
   before considering any openwisp bug.
+- **neomjs/neo curated-claim velocity (2026-12-25 11:34Z).** Curated `good first issue` /
+  `help wanted` issues are first-come-first-served and move fast: new maintainer-filed cream bug
+  #24761 (`calendar.view.MainContainer` invalid views accepted; `useSettingsContainer=false`
+  removes the main card container) was unassigned with 0 comments at the 11:33Z sweep, then
+  claimed by another contributor (comment 11:33:52Z, claim-responder bot assignment 11:34:06Z).
+  Check assignee/comments immediately before claiming. Prerequisite PR #24710 for #24738 is
+  still OPEN and blocked as of 11:40Z (latest maintainer comment 11:10Z did not merge it), so
+  #24738 remains blocked.
+- **OWASP/pytm #373 — verified already fixed on master (2026-12-25).** Merged PRs #392 and #411
+  (regression tests #374, merged 2026-11-18) add `_is_set`/`_copy_default` so defaults no longer
+  overwrite explicit flow `protocol`/`dstPort`/`isEncrypted`; the open issue is not a remaining
+  defect despite a 2026-10-29 commenter claim. Treat as already fixed, not a candidate.
