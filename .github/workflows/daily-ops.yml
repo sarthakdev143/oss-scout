@@ -96,8 +96,15 @@ jobs:
           } > "$HOME/.oss-scout/env"
           chmod 600 "$HOME/.oss-scout/env"
 
-          printf '%s' "$OPENCODE_AUTH_B64" | base64 -d | opencode auth import
-          opencode auth list
+          # auth import intermittently stalls on plugin activation ("Location plugins did not
+          # finish activating", exit 1 after "Imported N credentials") - run it detached with a
+          # timeout and verify by the resulting auth state, not the process exit code.
+          printf '%s' "$OPENCODE_AUTH_B64" | base64 -d > "$HOME/.oss-scout/auth-import.json"
+          chmod 600 "$HOME/.oss-scout/auth-import.json"
+          timeout 120 opencode auth import < "$HOME/.oss-scout/auth-import.json" || true
+          rm -f "$HOME/.oss-scout/auth-import.json"
+          timeout 60 opencode auth list | grep -qi opencode || { echo "::error::opencode credentials not present after import"; exit 1; }
+          echo "opencode credentials imported"
 
       - name: Autopilot config
         run: |

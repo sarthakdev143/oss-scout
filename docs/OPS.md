@@ -11,6 +11,9 @@ The 8x VPS is gone. The contributor loop now runs on GitHub Actions, free for th
   6h and cron is routinely delayed/dropped, so the chain — not cron — provides continuity.
 - Cron `7 */4 * * *` is the backstop: if a chain dispatch is ever lost, the next 4-hourly tick
   restarts it. Plus manual dispatch (`chain=false` for short tests).
+- A failed run does **not** chain (no fail-fast hot loop); the cron backstop covers it. Known
+  intermittency: `opencode auth import` can stall on plugin activation — the Credentials step
+  runs it detached with a timeout and verifies auth state instead of trusting its exit code.
 - `concurrency: oss-scout-daily` — never two runs at once; a queued successor waits its turn.
 - `timeout-minutes: 340` — under the 6h job ceiling.
 - **A run opens its own window from when the job actually starts.** GitHub's scheduler is late in

@@ -4,10 +4,13 @@ name: gate-selftest
 # pin its behaviour against known cases, so an edit that makes it silently lenient fails here.
 #   known_good: a fix that genuinely works must be VERIFIED.
 #   known_bad : a command that passes with and without the fix must be rejected.
-# Fixture: sarthakdev143/doomscroller PR #2 adds opencv-python-headless to requirements.txt
-# (base master lacks it, so `import cv2` fails on base and passes with the PR). Keep it open;
-# if it is ever closed, open a replacement PR with the same shape and update both jobs.
-# (PR #1 was the same shape inverted - removal instead of addition - and broke known_good.)
+# Fixture: sarthakdev143/doomscroller PR #3 adds app/clipper/gate_fixture.py (pure-Python
+# gate_sum) + tests/test_gate_fixture.py. Keep it open; if it is ever closed, open a
+# replacement PR with the same shape and update both jobs.
+# Why code-shaped, not dependency-shaped: the verifier's negative check reverts the fixed
+# file to base but never uninstalls packages, so a requirements.txt fixture (PRs #1/#2:
+# opencv/cv2) still passes the negative run and known_good stays red. A code revert flips
+# deterministically: import fails without the file, pytest passes with it.
 on:
   schedule:
     - cron: "0 6 * * 1"   # Mondays; catches rot in the verifier or in the repos it depends on
@@ -34,9 +37,9 @@ jobs:
           rc=0
           bash ops/verify-claim.sh \
             "sarthakdev143/doomscroller" \
-            "https://github.com/sarthakdev143/doomscroller/pull/2" \
-            "requirements.txt" "master" \
-            "python -m pip install -r requirements.txt && python -c 'import cv2'" || rc=$?
+            "https://github.com/sarthakdev143/doomscroller/pull/3" \
+            "app/clipper/gate_fixture.py" "master" \
+            "python -m pytest tests/test_gate_fixture.py -q" || rc=$?
           if [ "$rc" -ne 0 ]; then echo "::error::gate rejected a known-good fix (exit $rc)"; exit 1; fi
           echo "SELFTEST known_good OK"
 
@@ -58,7 +61,7 @@ jobs:
           rc=0
           bash ops/verify-claim.sh \
             "sarthakdev143/doomscroller" \
-            "https://github.com/sarthakdev143/doomscroller/pull/2" \
-            "requirements.txt" "master" "true" || rc=$?
+            "https://github.com/sarthakdev143/doomscroller/pull/3" \
+            "app/clipper/gate_fixture.py" "master" "true" || rc=$?
           if [ "$rc" -ne 1 ]; then echo "::error::gate did not reject an unprovable claim (exit $rc, wanted 1)"; exit 1; fi
           echo "SELFTEST known_bad OK"
