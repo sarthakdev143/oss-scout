@@ -178,6 +178,9 @@ wording is read and accepted.
   Current unassigned target-labeled bugs on those boards: #864 (open linked PR #1252) and #744
   (root cause is upstream `openwisp/netjsonconfig#448`, still open; not fixable in this repo
   within scope). Treat as gated unless an issue is explicitly on a validated board and free.
+  Rechecked 2026-12-25: #1617 is on neither board (public issue page shows
+  `projectItems.edges: []` / `Projects: No projects`) and its attempted PR #1618 was
+  auto-closed by the bot as unvalidated; do not request or PR it.
 - **asyncapi/generator — only `Approved Issue` state workable.** Issues in `Awaiting Approval`
   are auto-closed when a PR references them; current approved issues (#2308, #2303, #2289,
   #2271) all have open linked PRs (#2378, #2373, #2391, #2372). Check the approval state before
