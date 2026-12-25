@@ -394,3 +394,27 @@ wording is read and accepted.
     fresh issues since the 15:57Z sweep). No new maintainer target issue in any other repo;
     `OWASP/Nest#3483` still has no maintainer reply and `#4045` remains assignment-gated with
     the one-pending-request cap.
+- **Cycle 21 verification (2026-12-25 16:05–16:11Z).**
+  - `neomjs/neo#24784` head `235e5bcee2`: approval review at 16:01:38Z unchanged; 3 issue
+    comments, 1 APPROVED review, 0 inline comments; no new actionable feedback, awaiting human
+    merge. `OpenRefine/OpenRefine#8191` still OPEN/BLOCKED with no comments/reviews; own-repo
+    `umbra#32` and `doomscroller#3` have no new activity.
+  - Fresh Neo maintainer-filed bug `#24834` was assigned externally to `tadatrolai` at
+    16:06:09Z before evaluation; `#24833` remains unassigned but blocked by Neo's open PR
+    `#24784`, one-per-day submission and one-open-claim caps. New `kornia/kornia#7153` is
+    external-filed (`NONE`, no target labels).
+  - Pool re-sweep at 16:07–16:08Z across all 23 allow-listed repos (`OWASP/mastg` canonical):
+    **792** unassigned issues (**725** excluding gated Threat-Dragon), **275** maintainer-filed
+    (**223** excluding Threat-Dragon). No new maintainer-filed target issue appeared.
+  - Re-verified OPEN blockers: `asyncapi/parser-js#1182`/`#1184`/`#1268`,
+    `OWASP/pytm#400`/`#401`, `apache/dolphinscheduler#18878`,
+    `openwisp/openwisp-controller#1252`/`#1574`/`#1433`,
+    `sugarlabs/musicblocks-v4#1067`/`#1155`/`#916`/`#1062`/`#1037`/`#1069`/`#1087`/`#1156`/`#1154`,
+    `kornia/kornia#7100`, `neomjs/neo#24710`, `OpenRefine/OpenRefine#8020`/`#8176`,
+    `OWASP/Nest#3056`, `soxoj/maigret#3663`/`#3705`/`#3882`/`#3864`/`#3865`.
+  - `OWASP/Nest#3483` still unassigned with no maintainer reply to our pending request (07:54Z;
+    external claimant comment 09:29Z unchanged); `#4045` remains assignment-gated with the
+    one-pending-request cap. `soxoj/maigret#3794` has no remaining actionable site (all 25
+    claimed/fixed or verified without public profiles). `apache/amoro#4578` (`type:bug`) is
+    assigned to `klion26`; `freeCodeCamp/freeCodeCamp#71470` is assigned to `moT01` and
+    `#65887` remains a feature with open PRs `#69817`/`#71577`.
