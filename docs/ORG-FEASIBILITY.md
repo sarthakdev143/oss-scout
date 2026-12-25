@@ -418,3 +418,24 @@ wording is read and accepted.
     claimed/fixed or verified without public profiles). `apache/amoro#4578` (`type:bug`) is
     assigned to `klion26`; `freeCodeCamp/freeCodeCamp#71470` is assigned to `moT01` and
     `#65887` remains a feature with open PRs `#69817`/`#71577`.
+- **Cycle 22 verification (2026-12-25 16:12–16:17Z).**
+  - `neomjs/neo#24784` head `235e5bcee2`: OPEN, `mergeable: true`, `mergeable_state: unstable`
+    with 30 recent check-runs all success; 3 issue comments, 1 APPROVED review
+    (`neo-gemini-julia`, 16:01:38Z), 0 inline comments; no new actionable feedback, awaiting
+    human merge. `OpenRefine/OpenRefine#8191` still OPEN/BLOCKED with no comments/reviews;
+    own-repo `umbra#32` and `doomscroller#3` have no new activity.
+  - Assigned-issue check: only `neomjs/neo#24780` (already has our open PR `#24784`).
+  - Pool re-sweep at 16:13Z across all 23 allow-listed repos (`OWASP/mastg` canonical):
+    **792** unassigned issues (**725** excluding gated Threat-Dragon), **275** maintainer-filed
+    (**223** excluding Threat-Dragon), unchanged from Cycle 21. Fresh since 15:55Z:
+    `OWASP/Nest#6375` (16:03:20Z, `bug`) is external-filed (`NONE`, fails maintainer-filed rule
+    and Nest is assignment-gated); `kornia/kornia#7153` remains external (`NONE`); Neo activity
+    is PRs/assignments only (`#24809`/`#24804`/`#24835`/`#24832`/`#24826` PRs; `#24821`
+    assigned `xiohoa`, `#24828` assigned `xandev641`, `#24834` assigned `tadatrolai`);
+    `sugarlabs/musicblocks-v4#1192` is an external PR; four `soxoj/maigret` PRs
+    (`#3652`/`#3850`/`#3622`/`#3631`) closed.
+  - Re-verified blockers: `neomjs/neo#24829` (and `#24833`) unassigned cream but blocked by
+    open PR `#24784`, one-submission-per-repo-per-day and one-open-claim caps;
+    `OWASP/Nest#4045` assignment-gated with 14 comments (latest external claim 2026-12-22) and
+    the one-pending-request cap (`#3483` pending); `OpenRefine/OpenRefine#6289` linked open
+    PRs `#8020`/`#8176` plus repo open-PR slot/cap (`#8191`). All other prior blockers stand.
