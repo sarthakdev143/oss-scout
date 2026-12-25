@@ -342,3 +342,20 @@ wording is read and accepted.
 - **External-only fresh issues (2026-12-25 15:44Z).** `OWASP/Nest#6371` (`CONTRIBUTOR`, no target
   labels), `apache/dolphinscheduler#19015`/`#19016` (`NONE`, bug/Waiting for reply), and
   `OWASP/wrongsecrets#1715` (`renovate[bot]`) fail rule a/s1 and are not candidates.
+- **Cycle 18 follow-up and fresh sweep (2026-12-25 15:49–15:55Z).**
+  - `neomjs/neo#24784` on commit `235e5bcee2`: maintainer acknowledged the guard/file-size fix
+    at 15:45Z; `baseline / guards` and `baseline / PR baseline` now PASS, with 51 checks pass
+    and only `components (1/3)`/`(3/3)` pending at 15:49Z; formal review awaited, no requested
+    change.
+  - New maintainer-filed Neo bugs `#24823` (`CheckBox#isDirty`/`reset`) and `#24830`
+    (`Component#up()` inherited ntypes) are assigned to `neo-gemini-julia`; `#24802` has an
+    external claim. Unassigned curated `#24829`/`#24828`/`#24821`/`#24806`/`#24816` remain
+    blocked by our open PR `#24784`, the one-submission-per-repo-per-day rule, and the
+    one-open-curated-claim cap.
+  - `soxoj/maigret#3794`: all 25 listed sites are already claimed and fixed by merged PRs
+    (#3799–#3825) or verified by a contributor to no longer expose public profiles by
+    username (`compcar.ru`, `Southklad`, `sports.ru`, `YandexMusic`, `uID.me`, `Tripster`,
+    `rybnoe.net`, `Nekto`). No open linked PR on #3794 and no remaining actionable cream
+    defect; cleanup-only removal was not submitted.
+  - `OWASP/Nest#3483` still has no maintainer reply to our pending request; `#4045` remains
+    assignment-gated and blocked by the one-pending-request-per-repo cap.
