@@ -97,8 +97,15 @@ fi
 
 echo "--- negative: same command with $FIXED_FILE reverted to origin/$BASE ---"
 git fetch --quiet origin "$BASE" >/dev/null 2>&1
-if ! git checkout "origin/$BASE" -- "$FIXED_FILE" >/dev/null 2>&1; then
-  echo "NOT-VERIFIED: cannot revert $FIXED_FILE from origin/$BASE"; exit 2
+if git cat-file -e "origin/$BASE:$FIXED_FILE" 2>/dev/null; then
+  git checkout "origin/$BASE" -- "$FIXED_FILE" >/dev/null 2>&1 || {
+    echo "NOT-VERIFIED: cannot revert $FIXED_FILE from origin/$BASE"; exit 2; }
+else
+  # New file introduced by the PR: absence in base is the revert. (git checkout of a
+  # path that does not exist in base fails, which used to abort the negative check
+  # with exit 2 instead of actually testing without the fix.)
+  rm -f -- "$FIXED_FILE"
+  echo "note: $FIXED_FILE does not exist in origin/$BASE; reverted by removal"
 fi
 echo "--- negative: \$ $VERIFY_CMD with $FIXED_FILE reverted ---"
 sh -c "$VERIFY_CMD" 2>&1 | tail -18
