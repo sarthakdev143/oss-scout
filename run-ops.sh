@@ -52,7 +52,7 @@ MAX_SUBMITS_PER_DAY=${MAX_SUBMITS_PER_DAY:-10}
 RUN_MINUTES=${RUN_MINUTES:-210}   # per-window length; exits early once daily quota is met
 RUN_ONCE=${RUN_ONCE:-0}           # 1 = exit when the window ends or the quota is met (GitHub Actions)
 FORCE_WINDOW=${FORCE_WINDOW:-0}   # 1 = treat process start as the window start
-MODEL="${MODEL:-anthropic/claude-sonnet-5-5}"
+MODEL="${MODEL:-opencode/deepseek-v4.1-flash-free}"
 
 # GitHub's scheduler is routinely late (observed: 6.5h). A wall-clock window would therefore be
 # already over when the job finally starts, so a single-run job always opens its own window.
@@ -62,18 +62,25 @@ fi
 LOG="docs/daily-24-7.log"
 mkdir -p docs/daily "$STATE_DIR"
 
-# Auto-fallback: when the primary model does not reply, use the best free opencode model.
-if ! opencode run --model "$MODEL" "Reply with exactly: ok" >/dev/null 2>&1; then
-  _fb=$(opencode models 2>/dev/null | awk '/^opencode\/[^/]+-free$/ {print; exit}')
-  if [ -z "$_fb" ]; then
-    _fb=$(opencode models 2>/dev/null | awk '/^opencode\/[^/]+$/ {print; exit}')
-  fi
-  if [ -n "$_fb" ] && [ "$_fb" != "$MODEL" ]; then
-    echo "[$(date -u +%FT%TZ)] ops: primary model ($MODEL) did not reply; falling back to $_fb" >> "$LOG"
-    MODEL="$_fb"
-  fi
+# Model chain (owner preference): DeepSeek primary -> Muse Ember -> Qwen4/NVIDIA ->
+# best free opencode model. Probe in order at boot; the first that replies becomes MODEL.
+# `bun src/models/fallback.ts` prints the effective chain (only listed models).
+MODEL_CHAIN=$(bun src/models/fallback.ts 2>/dev/null || true)
+if [ -z "$MODEL_CHAIN" ]; then
+  MODEL_CHAIN="$MODEL
+opencode/muse-ember-1.1-free
+nvidia/qwen/qwen4-35b-a3b"
 fi
-unset _fb
+for _m in $MODEL_CHAIN; do
+  if timeout 180 opencode run --model "$_m" "Reply with exactly: ok" >/dev/null 2>&1; then
+    if [ "$_m" != "$MODEL" ]; then
+      echo "[$(date -u +%FT%TZ)] ops: model chain settled on $_m (primary $MODEL did not reply)" >> "$LOG"
+      MODEL="$_m"
+    fi
+    break
+  fi
+done
+unset _m MODEL_CHAIN
 
 # Snapshot the brief BEFORE any branch switch: the daily branch can be older than main, and the
 # agent must always receive the current rules, not whatever a stale branch still contains.

@@ -128,8 +128,11 @@ jobs:
         run: |
           set -euo pipefail
           reply=""
-          # Auto-fallback: claude sonnet 5.5 first, then the best free opencode model.
-          for model in anthropic/claude-sonnet-5-5 $(bun src/models/fallback.ts 2>/dev/null || true); do
+          # Model chain (owner preference): DeepSeek primary -> Muse Ember -> Qwen4/NVIDIA ->
+          # best free. fallback.ts prints primary + the effective chain (listed models only).
+          for model in $(bun src/models/fallback.ts 2>/dev/null || echo "opencode/deepseek-v4.1-flash-free
+          opencode/muse-ember-1.1-free
+          nvidia/qwen/qwen4-35b-a3b"); do
             if out=$(opencode run --model "$model" "Reply with exactly: ok" 2>&1 | tail -3) && [ -n "$out" ]; then
               reply="$out"
               break

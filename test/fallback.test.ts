@@ -15,3 +15,19 @@ describe("bestFreeOpencodeModel", () => {
     expect(bestFreeOpencodeModel("")).toBe(null)
   })
 })
+
+import { PRIMARY_MODEL, MODEL_FALLBACKS, fallbackChain } from "../src/models/fallback.ts"
+
+describe("model chain", () => {
+  test("primary is DeepSeek, fallbacks are Muse Ember then Qwen4/NVIDIA", () => {
+    expect(PRIMARY_MODEL).toBe("opencode/deepseek-v4.1-flash-free")
+    expect([...MODEL_FALLBACKS]).toEqual(["opencode/muse-ember-1.1-free", "nvidia/qwen/qwen4-35b-a3b"])
+  })
+
+  test("chain skips tried models and unlisted providers", () => {
+    const out = ["opencode/deepseek-v4.1-flash-free", "opencode/muse-ember-1.1-free", "opencode/hy4-flash-free"].join("\n")
+    const ids = fallbackChain([PRIMARY_MODEL], out).map((r) => `${r.providerID}/${r.modelID}`)
+    // Qwen4 not listed -> skipped; Muse Ember listed -> first; best-free last resort last.
+    expect(ids).toEqual(["opencode/muse-ember-1.1-free", "opencode/deepseek-v4.1-flash-free"].filter((x) => x !== PRIMARY_MODEL))
+  })
+})
