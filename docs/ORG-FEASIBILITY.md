@@ -388,8 +388,9 @@ wording is read and accepted.
     no PR) and `#24833` (`AetherTunnelDesk` e2e VDOM wedge; labels bug/ai/testing). `#24821`
     gained 1 comment at 16:02:52Z. All blocked by Neo's open PR `#24784`, one-per-day
     submission, and one-open-claim caps.
-  - Pool re-sweep at 16:03Z across allow-listed repos: 678 issues fetched (Nest 362, Threat-Dragon
-    67 gated, `mastg` 0 resolved under canonical name, django-track-style breakdown matches prior
-    cycles), 200 maintainer-filed unassigned excluding Threat-Dragon's 52. No new maintainer
-    target issue in any other repo; `OWASP/Nest#3483` still has no maintainer reply and `#4045`
-    remains assignment-gated with the one-pending-request cap.
+  - Pool re-sweep at 16:03–16:05Z across all 23 allow-listed repos (mastg fetched under canonical
+    `OWASP/mastg`: 115 pool / 77 maintainer-filed): **793** unassigned issues (**726** excluding
+    gated Threat-Dragon), **277** maintainer-filed (**225** excluding Threat-Dragon; +2 Neo
+    fresh issues since the 15:57Z sweep). No new maintainer target issue in any other repo;
+    `OWASP/Nest#3483` still has no maintainer reply and `#4045` remains assignment-gated with
+    the one-pending-request cap.
