@@ -582,3 +582,29 @@ wording is read and accepted.
     `OWASP/wrongsecrets#2845` maintainer-assigned comment stands; `kornia#6791` AI/reserved;
     `OWASP/Threat-Dragon` AI-policy ban stands; `openwisp` validation/AI-policy gate stands.
     No new gates discovered.
+- **Cycle 28 verification (2026-12-25 21:25–21:28Z).**
+  - Follow-ups: `OpenRefine/OpenRefine#8191` OPEN/mergeable `blocked`, updated `11:57:26Z`
+    unchanged, 0 comments/reviews/inline; own-repo `umbra#35` (updated 21:21Z) and
+    `doomscroller#3` unchanged with 0 review activity; `neomjs/neo#24784` merged. Assigned
+    open issues for `sarthakdev143`: 0. Scheduler tick at 21:25:35Z clean (no tasks, no LLM
+    host; selection skipped).
+  - Pool recount at 21:25–21:26Z (23 repos, `OWASP/mastg` canonical): **793 unassigned
+    eligible**, **279 maintainer-filed**, unchanged. Fresh since 21:19Z only Neo `#24965`
+    (epic assigned `neo-dot-dorothy`) and `#24958` (assigned `neo-opus-vega`).
+  - `neomjs/neo#24930` now has a maintainer-acknowledged claimant: `neo-opus-ada` at
+    21:19:42Z said `musaaak` asked first and their PR `#24953` is open → s2 blocker (do not
+    claim). `#24949` remains unassigned with only an unacknowledged external claim
+    (`tadatrolai` 20:14Z; 21:13Z maintainer comment was a body repair), but Neo's
+    one-submission-per-repo-per-day slot is already used by `#24784` and the 1-day cooldown
+    holds. `#24954`/`#24915`/`#24899`/`#24923`/`#24738`/`#24842`/`#24843`/`#24836`/`#24833`
+    remain under the same Neo daily cap/cooldown; `#24710` still OPEN.
+  - Re-verified OPEN linked PRs: `OWASP/pytm#401` (for `#397`, updated 11-15) and `#400`,
+    `asyncapi/parser-js#1268` (for `#876`, updated 11-24) plus `#1182`/`#1184`,
+    `apache/dolphinscheduler#18878`, `openwisp/openwisp-controller#1252`/`#1574`/`#1433`,
+    `OpenRefine#8020`/`#8176`, `kornia/kornia#7100`, `soxoj/maigret#3663`/`#3705`/`#3882`,
+    and musicblocks `#1067`/`#1154`/`#1155`/`#1156`/`#1063`/`#1148`/`#1062`/`#1106`/`#916`/
+    `#1069`/`#1176`/`#1037`/`#1087`. `OWASP/Nest#3483` still unassigned with our pending
+    request (`07:54Z`) unanswered and external comments unchanged (`Er-Sampoorn` 09:29Z);
+    `#4045` remains assignment-gated with the one-pending cap. `OWASP/wrongsecrets#2845`
+    assigned blocker; `kornia#6791` AI/reserved; `OWASP/Threat-Dragon` AI-policy ban;
+    `openwisp` validation/AI-policy gate; no new gates discovered.
