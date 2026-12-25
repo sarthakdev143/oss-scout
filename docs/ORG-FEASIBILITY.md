@@ -608,3 +608,35 @@ wording is read and accepted.
     `#4045` remains assignment-gated with the one-pending cap. `OWASP/wrongsecrets#2845`
     assigned blocker; `kornia#6791` AI/reserved; `OWASP/Threat-Dragon` AI-policy ban;
     `openwisp` validation/AI-policy gate; no new gates discovered.
+- **Cycle 29 verification (2026-12-25 21:29–21:34Z).**
+  - Follow-ups: `OpenRefine/OpenRefine#8191` OPEN/mergeable `blocked`, updated `11:57:26Z`
+    unchanged, 0 comments/reviews/inline; own-repo `umbra#35` (updated 21:21Z) and
+    `doomscroller#3` unchanged with 0 review activity; `neomjs/neo#24784` merged. Assigned
+    open issues for `sarthakdev143`: 0. Scheduler tick at 21:29:59Z clean (0 PRs polled,
+    no tasks, selection skipped: no LLM host).
+  - Pool recount at 21:30Z (23 repos, `OWASP/mastg` canonical): **793 unassigned
+    eligible**, **279 maintainer-filed**, unchanged. Fresh since Cycle 29's predecessor
+    only Neo `#24912` (assigned `Bashamega`), `#24913` (assigned `tadatrolai`), `#24924`
+    (assigned `neo-gemini-julia`), `#24950` (assigned `neo-gemini-maryam`), `#24936`
+    (enhancement), `#24965` (epic, assigned `neo-dot-dorothy`); no new eligible issue
+    elsewhere.
+  - `neomjs/neo#24949` remains unassigned with only the unacknowledged external claim
+    (`tadatrolai` 20:14Z; 21:13Z maintainer comment was a body repair), but Neo's
+    one-submission-per-repo-per-day slot is used by `#24784` and the 1-day cooldown holds.
+    `#24930` has maintainer-acknowledged claimant `musaaak` / PR `#24953` → s2 blocker.
+    `#24954`/`#24915`/`#24899`/`#24842`/`#24843`/`#24836`/`#24833`/`#24738` remain under
+    the same Neo daily cap/cooldown; prerequisite PR `#24710` still OPEN (updated
+    21:00:09Z).
+  - `OWASP/Nest#3483` still unassigned with our pending request (`07:54Z`) unanswered and
+    external comment unchanged (`Er-Sampoorn` 09:29Z); `#4045` remains assignment-gated
+    with the one-pending cap (latest external `AshokTechie` 2026-12-22); `#6333` layout bug
+    under the same gate/cap (latest external comment 14:31Z).
+  - Re-verified OPEN linked PRs: `OWASP/pytm#400`/`#401`/`#382`,
+    `asyncapi/parser-js#1182`/`#1184`/`#1268`, `apache/dolphinscheduler#18878`,
+    `openwisp/openwisp-controller#1252`/`#1574`/`#1433`, `OpenRefine#8020`/`#8176`,
+    `kornia/kornia#7100`, `soxoj/maigret#3663`/`#3705`/`#3882`, musicblocks
+    `#1067`/`#1154`/`#1155`/`#1156`/`#1063`/`#1148`/`#1062`/`#1106`/`#916`/`#1069`/
+    `#1176`/`#1037`/`#1087`, and `neomjs/neo#24710`. `OWASP/wrongsecrets#2845`
+    maintainer-assigned comment stands; `kornia#6791` maintainer-reserved + open PR;
+    `OWASP/Threat-Dragon` AI-policy ban; `openwisp` validation/AI-policy gate; no new
+    gates discovered.
