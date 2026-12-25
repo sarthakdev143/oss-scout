@@ -796,3 +796,42 @@ wording is read and accepted.
     `kornia#7100`, maigret `#3663`/`#3705`/`#3882`, musicblocks `#1067`/`#1154`/`#1155`/
     `#1156`/`#1063`/`#1148`/`#1062`/`#1106`/`#916`/`#1069`/`#1176`/`#1037`/`#1087`/
     `#945`, `neomjs/neo#24710`. No new gates discovered.
+- **Cycle 35 verification (2026-12-25 22:07–22:12Z).**
+  - Follow-ups: `OpenRefine/OpenRefine#8191` OPEN/mergeable `blocked`, updated
+    `11:57:26Z` unchanged, 0 comments/reviews/inline; own-repo `umbra#35` (updated
+    `21:21:16Z`) and `doomscroller#3` (updated `00:07:10Z`) have 0 review activity;
+    `neomjs/neo#24784` merged. Assigned open issues for `sarthakdev143`: 0. Scheduler tick
+    at `2026-12-25T22:07:35.843Z` clean (0 PRs polled, 0 errors, no task; selection
+    skipped: no LLM host).
+  - Pool recount at 22:08Z (23 allow-listed repos, `OWASP/mastg` canonical): **790
+    unassigned eligible**, **276 maintainer-filed** (OWASP 557/179, DTrack 43/14,
+    OpenRefine 22/18, apache 37/21, asyncapi 54/4, openwisp 21/8, musicblocks 14/14,
+    layer5 16/3, freeCodeCamp 9/1, neo 11/11, xerial 3/0, maigret 2/2, kornia 1/1).
+    One lower than Cycle 34 because `neomjs/neo#24915` closed when PR `#24959` merged at
+    `22:05:59Z`. No new unassigned eligible issues after 21:53Z; fresh item
+    `OWASP/owasp-mastg#4052` is external (`NONE`, not maintainer-filed).
+  - Fresh Neo PR blockers: `#24954`→OPEN PR `#24964` (updated `21:52:53Z`),
+    `#24949`→OPEN `#24952` (`22:06:07Z`), `#24899`→OPEN `#24907` (`20:15:14Z`),
+    `#24816`→OPEN `#24973` (`22:03:18Z`), `#24842`→OPEN `#24863` (`18:58:11Z`);
+    `#24738` has OPEN prerequisite `#24710` (`22:06:09Z`); `#24843` has unacknowledged
+    claim `saaranshgarg1` (`17:12:22Z`). All Neo cream bugs remain under the rule 7b
+    one-submission-per-repo-per-day slot (used by `#24784`, merged `16:35:27Z`) and
+    1-day cooldown to 2026-12-26 16:35Z.
+  - `OWASP/Nest#3483` still unassigned with our single pending assignment request
+    (`07:54:17Z`) unanswered and latest external comment unchanged (`Er-Sampoorn`
+    `09:29:00Z`); `#4045`/`#5184`/`#3663`/`#2861` remain assignment-gated under the
+    one-pending cap (`#2861` also linked OPEN `#3056`); `#6333` layout-thin under s3b;
+    `#3934`/`#3898` stale (>180d); fresh `#6371`/`#6067`/`#6376` not maintainer-filed.
+  - Re-verified blockers: `OWASP/pytm#373` already fixed by merged PR `#392`;
+    `#396`/`#397`→OPEN PRs `#400`/`#401` (+ `#395`); `OWASP/wrongsecrets#2845` maintainer
+    comment assigns `@shreyapatil22-hub` and `#37` maintainer-acks their challenge claim;
+    `asyncapi/parser-js#876`→OPEN `#1268`/`#1184`, `#878`→OPEN `#1182`, `#403`→OPEN
+    `#1135`; `apache/dolphinscheduler#18819`→OPEN `#18878`; `openwisp` validation/AI-policy
+    gate + OPEN PRs `netjsonconfig#448`/`#1252`/`#1574`/`#1433`; `kornia#6791` reserved +
+    OPEN `#7100`; `soxoj/maigret#3547` acknowledged claimant `hakarrr` + OPEN
+    `#3663`/`#3705`/`#3882`; `#3794` all sites claimed or verified no public profile URL;
+    musicblocks `#885`→`#1067`, `#1145`→`#1155`, `#1046`→`#1062`, `#1052`→`#1063`/`#1148`/
+    `#1082`, `#876`→`#916`/`#1069`, `#878`→`#1087`, `#880`→`#1069`/`#1176`, `#874`→`#1037`,
+    `#679`→`#945`, `#886` assigned `sarthakdev143-lite`; `OpenRefine#230` covered by our
+    OPEN `#8191` and `#6289`→OPEN `#8020`/`#8176`; `freeCodeCamp#65887` feature with OPEN
+    `#69817`/`#71577`. No new gates discovered.
