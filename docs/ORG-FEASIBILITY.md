@@ -201,3 +201,9 @@ wording is read and accepted.
   is mostly `TEMPORARILY-BLOCKED-FROM-ASSIGNMENT` content/tests/demo items; #4034 has the issue
   author's own pending assignment-request comment and no open PR; #4077/#4052/#4039 are
   author-claimed content/test tasks. Assignment-gated; no clean request target this cycle.
+- **kornia/kornia — maintainer-reserved issue gate.** #6791's body states: "This issue is reserved
+  for a maintainer implementation. It came up while reviewing #6787, and the fix follows that PR's
+  design. A PR against this issue from outside the maintainer team will be closed and pointed here."
+  Even with a provable wrong-output bug (`CenterCrop3D`/`RandomCrop3D` crop the wrong slice of deep
+  float16/bfloat16 volumes) and label `bug,size:S`, outside work is not accepted; open PR #7100 is
+  also present. Treat maintainer-reserved issues as non-workable regardless of labels.
