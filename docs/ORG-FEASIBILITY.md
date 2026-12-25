@@ -359,3 +359,22 @@ wording is read and accepted.
     defect; cleanup-only removal was not submitted.
   - `OWASP/Nest#3483` still has no maintainer reply to our pending request; `#4045` remains
     assignment-gated and blocked by the one-pending-request-per-repo cap.
+- **Cycle 19 fresh verification (2026-12-25 15:56–16:00Z).**
+  - Pool re-sweep (23 allow-listed repos, unassigned target-labeled; all OWASP pinned): 791
+    issues (724 excluding gated Threat-Dragon), 275 maintainer-filed (223 excluding
+    Threat-Dragon). No new maintainer-filed target issue since 15:44Z.
+  - `neomjs/neo#24784` head `235e5bcee2`: maintainer ack at 15:45Z, no new actionable review;
+    `baseline / guards` and `baseline / PR baseline` SUCCESS, `components (1/3)`/`(3/3)` still
+    IN_PROGRESS at 15:56Z; 3 issue comments, 0 reviews/inline. Prerequisite PR `#24710` for
+    `#24738` still OPEN (updated 15:23Z). Unassigned curated cream `#24829`/`#24828`/`#24821`/
+    `#24806`/`#24816`/`#24789`/`#24802` remain blocked by Neo's open-PR slot, one-per-day
+    submission and one-open-claim caps.
+  - `OWASP/Nest#3483` still unassigned with no maintainer reply to our pending request
+    (07:54Z; external claimant comment 09:29Z unchanged); `#4045` remains assignment-gated with
+    the one-pending-request cap (external claimant 2026-12-22; earlier PR `#5101` closed).
+  - Re-verified OPEN linked PR blockers: `OWASP/pytm#400`/`#401`, `apache/dolphinscheduler#18878`,
+    `asyncapi/parser-js#1182`/`#1184`/`#1268`, `openwisp/openwisp-controller#1252`/`#1574`/`#1433`,
+    `OpenRefine/OpenRefine#8020`/`#8176`, `soxoj/maigret#3663`/`#3705`/`#3882`/`#3864`/`#3865`,
+    `sugarlabs/musicblocks-v4#1067`/`#1155`/`#916`. `OWASP/wrongsecrets#2845` maintainer-assigned
+    comment (2026-12-23) and `soxoj/maigret#3547` acknowledged claimant (`hakarrr`, 2026-11-30)
+    remain s2 claimant blockers.
