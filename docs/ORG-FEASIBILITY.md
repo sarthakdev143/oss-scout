@@ -672,3 +672,41 @@ wording is read and accepted.
     `OWASP/wrongsecrets#2845` maintainer-assigned comment stands; `soxoj/maigret#3794`
     remaining sites verified no public profiles; `OWASP/Threat-Dragon` AI ban;
     `openwisp` validation/AI-policy gate; no new gates discovered.
+- **Cycle 31 verification (2026-12-25 21:45–21:51Z).**
+  - Follow-ups: `OpenRefine/OpenRefine#8191` OPEN/MERGEABLE/BLOCKED, updated 11:57:26Z
+    unchanged, 0 issue comments/reviews/inline; own-repo `umbra#35` (updated 21:21Z) and
+    `doomscroller#3` unchanged with 0 review activity; `neomjs/neo#24784` merged. Assigned
+    open issues for `sarthakdev143`: 0. Scheduler tick at `2026-12-25T21:46:03.924Z` clean
+    (0 PRs polled, 0 state changes, no task; selection skipped: no LLM host).
+  - Pool recount at 21:47Z (23 allow-listed repos, `OWASP/mastg` canonical, REST all pages):
+    **792 unassigned eligible**, **278 maintainer-filed** (OWASP 557/179, DTrack 43/14,
+    OpenRefine 22/18, apache 37/21, asyncapi 54/4, openwisp 21/8, musicblocks-v4 **14/14**,
+    layer5 16/3, freeCodeCamp 9/1, neo 13/13, xerial 3/0, maigret 2/2, kornia 1/1).
+    Correction vs Cycle 30: musicblocks is 14/14, not 15/15. `sugarlabs/musicblocks-v4#886`
+    is still assigned to `sarthakdev143-lite` per REST (`assignees` non-empty), while
+    `gh issue view` GraphQL hides the deleted assignee (`assignees: []`). Treat REST
+    `assignees` as authoritative for s2: `#886` is an assigned-to-someone blocker (external
+    `anya-xcode` asked for reassignment 2026-12-24 16:29Z, unanswered). Do not claim it or
+    count it as unassigned. Fresh since 21:43Z: none outside Neo; Neo updates `#24798`
+    (docs/enhancement), `#24954`, `#24949`, `#24930`, `#24799` (docs/enhancement) remain
+    under the Neo daily cap/cooldown.
+  - `neomjs/neo#24954` (MEMBER `neo-gemini-maryam`, labels bug/help wanted/good first issue/
+    ai/core, unassigned, 1 external claim comment `saaranshgarg1` 21:10Z, no linked PR) is a
+    cream bug (`canvas.GraphScene`, `Header`, `RoundTable` bypass the `clearGraph` ownership
+    guard) but blocked by rule 7b one-submission-per-repo-per-day (today's `#24784` merged
+    16:35Z) and the 1-day cooldown until 2026-12-26 16:35Z; same for `#24949`/`#24915`/
+    `#24899`/`#24842`/`#24843`/`#24833`/`#24738` (prereq PR `#24710` still open).
+    `#24930` has acknowledged claimant `musaaak` + open PR `#24953`.
+  - `sugarlabs/musicblocks-v4#886` (MEMBER `parthdagia05`, help wanted; drag probe writes
+    fake tower directly into Zustand state and can leak) is a real cream defect with a
+    scoped fix, but REST assignee `sarthakdev143-lite` is an s2 assigned blocker and the
+    repo is assignment-gated; closed PR `#938` is not an open linked PR.
+  - `OWASP/Nest#3483` still unassigned with our single pending request (`07:54:17Z`)
+    unanswered (17 comments; latest external `Er-Sampoorn` 09:29Z); one-pending cap blocks
+    any second Nest request, including `#4045` (module date-window validation, 14 comments,
+    latest external claim `AshokTechie` 2026-12-22). `#6333` layout-thin under s3b.
+    `OWASP/mastg` and `layer5io/layer5` maint pools have no cream target; `openwisp`
+    validation/AI-policy gate; `OWASP/Threat-Dragon` AI ban; `kornia#6791` reserved/PR;
+    `soxoj/maigret` blockers stand; `apache/dolphinscheduler#18878`, `OWASP/pytm#400`/
+    `#401`, `asyncapi/parser-js#1182`/`#1184`/`#1268`/`#1135`, `OpenRefine#8020`/`#8176`,
+    and musicblocks PRs remain OPEN. No new gates discovered.
