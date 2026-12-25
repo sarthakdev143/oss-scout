@@ -14,6 +14,11 @@ The 8x VPS is gone. The contributor loop now runs on GitHub Actions, free for th
 - A failed run does **not** chain (no fail-fast hot loop); the cron backstop covers it. Known
   intermittency: `opencode auth import` can stall on plugin activation — the Credentials step
   runs it detached with a timeout and verifies auth state instead of trusting its exit code.
+- **Commit identity:** workflow git identity is `sarthakdev143 <148764141+sarthakdev143@users.noreply.github.com>`.
+  GitHub attributes commits by email; the noreply address links to `sarthakdev143`, whereas
+  `sarthakdev143.official@gmail.com` links to the dead predecessor `sarthakdev143-lite`
+  (PR OpenRefine#8191's commit shows exactly that mismatch). The agent prompt mandates the
+  noreply identity in every fresh clone before committing.
 - `concurrency: oss-scout-daily` — never two runs at once; a queued successor waits its turn.
 - `timeout-minutes: 340` — under the 6h job ceiling.
 - **A run opens its own window from when the job actually starts.** GitHub's scheduler is late in

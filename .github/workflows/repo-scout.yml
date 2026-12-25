@@ -65,7 +65,7 @@ jobs:
             exit 0
           fi
           git config user.name "sarthakdev143"
-          git config user.email "sarthakdev143.official@gmail.com"
+          git config user.email "148764141+sarthakdev143@users.noreply.github.com"
           git add oss-scout.config.autopilot.json
           git commit -m "config: weekly repo-scout refresh of the allow-list"
           git push

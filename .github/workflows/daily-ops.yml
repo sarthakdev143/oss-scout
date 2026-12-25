@@ -46,7 +46,7 @@ jobs:
       - name: Git identity for daily commits
         run: |
           git config user.name "sarthakdev143"
-          git config user.email "sarthakdev143.official@gmail.com"
+          git config user.email "148764141+sarthakdev143@users.noreply.github.com"
 
       - name: Bun
         uses: oven-sh/setup-bun@v2
@@ -270,7 +270,7 @@ jobs:
             exit 0
           fi
           git config user.name "sarthakdev143"
-          git config user.email "sarthakdev143.official@gmail.com"
+          git config user.email "148764141+sarthakdev143@users.noreply.github.com"
           git add MERGED-PRS.md
           git commit -m "docs: update MERGED-PRS.md showcase"
           git pull --rebase origin main

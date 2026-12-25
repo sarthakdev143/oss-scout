@@ -58,7 +58,7 @@ jobs:
           { printf 'GITHUB_TOKEN=%s\n' "$READ_TOKEN"; printf 'OSS_SCOUT_WRITE_TOKEN=%s\n' "$WRITE_TOKEN"; printf 'GH_TOKEN=%s\n' "$WRITE_TOKEN"; } > "$HOME/.oss-scout-env"
           printf '%s' "$OPENCODE_AUTH_B64" | base64 -d | opencode auth import
           git config --global user.name "sarthakdev143"
-          git config --global user.email "sarthakdev143.official@gmail.com"
+          git config --global user.email "148764141+sarthakdev143@users.noreply.github.com"
 
       - name: Verify the model answers
         run: |
