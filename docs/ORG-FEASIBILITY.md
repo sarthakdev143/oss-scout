@@ -290,3 +290,12 @@ wording is read and accepted.
   one-open-PR slot is occupied by our #24784 (issue #24780), the one-submission-per-repo-per-day
   rule is already used, and the one-open-curated-claim cap remains consumed; no claim or PR was
   opened. Recheck after #24784 merges or closes.
+- **neomjs/neo curated batch update (2026-12-25 12:35–12:38Z).** #24792 received an external
+  `/claim` comment from `Lazorisnotgood` at 12:33:52Z (still unassigned at 12:38Z); #24789–#24791
+  remain unassigned with 0 comments. Prerequisite PR #24710 for #24738 is still OPEN/blocked
+  (updated 12:23:29Z), so #24738 stays gated. Repo caps/cooldown unchanged.
+- **kornia/kornia new evidence (2026-12-25 12:35–12:38Z).** #7139 (PyTorch 2.16 TorchScript /
+  Canny ONNX regression) is external-filed (`NONE`), so it fails the maintainer-filed rule; the
+  maintainer also confirmed it and opened PR #7146 to implement the Canny fix. #4555 is a
+  maintainer-filed design discussion without a target label, so it is not eligible under s1/s3b.
+  No actionable kornia target.
