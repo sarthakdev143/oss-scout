@@ -710,3 +710,20 @@ wording is read and accepted.
     `soxoj/maigret` blockers stand; `apache/dolphinscheduler#18878`, `OWASP/pytm#400`/
     `#401`, `asyncapi/parser-js#1182`/`#1184`/`#1268`/`#1135`, `OpenRefine#8020`/`#8176`,
     and musicblocks PRs remain OPEN. No new gates discovered.
+- **Cycle 32 sweep (2026-12-25 21:51–21:53Z).** All 23 allow-listed repos: **791**
+  unassigned eligible / **277** maintainer-filed (OWASP 557/179: Nest 360/43, mastg
+  115/77, Threat-Dragon 67/52 gated, pytm 10/3, wrongsecrets 4/3, OWASP-Hunting 1/1,
+  wstg 0/0; DependencyTrack 43/14; OpenRefine 22/18; apache 37/21; asyncapi 54/4;
+  openwisp 21/8; musicblocks-v4 14/14; layer5 16/3; freeCodeCamp 9/1; neo 12/12;
+  xerial 3/0; maigret 2/2; kornia 1/1). `neomjs/neo#24930` was assigned to `musaaak` at
+  21:51:25Z (removed from unassigned pool); `#24789` remains closed (16:35:40Z);
+  `#24949`/`#24954`/`#24915`/`#24899`/`#24842`/`#24843`/`#24833` remain unassigned cream
+  but blocked by the Neo daily slot/cooldown and one-open-claim cap (`#24738` prereq PR
+  `#24710` still open). `sugarlabs/musicblocks-v4#886` remains assigned to
+  `sarthakdev143-lite` per REST (assignment gate + s2 assigned blocker). `OWASP/Nest#3483`
+  remains unassigned with our single unanswered request (07:54:17Z; latest external
+  `Er-Sampoorn` 09:29Z); `#4045` blocked by the one-pending cap. Re-verified all OPEN
+  linked PR blockers (`OWASP/pytm#400`/`#401`, parser-js `#1268`/`#1182`/`#1184`/`#1135`,
+  `apache/dolphinscheduler#18878`, openwisp `#1252`/`#1574`/`#1433` and upstream
+  `netjsonconfig#448`, `kornia#7100`, `soxoj/maigret#3663`/`#3705`/`#3882`,
+  `OpenRefine#8020`/`#8176`, all 13 musicblocks PRs). No new gates discovered.
