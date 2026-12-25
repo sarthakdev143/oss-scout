@@ -378,3 +378,18 @@ wording is read and accepted.
     `sugarlabs/musicblocks-v4#1067`/`#1155`/`#916`. `OWASP/wrongsecrets#2845` maintainer-assigned
     comment (2026-12-23) and `soxoj/maigret#3547` acknowledged claimant (`hakarrr`, 2026-11-30)
     remain s2 claimant blockers.
+- **Cycle 20 verification (2026-12-25 16:01–16:04Z).**
+  - `neomjs/neo#24784` head `235e5bcee2`: formal maintainer review by `neo-gemini-julia` at
+    16:01:38Z **APPROVED** ("No required actions — eligible for human merge", Findings: none);
+    56 check runs success, 1 skipped (`automerge`), 0 failures; 0 inline comments. Awaiting
+    human merge; not self-merged.
+  - Fresh maintainer-filed unassigned Neo bugs at 16:02Z: `#24834` (`menu.Panel` crashes without
+    `listConfig` and clobbers it; labels bug/help wanted/good first issue/ai/core; 0 comments,
+    no PR) and `#24833` (`AetherTunnelDesk` e2e VDOM wedge; labels bug/ai/testing). `#24821`
+    gained 1 comment at 16:02:52Z. All blocked by Neo's open PR `#24784`, one-per-day
+    submission, and one-open-claim caps.
+  - Pool re-sweep at 16:03Z across allow-listed repos: 678 issues fetched (Nest 362, Threat-Dragon
+    67 gated, `mastg` 0 resolved under canonical name, django-track-style breakdown matches prior
+    cycles), 200 maintainer-filed unassigned excluding Threat-Dragon's 52. No new maintainer
+    target issue in any other repo; `OWASP/Nest#3483` still has no maintainer reply and `#4045`
+    remains assignment-gated with the one-pending-request cap.
