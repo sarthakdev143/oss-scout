@@ -221,3 +221,15 @@ wording is read and accepted.
   Even with a provable wrong-output bug (`CenterCrop3D`/`RandomCrop3D` crop the wrong slice of deep
   float16/bfloat16 volumes) and label `bug,size:S`, outside work is not accepted; open PR #7100 is
   also present. Treat maintainer-reserved issues as non-workable regardless of labels.
+- **neomjs/neo — claim/assignment gate + prerequisite evidence (2026-12-25).** CONTRIBUTING.md
+  requires commenting on a curated issue to claim it (the bot assigns the first eligible claimant)
+  or waiting for maintainer validation/assignment on other issues, with one open curated claim at a
+  time; the PR must also use the `Resolves #<id>` body structure and an `Authored by` model line.
+  #24738 (tree accordion Left/Right act on the selected rather than focused row) is a cream bug,
+  but its own rationale says "Ready for a contributor once #24710 is merged"; prerequisite PR
+  #24710 remains OPEN with `CHANGES_REQUESTED` (updated 2026-12-25T08:14Z). Treat #24738 as blocked
+  until #24710 merges; do not claim unblocked.
+- **openwisp/openwisp-controller #1478 evidence (2026-12-25).** `Template.clean()` one-write-late
+  bug now has an open linked PR #1574 (2026-12-23) and still has no validated-project membership;
+  blocked by both s2 (open linked PR) and the recorded validation/AI-policy gate. Recheck open PRs
+  before considering any openwisp bug.
