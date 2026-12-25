@@ -245,3 +245,15 @@ wording is read and accepted.
   (regression tests #374, merged 2026-11-18) add `_is_set`/`_copy_default` so defaults no longer
   overwrite explicit flow `protocol`/`dstPort`/`isEncrypted`; the open issue is not a remaining
   defect despite a 2026-10-29 commenter claim. Treat as already fixed, not a candidate.
+- **OpenRefine #6289 — linked open PRs (2026-12-25 11:42Z).** Timeline cross-references show
+  two OPEN PRs: #8020 ("Fix layout thrashing in expression preview (#6289)") and #8176 ("Limit
+  initial layout of long expression preview values"). The issue is an s2 linked-open-PR
+  blocker independent of our open PR #8191 occupying OpenRefine's one-open-PR slot.
+- **Re-verified s2 blockers (2026-12-25 11:42Z).** `OWASP/pytm` #396→open PR #400,
+  #397→open PR #401, #381→open PR #382; `soxoj/maigret` #3547→open PRs #3663/#3705/#3882 and
+  #3794→open PRs #3864/#3865; `OWASP/wrongsecrets` #2845 maintainer comment "assigned to
+  @shreyapatil22-hub"; `apache/dolphinscheduler` #18819→open PR #18878; `neomjs/neo` #24738
+  prerequisite PR #24710 still OPEN with CHANGES_REQUESTED (11:10Z) and the fresh curated
+  batch #24755–#24770 was claimed/assigned within minutes. `OWASP/Nest` #3483 still has no
+  maintainer reply to our single pending assignment request (07:54Z); #6333/#5184 remain
+  thin cosmetic/layout items with multiple claimants.
