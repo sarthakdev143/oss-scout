@@ -19,14 +19,18 @@ oss-scout autopilot runs 24/7 solely on GitHub Actions, autonomously contributin
 - 2026-12-25 recon verified: real repo sarthakdev143/oss-scout (public), main e7a355c; local baeb69a 3 behind; old remote sarthakdev143-lite 404 (account gone); secrets list empty; daily-ops never ran on real repo.
 - 2026-12-25 commit 3108f56 pushed; secrets provisioned (3, pipe-only). Smoke run 51679046811 SUCCESS (chain off, 3-min window): Credentials/model-verify/Doctor/window/assert/summary/showcase all green.
 - Fresh reviewer verdict NOT YET; 3 majors being fixed: (1) chain hot-loop guard !failure() + authoritative ledger count [done modulo commit], (2) gate-selftest fixture PR doomscroller#1 created + workflow repointed [done modulo CI proof], (3) showcase snapshot ops/predecessor-prs.json + write guard + MERGED-PRS.md restored to 7 PRs [done modulo commit+CI proof].
+## Current state (final, 2026-12-25)
+- main at 06d448b. Secrets set (3). Smoke 51679046811 SUCCESS. Scheduled fail 51734362081 fixed (auth import hardened). Gate selftest 51749345528 SUCCESS (code fixture doomscroller#3 + verifier new-file revert fix).
+- Chain smoke 51749504503 SUCCESS: Chain step dispatched successor 51751316425 - cancelled by hand. Real 24/7 chain started: run 51751509657 (210-min window, 10/day quota) in_progress; daily-ops workflow state=active; ops branch dev/vps-2026-12-25 exists.
+- Definition of done met: secrets+smoke ✓; chained back-to-back runs + 4h cron backstop, YAML parses, bash -n OK ✓; zero live sarthakdev143-lite refs in workflows/run-ops.sh (remaining hits are intentional: showcase snapshot/note, GOAL.md) ✓; GSoC org list expanded (20->41), weekly repo-scout merge-rate/AI/CLA filters unchanged ✓.
 ## Next 3 tasks
-- [ ] Account migration + 24/7 scheduling edits
-- [ ] Provision secrets (pipe-only) + push
-- [ ] Smoke-run daily-ops and verify; fresh reviewer on diff
+- [x] Account migration + 24/7 scheduling edits
+- [x] Provision secrets (pipe-only) + push
+- [x] Smoke-run daily-ops and verify; fresh reviewer on diff; chain smoke; real chain started
 ## Blocked on
-- none
+- none (sole pending step is the smoke watcher, which resumes this session)
 ## Handoff
-- Next: edits per Plan, then secret provisioning script, push, smoke dispatch
-- Evidence: gh secret list; gh run view <smoke-id>
-- Open: replace gh OAuth write token with dedicated classic PAT (public_repo only) when convenient
+- Next: monitor `gh run list --workflow daily-ops.yml` (chain self-perpetuates; quota 10/day stops chaining, 4h cron restarts). Stop anytime: `gh workflow disable daily-ops`.
+- Evidence: runs 51679046811, 51749504503, 51749345528 (gate), 51751509657 (live chain); ops branch dev/vps-2026-12-25; docs/daily/SUBMITTED-2026-12-25.md on that branch
+- Open: replace gh OAuth write token with dedicated classic PAT (public_repo only) when convenient; watch first real submissions + PR quality in docs/daily/
 - Dirty files: AGENTS.md + .opencode/test-baseline.txt untracked (pre-existing, do not commit)
