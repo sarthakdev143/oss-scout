@@ -528,3 +528,31 @@ wording is read and accepted.
     `@shreyapatil22-hub`; `DependencyTrack` maint pool is features/spikes/docs; `apache`
     dolphinscheduler has no unblocked cream bug; `soxoj/maigret#3547` acknowledged claimant
     + OPEN PRs; `kornia/kornia#6791` maintainer-reserved. No new gates discovered.
+- **Cycle 26 verification (2026-12-25 16:40–16:43Z).**
+  - `OpenRefine/OpenRefine#8191` unchanged (OPEN/mergeable/BLOCKED, updated 11:57:26Z, 0
+    comments/reviews/inline); own-repo `umbra#32` and `doomscroller#3` unchanged. `neomjs/neo`
+    `#24784` remains merged (16:35:27Z). No assigned issues (`assignee:sarthakdev143` => 0).
+  - Fresh maintainer-filed unassigned Neo cream bugs at 16:39Z: `#24843`
+    (`menu.List#showSubMenu` drops `windowId`; labels `bug,help wanted,good first issue,ai,core`)
+    and `#24842` (`dialog.Base#maximized/#modal` drop `vdom.cls` on `cls` writes; same labels),
+    both 0 comments and no linked PR; both blocked by Neo's one-submission-per-repo-per-day
+    cap (already used by `#24784`) and 1-day cooldown. `#24845` and `#24844` were assigned to
+    `neo-gemini-julia` at 16:40Z; `#24837` was assigned to `TuanChill` at 16:38:15Z after the
+    bot acknowledged the claim; `#24789` closed completed at 16:35:40Z by `tobiu` (PR `#24808`
+    still open).
+    `#24836`/`#24833` remain unassigned cream but same Neo daily cap/cooldown.
+  - Pool recount at 16:40Z (23 allow-listed repos, `OWASP/mastg` canonical):
+    **794** unassigned (**727** excluding gated Threat-Dragon), **277** maintainer-filed
+    (**225** excluding Threat-Dragon); net unchanged (Neo traded `#24837` and `#24789` for
+    `#24842`/`#24843`). Fresh non-Neo items were only kornia maintainer PRs and Neo PRs
+    (`#24808`, `#24841`); no new maintainer-filed target issue elsewhere.
+  - Re-verified OPEN blockers: `asyncapi/parser-js#1182`/`#1184`/`#1268`,
+    `OWASP/pytm#400`/`#401`/`#382`, `apache/dolphinscheduler#18878`,
+    `openwisp/openwisp-controller#1252`/`#1574`/`#1433`, `OpenRefine#8020`/`#8176`,
+    `kornia/kornia#7100`, `soxoj/maigret#3663`/`#3705`/`#3882`/`#3864`/`#3865`,
+    `neomjs/neo#24710`. `OWASP/Nest#3483` still has no maintainer reply to our pending
+    request (07:54Z; external comment 09:29Z unchanged); `#4045` remains assignment-gated
+    with the one-pending cap. `sugarlabs/musicblocks-v4#1145` subissues are assigned/open-PR
+    (`#1146` assigned `WadekarPrashant`; `#1147`→OPEN PR `#1155`; `#1151`→OPEN PR `#1156`)
+    and `#1046` subissues fixed/open PR `#1062`/`#1106`; no new assignment request target.
+    No new gates discovered.
