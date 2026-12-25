@@ -276,9 +276,17 @@ wording is read and accepted.
   date-window data-integrity bug; maintainer-filed, unassigned) has no open linked PR (PR #5101
   is closed) but Nest remains assignment-gated and max 1 pending request per repo forbids a
   second request; the 12-22 comment is an external claim. No new Nest request or PR.
-- **False-positive audit note (2026-12-25 cycle 12).** Post-cycle audit of
+- **False-positive audit note (2026-12-25 cycle 12, re-confirmed cycle 13).** Post-cycle audit of
   `neomjs/neo#24784` flagged `disclosure: VIOLATION` and `tests: NONE` because the audit shell
   resolved `GH_TOKEN` to the rate-limited `sarthakdev143-lite` token and `gh pr view` returned
   empty. Re-verified with valid `GITHUB_TOKEN` (`sarthakdev143`): exact disclosure line present,
   diff includes `src/collection/Base.mjs` + `test/playwright/unit/collection/SorterReconciliation.spec.mjs`.
-  Violation cleared; no PR body change needed.
+  Cycle 13 corrected the stale false-positive entry in `docs/daily/AUDIT-2026-12-25.md` so the
+  post-cycle audit does not regenerate the violation; no PR body change needed.
+- **neomjs/neo fresh curated batch (2026-12-25 12:19Z).** Four new maintainer-filed curated
+  cream bugs (#24789 `RecordFactory#parseRecordValue`, #24790 `ComboBox#afterSetStore`, #24791
+  `TreeStore#expand`, #24792 `Chip#onListItemSelectionChange`) were opened at 12:19:09–13Z and
+  remained unassigned with 0 comments at the 12:21Z sweep. They are eligible under s2, but Neo's
+  one-open-PR slot is occupied by our #24784 (issue #24780), the one-submission-per-repo-per-day
+  rule is already used, and the one-open-curated-claim cap remains consumed; no claim or PR was
+  opened. Recheck after #24784 merges or closes.
