@@ -319,3 +319,26 @@ wording is read and accepted.
   - Pool count at 12:46Z with case-insensitive target labels: 783 unassigned s1 pool (716
     excluding gated Threat-Dragon), 270 maintainer-filed (218 excluding Threat-Dragon). No new
     maintainer-filed target items.
+- **neomjs/neo PR #24784 guard follow-up (2026-12-25 15:40–15:50Z).** Maintainer feedback at
+  12:54Z required block alignment and file-size ratchet guards. Push `235e5bcee2` ran
+  `check-block-alignment --fix`, trimmed `Base.mjs` to 1000 code lines, and removed its
+  now-below-target entry from `buildScripts/util/file-size-baseline.json` (a file that drops to
+  or below the 1000-line target must drop its baseline row). Docker verification: collection
+  suite 114 passed before and after; `check-block-alignment` exit 0; `check-file-sizes --base
+  HEAD~1` 0 violations; `check-coding-guidelines` OK. Reply:
+  `https://github.com/neomjs/neo/pull/24784#issuecomment-8070204659`. PR body net LOC updated to
+  +197.
+- **neomjs/neo fresh curated batch (2026-12-25 15:44Z).** Maintainer-filed unassigned cream bugs
+  `#24829` (form.setValues cannot uncheck same-name checkbox group), `#24828` (TreeStore#filter
+  / updateSiblingStats duplicate recordChange), `#24821` (SchedulerDraftMovesGuide), `#24806`
+  (Calendar edit form stale week), and `#24816` (Billiard reset status) all have 0 comments and
+  no linked PR at 15:44Z, but remain blocked by our open PR `#24784`, the already-used
+  once-per-repo-per-day submission, and Neo's one-open-curated-claim cap. Recheck after `#24784`
+  merges or closes; check assignees/comments immediately before claiming.
+- **OWASP/Nest assignment status (2026-12-25 15:44Z).** `#3483` remains unassigned with no
+  maintainer reply to our single pending request (07:54Z; only external claimant comment at
+  09:29Z). `#4045` remains assignment-gated and blocked by the one-pending-request-per-repo cap.
+  `#6333` is cosmetic/layout thin with 9 comments; `#5184` is layout thin.
+- **External-only fresh issues (2026-12-25 15:44Z).** `OWASP/Nest#6371` (`CONTRIBUTOR`, no target
+  labels), `apache/dolphinscheduler#19015`/`#19016` (`NONE`, bug/Waiting for reply), and
+  `OWASP/wrongsecrets#1715` (`renovate[bot]`) fail rule a/s1 and are not candidates.
