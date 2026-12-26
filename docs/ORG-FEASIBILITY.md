@@ -1588,3 +1588,33 @@ wording is read and accepted.
     `2026-12-25T09:29:00Z`); `#6333` layout-thin/assignment-gated; `#6310` external above.
     Other gates and linked-PR blockers unchanged from Cycles 23–24. No new gates discovered;
     zero submissions this cycle.
+- **Cycle 26 verification (2026-12-26 15:34–15:40Z).**
+  - Follow-ups: `OpenRefine/OpenRefine#8191` OPEN/`mergeable_state=blocked`, head `670a84f65f`,
+    updated `2026-12-25T11:57:26Z`, 0 issue comments/reviews/inline; own-repo
+    `sarthakdev143/doomscroller#3` OPEN/`unstable`, head `b51db1965a`, updated
+    `2026-12-25T00:07:10Z`, 0/0/0; `sarthakdev143/umbra#36` MERGED
+    (`2026-12-26T00:42:15Z`); `neomjs/neo#24784` MERGED (`2026-12-25T16:35:27Z`). Assigned
+    open issues for `sarthakdev143`: 0. Scheduler tick at `2026-12-26T15:35:31.830Z` clean
+    (leader yes; followup polled 0 PRs, 0 state changes, 0 errors; autoApprove 0/0;
+    discovery 0 added/0 known/230 skipped; screening 0; no task; selection skipped: no LLM
+    host). Note: `GH_TOKEN` is a separate user token whose GraphQL quota is exhausted;
+    `GITHUB_TOKEN` is valid with full REST/search/graphql quota.
+  - Pool: independent full REST scan confirmed **270 maintainer-filed** unassigned issues
+    (193 non-mastg + 77 `OWASP/mastg`; pool total 793 per 15:31Z recount). Fresh delta since
+    `2026-12-26T15:31:00Z` through 15:36Z: `OWASP/Nest#6379` and `#6383` (external `NONE`,
+    label `bug`, unassigned → ineligible rule a/s1 + Nest assignment gate/one-pending cap),
+    `neomjs/neo#24968` (MEMBER, label `ai` only, title `[Evidence only · not claimable]` →
+    not claimable + cooldown), PRs `kornia#7167` and `neomjs/neo#25065`. No new eligible
+    issue.
+  - Re-verified blockers: `neomjs/neo#24899` timeline → OPEN `#24907` (`2026-12-25T20:15:14Z`)
+    + OPEN `#25064`; `#24842` timeline → OPEN `#24863` (+ closed `#24838`/`#24841`); `#22384`
+    claim released `13:15:22Z`, no OPEN linked PR (`#24310` closed unmerged), but body witness
+    gate says "Without one, this issue stays the record of the gap and no code changes"; all
+    under Neo 1-day cooldown until `2026-12-26T16:35Z`. `OpenRefine#6289`→OPEN `#8020` +
+    `#8176`; `#588`→OPEN `#8190`; `#672` stale + slot; `#8191` open slot.
+    `OWASP/Nest#3483` pending request `2026-12-25T07:54:17Z` unanswered (latest external
+    comment `Er-Sampoorn` `2026-12-25T09:29:00Z`); `#4045`/`#5184`/`#3663`/`#2861` assignment-
+    gated under one-pending cap; `#6333` layout-thin. Other gates and OPEN linked-PR blockers
+    unchanged from Cycles 23–25 (openwisp validation/AI gate + unvalidated #1396/#1419/#1339;
+    Threat-Dragon AI ban; kornia reserved/AI; musicblocks cream items have OPEN PRs; maigret
+    #3794 unverifiable sites / k4). No new gates discovered; zero submissions this cycle.
