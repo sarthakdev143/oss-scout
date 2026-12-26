@@ -1522,3 +1522,38 @@ wording is read and accepted.
     `soxoj/maigret#3547` acknowledged claimant `hakarrr` + open PRs; `#3794` remaining
     sites have no verifiable public profile URL (k4). No new gates discovered; zero
     submissions this cycle.
+- **Cycle 24 verification (2026-12-26 15:21–15:28Z).**
+  - Follow-ups: `OpenRefine/OpenRefine#8191` OPEN/MERGEABLE/BLOCKED, head `670a84f65f`,
+    `REVIEW_REQUIRED`, updated `2026-12-25T11:57:26Z`, 0 issue comments/reviews/inline;
+    own-repo `sarthakdev143/doomscroller#3` OPEN/MERGEABLE/`unstable`, updated
+    `2026-12-25T00:07:10Z`, 0/0/0; `sarthakdev143/umbra#36` MERGED (`2026-12-26T00:42:15Z`);
+    `neomjs/neo#24784` MERGED (`2026-12-25T16:35:27Z`). Assigned open issues for
+    `sarthakdev143`: 0. Scheduler tick at `2026-12-26T15:22:07.468Z` clean (0 PRs polled,
+    0 errors; discovery 0 added/230 skipped; screening 0; no task; selection skipped: no LLM
+    host).
+  - Pool: independent paginated full REST recount at 15:23Z over all 23 allow-listed repos
+    (`OWASP/mastg` canonical; pinned OWASP/* all unassigned issues; case-insensitive target
+    labels) confirmed **793 unassigned eligible / 270 maintainer-filed** (OWASP 564/179:
+    Nest 367/43, mastg 115/77, Threat-Dragon 67/52 gated, pytm 10/3, wrongsecrets 4/3,
+    OWASP-Hunting 1/1, wstg 0/0; asyncapi 55/4; DependencyTrack 43/14; apache 37/21;
+    OpenRefine 22/18; openwisp 21/8; layer5 17/3; sugarlabs 14/14; freeCodeCamp 9/1;
+    neo 5/5; xerial 3/0; soxoj 2/2; kornia 1/1). Fresh delta since 15:10Z was zero for pool
+    items; activity to 15:26Z was open PRs only (`OWASP/wstg#1918`, `kornia#7171`/`#7178`/
+    `#7172`, `neomjs/neo#25068`/`#25067`, `OWASP/Nest#6025`, `DependencyTrack#8348`,
+    `sugarlabs#1215`/`#1217`). No new unassigned maintainer-filed target issue.
+  - Timeline re-verified blockers: `neomjs/neo#24899`→OPEN PR `#24907` (+ timing); `#24842`→
+    OPEN PR `#24863`; `#22384` claim released `13:15:22Z` but AC-1 requires real app-flow
+    witness and explicitly forbids code changes without one; all under Neo 1-day cooldown
+    until `16:35Z`. `OWASP/pytm#373` fixed by merged `#392` (2026-11-15) + `#411`
+    (2026-12-09); `#397`→OPEN `#401`, `#396`→OPEN `#400`. `OpenRefine#588`→OPEN `#8190`
+    (maintainer preferred it) plus repo slot occupied by `#8191`; `#6289`→OPEN `#8020`/
+    `#8176`; `#672` stale + slot. `OWASP/Nest#3483` pending request `2026-12-25T07:54:17Z`
+    unanswered; `#2861`→OPEN `#3056`; `#4045` `#5101` closed unmerged but assignment-gated
+    under one-pending cap; `#6333` layout-thin; `#5184` layout-thin with closed-unmerged PRs.
+    `openwisp#744`→OPEN upstream `netjsonconfig#448`, `#864`→`#1252`, `#1478`→`#1574`,
+    `#1424`→`#1433`, `#1419` closed-unmerged `#1432`/`#1442`/`#1501` but unvalidated;
+    `apache/dolphinscheduler#18819`→OPEN `#18878`; `asyncapi/parser-js#876`→OPEN `#1268`/
+    `#1184`, `#878`→OPEN `#1182`, `#403`→OPEN `#1135`; `kornia#6791`→OPEN `#7100`;
+    `soxoj/maigret#3547` acknowledged claimant + OPEN `#3663`/`#3705`/`#3882`; `#3794`
+    remaining sites unverifiable (k4); `sugarlabs` cream items all have OPEN PRs; `layer5`
+    no cream defect. No new gates discovered; zero submissions this cycle.
