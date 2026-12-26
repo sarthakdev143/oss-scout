@@ -6,19 +6,20 @@ Curated showcase of merged external pull requests authored by [@sarthakdev143](h
 
 | Metric | Value |
 |---|---|
-| **Merged PRs** | 7 |
+| **Merged PRs** | 8 |
 | **GSoC Org PRs** | 4 |
 | **Organizations** | 6 |
 | **Repositories** | 7 |
 | **Languages** | JavaScript, TypeScript, Python, Java |
 | **Combined Stars** | 108,650 (108.7k) |
-| **Lines Changed** | `+622 / -64` |
-| **Latest Merge** | 2026-11-28 |
+| **Lines Changed** | `+854 / -98` |
+| **Latest Merge** | 2026-12-25 |
 
 ## Merged Pull Requests
 
 | Date | Track | Repository | Language | Stars | Pull Request | Diff |
 |---|---|---|---|---:|---|---|
+| 2026-12-25 | OSS | [neomjs/neo](https://github.com/neomjs/neo) | JavaScript | 3.4k | [#24784 — fix(collection): reconcile sorter configs and live instances (#24780)](https://github.com/neomjs/neo/pull/24784) | `+232 / -34` · 3 files |
 | 2026-11-28 | OSS | [neomjs/neo](https://github.com/neomjs/neo) | JavaScript | 3.3k | [#22569 — fix(calendar): week numbers follow the local calendar day and the row's own ISO week (#22387)](https://github.com/neomjs/neo/pull/22569) | `+146 / -14` · 5 files |
 | 2026-11-25 | **GSoC** | [kornia/kornia](https://github.com/kornia/kornia) | Python | 12.4k | [#6809 — fix(enhance): take image_histogram2d's default bandwidth from explicit centers](https://github.com/kornia/kornia/pull/6809) | `+123 / -13` · 3 files |
 | 2026-11-24 | **GSoC** | [apache/amoro](https://github.com/apache/amoro) | Java | 1.2k | [#4507 — [AMORO-4455][flink] Preserve projection and watermark in LogDynamicSource#copy](https://github.com/apache/amoro/pull/4507) | `+72 / -7` · 2 files |
@@ -51,6 +52,13 @@ Curated showcase of merged external pull requests authored by [@sarthakdev143](h
 
 - 2026-11-24 — [#4507: [AMORO-4455][flink] Preserve projection and watermark in LogDynamicSource#copy](https://github.com/apache/amoro/pull/4507) (`+72 / -7` · 2 files)
 
+### neomjs
+
+**[neomjs/neo](https://github.com/neomjs/neo)** · 3.4k stars · JavaScript — Neo.mjs is a self-evolving software organism: a professional end-to-end AI engineering team whose cross-model swarm inhabits live apps via Neural Link, Activ...
+
+- 2026-12-25 — [#24784: fix(collection): reconcile sorter configs and live instances (#24780)](https://github.com/neomjs/neo/pull/24784) (`+232 / -34` · 3 files) (closes [#24780](https://github.com/neomjs/neo/issues/24780))
+- 2026-11-28 — [#22569: fix(calendar): week numbers follow the local calendar day and the row's own ISO week (#22387)](https://github.com/neomjs/neo/pull/22569) (`+146 / -14` · 5 files)
+
 ### career-ops-hq
 
 **[career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops)** · 85.3k stars · JavaScript — Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover...
@@ -62,11 +70,5 @@ Curated showcase of merged external pull requests authored by [@sarthakdev143](h
 **[TabularisDB/tabularis](https://github.com/TabularisDB/tabularis)** · 5.6k stars · TypeScript — Open-source desktop SQL workspace with 3 built-in database drivers and 29 shipped driver plugins, including SQL Server, DuckDB, ClickHouse and Redis. Built-i...
 
 - 2026-11-17 — [#1597: fix(plugins): resolve native Windows ARM64 assets as win-arm64](https://github.com/TabularisDB/tabularis/pull/1597) (`+26 / -3` · 2 files)
-
-### neomjs
-
-**[neomjs/neo](https://github.com/neomjs/neo)** · 3.3k stars · JavaScript — Neo.mjs is a self-evolving software organism: a professional end-to-end AI engineering team whose cross-model swarm inhabits live apps via Neural Link, Activ...
-
-- 2026-11-28 — [#22569: fix(calendar): week numbers follow the local calendar day and the row's own ISO week (#22387)](https://github.com/neomjs/neo/pull/22569) (`+146 / -14` · 5 files)
 
 *Automatically maintained by [ops/update-merged-prs.py](ops/update-merged-prs.py) via [.github/workflows/daily-ops.yml](.github/workflows/daily-ops.yml).*
