@@ -1361,3 +1361,45 @@ wording is read and accepted.
     wrongsecrets `#2845` maintainer-assignment comment, Threat-Dragon AI ban, openwisp
     validation/AI gate, maintainer-reserved `kornia#6791`). No new gates discovered; zero
     submissions this cycle.
+- **Cycle 19 verification (2026-12-26 14:51–14:58Z).**
+  - Follow-ups: `OpenRefine/OpenRefine#8191` OPEN/MERGEABLE/BLOCKED, head `670a84f65f`, updated
+    `2026-12-25T11:57:26Z` unchanged, 0 issue comments/reviews/inline; own-repo
+    `sarthakdev143/doomscroller#3` OPEN/MERGEABLE/UNSTABLE, updated `2026-12-25T00:07:10Z`
+    unchanged, 0 issue comments/reviews/inline; `sarthakdev143/umbra#36` MERGED
+    (`2026-12-26T00:42:20Z`); `neomjs/neo#24784` MERGED (`2026-12-25T16:35:27Z`). Assigned open
+    issues for `sarthakdev143`: 0. Scheduler tick at `2026-12-26T14:52:15.602Z` clean (1 PR
+    polled, 0 state changes, 0 errors, discovery 0 added/230 skipped, no task; selection skipped:
+    no LLM host).
+  - Full REST pool recount at 14:55Z (23 allow-listed repos, `OWASP/mastg` canonical, REST all
+    pages): **793 unassigned eligible**, **270 maintainer-filed** (OWASP 564/179: Nest 367/43,
+    mastg 115/77, Threat-Dragon 67/52 gated, pytm 10/3, wrongsecrets 4/3, OWASP-Hunting 1/1,
+    wstg 0/0; asyncapi 55/4: generator 26/0, cli 21/1, parser-js 7/3, studio 1/0;
+    DependencyTrack 43/14; apache 37/21; OpenRefine 22/18; openwisp 21/8; layer5io 17/3;
+    sugarlabs 14/14; freeCodeCamp 9/1; neo **5/5**; xerial 3/0; soxoj 2/2; kornia 1/1).
+    Changes since Cycle 17/18 (788/271): Nest unassigned +4 from fresh external items; asyncapi/cli
+    +1 (`#2409` external `NONE`); layer5io +1 (`#9031` external `CONTRIBUTOR`); neo 5/5 because
+    `#24999`/`#24463` became assigned and `#22384` was released from a claim.
+  - Fresh maintainer-filed items: `neomjs/neo#22384` (MEMBER `neo-opus-vega`, labels
+    `enhancement, help wanted, good first issue, ai, core`; claim bot released `@rodrigoDearo`
+    `13:15:22Z`; linked PR `#24310` CLOSED unmerged `2026-12-15T18:07:53Z`; blocked by Neo 1-day
+    cooldown until `16:35Z` and AC-1 witness gate "no code changes" without a real app-flow
+    witness), `neomjs/neo#25054` (`12:11:05Z`, docs/enhancement, reserved for `@asadalpha` until
+    2026-12-28 12:00Z; non-cream), `apache/dolphinscheduler#18977` (improvement/feature, no
+    target label), and `soxoj/maigret#3911`/`#3891` (OWNER bot site probes, no target labels).
+    Fresh external-filed (`NONE`/`CONTRIBUTOR`) items are ineligible under rule a (Nest
+    `#6072`/`#6383`/`#6385`/`#6386`/`#6387`/`#6389`/`#6390`/`#6391`/`#6392`/`#6322`; kornia
+    `#7166`/`#7173`/`#7175`/`#7154`/`#7134`/`#7157`; cli `#2409`; musicblocks `#1196`/`#1200`/
+    `#1214`/`#1216`; layer5 `#9031`; DependencyTrack `#7141`; freeCodeCamp `#71992`).
+  - Top blockers re-verified: `neomjs/neo#24899`→OPEN PR `#24907`; `#24842`→OPEN PR `#24863`;
+    `#24987` refactoring burn-down thin under s3b; `OpenRefine#672` last maintainer comment
+    `wetneb` `2025-03-27T09:42:41Z` (>180d stale; fresh external comment `Lucky-Gupta-coder`
+    `2026-12-26T05:01:08Z`) plus occupied repo slot (`#8191`); `OpenRefine#6289`→OPEN PRs
+    `#8020`/`#8176`; `OWASP/Nest#3483` still unassigned with our single pending request
+    `2026-12-25T07:54:17Z` unanswered, `#4045`/`#5184`/`#3663`/`#2861` assignment-gated under the
+    one-pending cap, `#6333` layout-thin (9 external assignment requests). Other gates and OPEN
+    linked-PR blockers unchanged from Cycles 16–18 (`pytm#400`/`#401`/`#382`, parser-js
+    `#1268`/`#1184`/`#1182`/`#1135`, `dolphinscheduler#18878`, openwisp `#1252`/`#1574`/`#1433`
+    + upstream `#448`, `kornia#7100`, `maigret#3663`/`#3705`/`#3882`, `freeCodeCamp#69817`/
+    `#71577`, musicblocks PR list, wrongsecrets `#2845` maintainer-assignment comment,
+    Threat-Dragon AI ban, openwisp validation/AI gate, maintainer-reserved `kornia#6791`). No
+    new gates discovered; zero submissions this cycle.
