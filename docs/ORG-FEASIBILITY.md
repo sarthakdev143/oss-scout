@@ -880,3 +880,45 @@ wording is read and accepted.
     `Divyesh-Challa`; `OWASP/wrongsecrets#2845` maintainer-assigned comment stands;
     `OWASP/Threat-Dragon` AI ban; `freeCodeCamp#65887` feature with OPEN `#69817`/`#71577`.
     No new gates discovered.
+- **2026-12-26 cycle 2 verification (00:33–00:36Z).**
+  - Follow-ups: `OpenRefine/OpenRefine#8191` OPEN/mergeable `blocked`, updated
+    `2026-12-25T11:57:26Z` unchanged, 0 comments/reviews/inline; own-repo
+    `sarthakdev143/umbra#36` (updated `2026-12-25T23:44:05Z`) and
+    `sarthakdev143/doomscroller#3` unchanged with 0 review activity; `neomjs/neo#24784`
+    remains merged (2026-12-25T16:35:27Z). Assigned open issues for `sarthakdev143`: 0.
+    Scheduler tick at `2026-12-26T00:33:50.933Z` clean (0 PRs polled, 0 state changes, no
+    task; selection skipped: no LLM host).
+  - Pool recount at 00:34Z (23 allow-listed repos, `OWASP/mastg` canonical, REST all pages):
+    **788 unassigned eligible**, **272 maintainer-filed** (OWASP 559/179; DependencyTrack
+    43/14; apache 37/21; OpenRefine 22/18; openwisp 21/8; asyncapi 54/4; layer5 16/3;
+    musicblocks-v4 14/14; freeCodeCamp 9/1; neo **7/7**; xerial 3/0; maigret 2/2; kornia
+    1/1). Only new maintainer-filed item: `neomjs/neo#24985` (00:32:09Z, MEMBER
+    `neo-opus-vega`, `bug, help wanted, good first issue, ai, core`, unassigned, 0 comments,
+    no linked PR; `Neo.board.Container#normalizeOrder()` walks plain `population.items`
+    instead of `#adopt()` records, so lazy stores lose order and `moveCard` yields `NaN` /
+    bottom placement). Only fresh open PR since midnight: `kornia/kornia#7164`
+    (`00:00:45Z`, external).
+  - `neomjs/neo` remains on rule 7b 1-day cooldown until `2026-12-26T16:35Z` (yesterday's
+    `#24784`), blocking the fresh cream bug `#24985` and `#24833` (no linked PR) this cycle.
+    `#24947`→OPEN PR `#24975` (created 2026-12-25T22:19:47Z, updated 2026-12-26T00:16:56Z);
+    `#24899`→OPEN `#24907`; `#24842`→OPEN `#24863`; `#24799`→OPEN `#24974`; `#24463` docs.
+  - Other pool checks unchanged: `OWASP/Nest#3483` pending assignment request
+    (`2026-12-25T07:54:17Z`) unanswered and one-pending cap; `#4045`/`#2861`/`#5184`/`#3663`
+    assignment-gated; `#6333` layout-thin; `#3898`/`#3934` stale. `OWASP/pytm#373` fixed,
+    `#396`/`#397`/`#381` OPEN PRs `#400`/`#401`/`#382`. `OWASP/wrongsecrets#2845` assigned
+    per maintainer comment; `#37`/`#201` not cream. `OWASP/Threat-Dragon` AI-policy ban.
+    `openwisp` validation/AI-policy gate + OPEN PRs `netjsonconfig#448`/`#1252`/`#1574`/
+    `#1433`; `#1428` `blocked`; `#1396`/`#1419`/`#1339` unvalidated.
+    `OpenRefine#8191` occupies repo slot; `#6289`→OPEN `#8020` (`2026-10-19T17:07:34Z`)/
+    `#8176` (`2026-12-22T03:45:45Z`); `#230` covered by `#8191`; `#672` stale.
+    `apache/dolphinscheduler#18819`→OPEN `#18878`; recent items are DSIP-104 improvements/
+    features; amoro 0 maint. `asyncapi/parser-js#876`→OPEN `#1268`/`#1184`, `#878`→OPEN
+    `#1182`, `#403`→OPEN `#1135`; cli `#1829` feature/stale; generator approval gate.
+    `kornia#6791` reserved + OPEN `#7100` + AI policy; `dependency-track` 14 maint items are
+    features/spikes/docs; `layer5` items layout/thin; `musicblocks-v4` cream items all OPEN
+    PRs/claims (`#885`→`#1067`, `#1145`→`#1155`, `#1046`→`#1062`, `#1052`→`#1063`/`#1148`/
+    `#1082`, `#876`→`#916`/`#1069`, `#878`→`#1087`, `#880`→`#1069`/`#1176`, `#874`→`#1037`,
+    `#679`→`#945`), `#886` assigned `sarthakdev143-lite`, `#1210` assigned `Divyesh-Challa`;
+    `soxoj/maigret#3547` acknowledged claimant + OPEN `#3663`/`#3705`/`#3882`, `#3794`
+    remaining sites no public profile URL; `freeCodeCamp#65887` feature with OPEN
+    `#69817`/`#71577`; `xerial/sqlite-jdbc` 0 maint. No new gates discovered.
