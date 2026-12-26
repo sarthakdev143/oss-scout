@@ -1026,3 +1026,33 @@ wording is read and accepted.
     single pending request `2026-12-25T07:54:17Z` unanswered and latest comment external
     `Er-Sampoorn` `2026-12-25T09:29:00Z`; `#4045`
     assignment-gated under one-pending cap. No new gates discovered; zero submissions this cycle.
+- **Cycle 8 verification (2026-12-26 05:54–05:57Z).**
+  - Follow-ups: `OpenRefine/OpenRefine#8191` OPEN/mergeable/blocked, updated
+    `2026-12-25T11:57:26Z` unchanged, 0 issue comments/reviews/inline comments; own-repo
+    `sarthakdev143/doomscroller#3` unchanged with 0 review activity; `sarthakdev143/umbra#36`
+    closed; `neomjs/neo#24784` merged (`2026-12-25T16:35:27Z`). Assigned open issues for
+    `sarthakdev143`: 0. Scheduler tick at `2026-12-26T05:54:46.997Z` clean (0 PRs polled, 0 state
+    changes, no task; selection skipped: no LLM host).
+  - Full REST pool recount at 05:55Z (23 allow-listed repos, `OWASP/mastg` canonical, REST all
+    pages): **787 unassigned eligible**, **271 maintainer-filed** (OWASP 559/179: Nest 362/43,
+    mastg 115/77, Threat-Dragon 67/52 gated, pytm 10/3, wrongsecrets 4/3, OWASP-Hunting 1/1,
+    wstg 0/0; DependencyTrack 43/14; apache 37/21; OpenRefine 22/18; openwisp 21/8; asyncapi
+    54/4; layer5io 16/3; sugarlabs 14/14; freeCodeCamp 9/1; neo **6/6**; xerial 3/0; soxoj 2/2;
+    kornia 1/1). Neo dropped 7→6 since Cycle 7 because `#25020` was assigned to `ThePeruCoder`
+    at `05:53:22Z`; `#25027` closed at `05:51:27Z` and its PR `#25030` closed at `05:51:38Z`.
+    Fresh non-Neo delta: none; pool unchanged elsewhere.
+  - Top blockers re-verified at 05:55–05:56Z: `neomjs/neo#24842`→OPEN PR `#24863` and `#24899`→
+    OPEN PR `#24907` (plus Neo 1-day cooldown until `2026-12-26T16:35Z`); `#25018` assigned
+    `chaitanya-y20`; `#25016` assigned `xandev641`; `OpenRefine#6289`→OPEN PRs `#8020`/`#8176`;
+    `OpenRefine#672` last maintainer comment `wetneb` `2025-03-27` (>180d stale; latest external
+    `Lucky-Gupta-coder` `2026-12-26T05:01:08Z`) plus occupied repo slot from our OPEN `#8191`;
+    `OWASP/Nest#3483` unassigned with our single pending request `2026-12-25T07:54:17Z`
+    unanswered (latest external `Er-Sampoorn` `2026-12-25T09:29:00Z`), `#4045` and others
+    assignment-gated under the one-pending cap.
+  - Re-verified OPEN linked PRs: `OWASP/pytm#400`/`#401`/`#382`, `asyncapi/parser-js` `#1268`/
+    `#1182`/`#1184`/`#1135`, `apache/dolphinscheduler#18878`, `openwisp/openwisp-controller`
+    `#1252`/`#1574`/`#1433` + upstream `openwisp/netjsonconfig#448`, `kornia#7100`,
+    `soxoj/maigret#3663`/`#3705`/`#3882`, `freeCodeCamp#69817`/`#71577`, `OWASP/Nest#3056`,
+    `OpenRefine#8020`/`#8176`, and all 14 musicblocks PRs (`#1067`/`#1154`/`#1155`/`#1156`/
+    `#1063`/`#1148`/`#1062`/`#1106`/`#916`/`#1069`/`#1176`/`#1037`/`#1087`/`#945`). No new gates
+    discovered; zero submissions this cycle.
