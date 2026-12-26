@@ -1333,3 +1333,31 @@ wording is read and accepted.
     reserved + AI policy; Threat-Dragon AI ban; openwisp validation/AI gate; Nest/mastg/
     musicblocks/layer5 assignment-gated with no unblocked cream defect. No new gates
     discovered; zero submissions.
+- **Cycle 18 verification (2026-12-26 06:44–06:47Z).**
+  - Follow-ups: `OpenRefine/OpenRefine#8191` OPEN/mergeable/blocked, head `670a84f65f`, updated
+    `2026-12-25T11:57:26Z` unchanged, 0 issue comments/reviews/inline; own-repo
+    `sarthakdev143/doomscroller#3` OPEN/mergeable/unstable, updated `2026-12-25T00:07:10Z`
+    unchanged, 0 issue comments/reviews/inline; `sarthakdev143/umbra#36` MERGED
+    (`2026-12-26T00:42:15Z`); `neomjs/neo#24784` MERGED (`2026-12-25T16:35:27Z`). Assigned open
+    issues for `sarthakdev143`: 0. Scheduler tick at `2026-12-26T06:44:27.774Z` clean (0 PRs
+    polled, 0 errors, discovery 0 added/229 skipped, no task; selection skipped: no LLM host).
+  - Pool delta via GraphQL `issues(states:[OPEN], since:2026-12-26T06:30:00Z)` over all 23
+    allow-listed repos: 0 open issues updated since Cycle 17's full sweep; pool stands at
+    **788 unassigned eligible / 271 maintainer-filed** (per-repo counts unchanged from Cycle
+    17). Only open-PR updates occurred (`musicblocks#1155`/`#1156`/`#1195`/`#1213`,
+    `neo#25031`); no state changes to linked issues.
+  - Blockers re-verified: `neomjs/neo#24842`→OPEN PR `#24863` (`2026-12-25T18:58:11Z`),
+    `#24899`→OPEN PR `#24907` (`2026-12-25T20:15:14Z`), plus Neo 1-day cooldown until
+    `2026-12-26T16:35Z`; `OpenRefine#672` last maintainer comment `wetneb` `2025-03-27`
+    (>180d stale; latest update external `Lucky-Gupta-coder` `2026-12-26T05:01:08Z`) plus our
+    OPEN `#8191` occupying the repo slot; `OpenRefine#6289`→OPEN PRs `#8020`/`#8176`
+    (both verified OPEN); `OWASP/Nest#3483` unassigned (`assignees: []`, 17 comments,
+    `updated_at: 2026-12-25T09:29:00Z`) with our single pending request `2026-12-25T07:54:17Z`
+    unanswered, `#4045`/`#5184`/`#3663`/`#2861` assignment-gated under the one-pending cap
+    (`#2861` linked OPEN `#3056`). Other gates and OPEN linked-PR blockers unchanged from
+    Cycles 16–17 (`pytm#400`/`#401`/`#382`, parser-js `#1268`/`#1184`/`#1182`/`#1135`,
+    `dolphinscheduler#18878`, openwisp `#1252`/`#1574`/`#1433` + upstream `#448`, `kornia#7100`,
+    `maigret#3663`/`#3705`/`#3882`, `freeCodeCamp#69817`/`#71577`, musicblocks PR list,
+    wrongsecrets `#2845` maintainer-assignment comment, Threat-Dragon AI ban, openwisp
+    validation/AI gate, maintainer-reserved `kornia#6791`). No new gates discovered; zero
+    submissions this cycle.
