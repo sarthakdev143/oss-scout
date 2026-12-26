@@ -922,3 +922,17 @@ wording is read and accepted.
     `soxoj/maigret#3547` acknowledged claimant + OPEN `#3663`/`#3705`/`#3882`, `#3794`
     remaining sites no public profile URL; `freeCodeCamp#65887` feature with OPEN
     `#69817`/`#71577`; `xerial/sqlite-jdbc` 0 maint. No new gates discovered.
+- **Cycle 3 verification (2026-12-26 00:39–00:47Z).** Pool re-sweep at 00:42Z: **791**
+  unassigned issues / **275** maintainer-filed (Neo 10/10, up from 7/7). Fresh
+  `neomjs/neo#24986`/`#24987`/`#24988` (00:39Z, MEMBER, `enhancement/help wanted/good first
+  issue/ai/refactoring/core`, 0 comments, no linked PR) are guideline/JSDoc refactoring
+  burn-down tasks — thin under s3b, and also blocked by the Neo 1-day cooldown until
+  `2026-12-26T16:35Z`. `neomjs/neo#24985` remains unassigned with 0 comments and no PR
+  (only `#24030` cross-reference), blocked by the cooldown. `neomjs/neo#24947` is now
+  assigned to `neo-gemini-julia` (`2026-12-25T19:58:02Z`) and externally claimed with OPEN
+  PR `#24975` (updated `2026-12-26T00:16:56Z`). `OWASP/wstg#1915` was assigned to
+  `honeysharma2008` with OPEN PR `#1916`, so wstg pool is 0. Re-verified OPEN blockers:
+  `OpenRefine#8020`/`#8176` for `#6289`; `apache/dolphinscheduler#18878` for `#18819`;
+  `openwisp/openwisp-controller#1574` for `#1478`; `OWASP/pytm#400`/`#401`/`#382` for
+  `#396`/`#397`/`#381` (PR `#404` merged, `#373` fixed). `OWASP/wrongsecrets#1715` is a
+  renovate Dependency Dashboard bot issue (external, no target labels). No gate changes.
