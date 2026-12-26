@@ -953,3 +953,39 @@ wording is read and accepted.
   `#8020`/`#8176` plus our OPEN `#8191` slot), `OWASP/Nest#3483` (COLLABORATOR
   `anurag2787`, unassigned, 17 comments, latest external `09:29:00Z`; pending request
   `07:54:17Z` unanswered + assignment gate/one-pending cap). No new gates discovered.
+- **Cycle 5 verification (2026-12-26 05:41–05:47Z).**
+  - Follow-ups: `OpenRefine/OpenRefine#8191` OPEN/MERGEABLE/BLOCKED, updated
+    `2026-12-25T11:57:26Z` unchanged, 0 issue comments/reviews/inline; own-repo
+    `sarthakdev143/doomscroller#3` unchanged with 0 review activity; `sarthakdev143/umbra#36`
+    remains closed; `neomjs/neo#24784` merged. Assigned open issues for `sarthakdev143`: 0.
+    Scheduler tick at `2026-12-26T05:42:21.605Z` clean (1 PR polled, 0 state changes, no task;
+    selection skipped: no LLM host).
+  - Pool recount at 05:44–05:46Z (23 allow-listed repos, `OWASP/mastg` canonical, REST all
+    pages): **788 unassigned eligible**, **272 maintainer-filed** (OWASP 559/179: Nest 362/43,
+    mastg 115/77, Threat-Dragon 67/52 gated, pytm 10/3, wrongsecrets 4/3, OWASP-Hunting 1/1,
+    wstg 0/0; DependencyTrack 43/14; apache 37/21; OpenRefine 22/18; openwisp 21/8;
+    asyncapi 54/4; layer5io 16/3; sugarlabs 14/14; freeCodeCamp 9/1; neo **7/7**;
+    xerial 3/0; soxoj 2/2; kornia 1/1). Neo dropped 10→7 since 00:42Z: `#24985` assigned to
+    `Krshs90` at `00:46:49Z` and closed `04:04:05Z`; `#24947`, `#24954`, `#24833` closed.
+    Fresh maintainer-filed Neo items: `#25020` (`enhancement, help wanted, good first issue,
+    ai, release`; pre-publish check for over-long release-note notices; 2 comments, unacknowledged
+    claim attempt rejected by one-open-claim cap) and `#24999` (`documentation, enhancement, ai`;
+    API-reference docs deferred post-14.3).
+  - Top blockers re-verified at 05:43–05:46Z: `neomjs/neo#24899`→OPEN PR `#24907`,
+    `#24842`→OPEN PR `#24863`; `OpenRefine#672` has a fresh external comment `05:01:08Z` but
+    last maintainer comment is `2025-03-27` (>180d; stale blocker) and repo slot is occupied by
+    our OPEN `#8191`; `#588` external comment `04:51:24Z` is a feature request plus occupied
+    slot; `#6289`→OPEN `#8020`/`#8176`. OPEN linked PRs re-verified: `OWASP/pytm`
+    `#400`/`#401`/`#382`, `apache/dolphinscheduler#18878`, parser-js
+    `#1268`/`#1184`/`#1182`/`#1135`, openwisp `#1252`/`#1574`/`#1433` + upstream
+    `netjsonconfig#448`, `kornia#7100`, `soxoj/maigret#3663`/`#3705`/`#3882`/`#3864`/`#3865`,
+    musicblocks `#1067`/`#1154`/`#1155`/`#1156`/`#1063`/`#1148`/`#1062`/`#1106`/`#916`/
+    `#1069`/`#1176`/`#1037`/`#1087`/`#945`, `OWASP/Nest#3056`, freeCodeCamp
+    `#69817`/`#71577`. `OWASP/Nest#3483` still unassigned with our pending request unanswered
+    (latest external `Er-Sampoorn` `2026-12-25T09:29:00Z`); `#4045`/`#2861`/`#5184`/`#3663`
+    remain assignment-gated under one-pending cap. `OWASP/wrongsecrets#2845` maintainer comment
+    assigns `@shreyapatil22-hub`; `musicblocks-v4#886` assigned `sarthakdev143-lite` per REST and
+    `#1210` assigned `Divyesh-Challa`; fresh `#1209`/`#1212` external-filed (`NONE`), `#1212`
+    also assigned `barnikbasu`; `kornia#7132`/`#7153` external (`NONE`); `OWASP/wrongsecrets#1715`
+    and `freeCodeCamp#65122` Renovate dashboards. Neo remains on rule 7b 1-day cooldown until
+    `2026-12-26T16:35Z`. No new gates discovered.
