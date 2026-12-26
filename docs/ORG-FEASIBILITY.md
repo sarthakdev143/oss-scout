@@ -1712,3 +1712,25 @@ wording is read and accepted.
   `#588`→OPEN `#8190`; slot occupied by `#8191`. `OWASP/Nest#3483` pending request
   `2026-12-25T07:54:17Z` unanswered; other Nest/gates/open-PR blockers unchanged from
   Cycles 23–28. No new gates discovered; zero submissions this cycle.
+- **Cycle 30 verification (2026-12-26 23:16–23:22Z).** Follow-ups: `OpenRefine#8191`
+  OPEN/MERGEABLE/BLOCKED, head `670a84f65f`, updated `2026-12-25T11:57:26Z`, 0 issue
+  comments/reviews/inline; `sarthakdev143/doomscroller#3` OPEN/MERGEABLE, updated
+  `2026-12-25T00:07:10Z`, 0/0/0; `sarthakdev143/umbra#36` and `neomjs/neo#24784` MERGED.
+  Assigned open issues for `sarthakdev143`: 0. Tick at `2026-12-26T23:16:57.044Z` clean
+  (leader yes; followup polled 0 PRs, 0 changes, 0 errors; autoApprove 0/0; discovery 0
+  added/229 skipped; screening 0; no task; selection skipped: no LLM host). Full paginated
+  REST scan at 23:17Z over all 23 allow-listed repos: 3,487 open issues; **795 unassigned
+  eligible / 270 maintainer-filed** (identical org/repo breakdown to Cycle 29). Fresh delta
+  since `23:00Z`: only `neomjs/neo#25084` (MEMBER `neo-gemini-julia`, labels
+  `enhancement, ai, agent-os`, assigned to author, operator-requested `.claude/` harness
+  permission change, "not suitable for outside contributors") — s2 assigned + non-cream +
+  out-of-scope tooling. Re-verified candidate blockers: `neomjs/neo#25077` assigned
+  `oakawol` + OPEN `#25081`; `neomjs/neo#24842`→OPEN `#24863`; `neomjs/neo#24899`→OPEN
+  `#24907`; `neomjs/neo#24987` thin + OPEN `#24997`; `neomjs/neo#25054`/`#25083` docs +
+  OPEN `#25082`; `OWASP/Nest#3483` pending request `2026-12-25T07:54:17Z` still unanswered
+  (latest external comment `2026-12-25T09:29:00Z`); all prior linked-PR blockers
+  (`pytm#400`/`#401`, `dolphinscheduler#18878`, `parser-js#1268`/`#1184`/`#1182`/`#1135`,
+  openwisp `#1252`/`#1574`/`#1433` + `netjsonconfig#448`, `kornia#7100`, OpenRefine
+  `#8020`/`#8176`/`#8190` + occupied slot `#8191`, Nest `#3056`, musicblocks 12 PRs,
+  `maigret#3663`/`#3705`/`#3882`, freeCodeCamp `#69817`/`#71577`) confirmed still OPEN.
+  No new gates discovered; zero submissions this cycle.
