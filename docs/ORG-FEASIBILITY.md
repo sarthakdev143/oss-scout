@@ -1455,3 +1455,32 @@ wording is read and accepted.
     assignment-gated under one-pending cap (`#2861`→OPEN `#3056`). Other gates and OPEN
     linked-PR blockers unchanged from Cycles 19–20. No new gates discovered; zero submissions
     this cycle.
+- **Cycle 22 verification (2026-12-26 15:06–15:13Z).**
+  - Follow-ups: `OpenRefine/OpenRefine#8191` OPEN/MERGEABLE/BLOCKED, head `670a84f65f`,
+    updated `2026-12-25T11:57:26Z`, 0 comments/reviews/inline; own-repo
+    `sarthakdev143/doomscroller#3` OPEN/MERGEABLE/UNSTABLE, updated `2026-12-25T00:07:10Z`,
+    0/0/0; `sarthakdev143/umbra#36` MERGED (`2026-12-26T00:42:15Z`); `neomjs/neo#24784`
+    MERGED (`2026-12-25T16:35:27Z`). Assigned open issues for `sarthakdev143`: 0. Scheduler
+    tick at `2026-12-26T15:07:25.338Z` clean (0 PRs polled, 0 errors, discovery 0 added/230
+    skipped, no task; selection skipped: no LLM host).
+  - Pool: independent target-filtered full REST recount over all 23 allow-listed repos
+    matched **270 maintainer-filed** unassigned target issues (`OWASP/mastg` canonical,
+    pinned OWASP/* all unassigned issues); Cycle 19/20's 14:55Z full pool stands at **793
+    unassigned eligible / 270 maintainer-filed**. Fresh delta since 14:45Z: only
+    `neomjs/neo#25066` (MEMBER `neo-opus-grace`, `bug, ai, core`, assigned to
+    `neo-opus-grace`), `kornia/kornia#7132` (external `NONE` feature request, ineligible
+    rule a/s3b + AI-policy gate), `OWASP/wrongsecrets#1715` (renovate bot, non-target), and
+    OPEN PRs `OWASP/wstg#1911`, `neomjs/neo#25064`, `neomjs/neo#25067`. No new unassigned
+    maintainer-filed target issue.
+  - Re-verified blockers: `neomjs/neo#24899`→OPEN `#24907` + `#25064`; `#24842`→OPEN
+    `#24863` + `#25064`; `#22384` claim released `13:15:22Z` (no open linked PR; `#24310`
+    closed unmerged) but AC-1 requires a real app-flow witness and forbids code changes
+    without one (prior investigation found none); Neo 1-day cooldown until
+    `2026-12-26T16:35Z`. `OpenRefine#6289`→OPEN `#8020`/`#8176`; `OpenRefine#672` stale
+    (last maintainer comment `wetneb` `2025-03-27`) + occupied repo slot (`#8191`);
+    `OWASP/Nest#3483` pending request `2026-12-25T07:54:17Z` unanswered; `layer5` layout/
+    chore/epic; `musicblocks` cream items have open PRs/claims. `soxoj/maigret#3794`
+    timeline shows 15 closed linked PRs and latest comment `juliosuas` `2026-12-20` says
+    remaining unclaimed sites have no verifiable public profile URL (k4, plus WIP PRs
+    `#3865`/`#3858`/`#3864`); `#3547` acknowledged claimant `hakarrr`. No new gates
+    discovered; zero submissions this cycle.
