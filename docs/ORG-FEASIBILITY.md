@@ -1484,3 +1484,41 @@ wording is read and accepted.
     remaining unclaimed sites have no verifiable public profile URL (k4, plus WIP PRs
     `#3865`/`#3858`/`#3864`); `#3547` acknowledged claimant `hakarrr`. No new gates
     discovered; zero submissions this cycle.
+- **Cycle 23 verification (2026-12-26 15:15–15:19Z).**
+  - Follow-ups: `OpenRefine/OpenRefine#8191` OPEN/MERGEABLE/BLOCKED, head `670a84f65f`,
+    `REVIEW_REQUIRED`, updated `2026-12-25T11:57:26Z`, 0 issue comments/reviews/inline;
+    own-repo `sarthakdev143/doomscroller#3` OPEN/MERGEABLE, updated `2026-12-25T00:07:10Z`,
+    0/0/0; `sarthakdev143/umbra#36` MERGED (`2026-12-26T00:42:15Z`); `neomjs/neo#24784`
+    MERGED (`2026-12-25T16:35:27Z`). Assigned open issues for `sarthakdev143`: 0.
+    Scheduler tick at `2026-12-26T15:16:07.846Z` clean (leader yes; followup polled 0 PRs,
+    0 state changes, 0 errors; autoApprove 0/0; discovery 0 added/230 skipped; screening 0;
+    no task; selection skipped: no LLM host).
+  - Pool: independent full REST recount at 15:17Z over all 23 allow-listed repos
+    (`OWASP/mastg` canonical; pinned OWASP/* all unassigned issues; case-insensitive target
+    labels) confirmed **793 unassigned eligible / 270 maintainer-filed** (OWASP 564/179:
+    Nest 367/43, mastg 115/77, Threat-Dragon 67/52 gated, pytm 10/3, wrongsecrets 4/3,
+    OWASP-Hunting 1/1, wstg 0/0; DependencyTrack 43/14; apache 37/21; OpenRefine 22/18;
+    openwisp 21/8; asyncapi 55/4; layer5 17/3; sugarlabs 14/14; freeCodeCamp 9/1; neo 5/5;
+    xerial 3/0; soxoj 2/2; kornia 1/1). Fresh delta since 15:00Z via REST: only
+    `OWASP/wrongsecrets#1715` (renovate bot), `DependencyTrack/dependency-track#7964`
+    (`NRArpege`, `NONE`, labels `defect,in triage`; external-filed non-target → ineligible
+    rule a/s1), `kornia/kornia#7132` (external `NONE` feature request), `neomjs/neo#23505`
+    (epic assigned `neo-opus-ada`, not unassigned), plus open PRs `OWASP/wstg#1918`,
+    `OWASP/mastg#4082`, `OWASP/Nest#6025`, `DependencyTrack#8348`, `kornia#7178`/`#7171`,
+    `neomjs/neo#25068`/`#25067`, `soxoj/maigret#3573`. No new unassigned maintainer-filed
+    target issue.
+  - Re-verified blockers: `neomjs/neo#24899`→OPEN PRs `#24907` (updated 2026-12-25T20:15:14Z)
+    + `#25064` (updated 2026-12-26T15:04:21Z); `#24842`→OPEN PRs `#24863` + `#25064`;
+    `#22384` claim released 13:15:22Z (no open linked PR; `#24310` closed unmerged) but
+    AC-1 requires an app-flow witness and forbids code changes without one; `#24987`
+    refactoring burn-down (thin), `#25054` docs/enhancement; all under Neo 1-day cooldown
+    until `2026-12-26T16:35Z`. `OpenRefine#6289`→OPEN `#8020`/`#8176`; `OpenRefine#672`
+    stale (last maintainer comment `wetneb` 2025-03-27) + occupied slot (`#8191`).
+    `OWASP/Nest#3483` unassigned with our single pending request 2026-12-25T07:54:17Z
+    unanswered (latest external comment `Er-Sampoorn` 09:29:00Z); `#4045`/`#5184`/`#3663`/
+    `#2861` assignment-gated under one-pending cap. Musicblocks cream items all have OPEN
+    PRs/claims (`#1052`→`#1063`/`#1148`/`#1082`, `#1145`→`#1155`, `#1046`→`#1062`, `#885`→
+    `#1067`, `#880`→`#916`/`#1069`/`#1176`, `#876`→`#916`/`#1069`, `#874`→`#1037`).
+    `soxoj/maigret#3547` acknowledged claimant `hakarrr` + open PRs; `#3794` remaining
+    sites have no verifiable public profile URL (k4). No new gates discovered; zero
+    submissions this cycle.
