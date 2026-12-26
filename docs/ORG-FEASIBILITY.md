@@ -1649,3 +1649,41 @@ wording is read and accepted.
     `#2845` maintainer-assigned `@shreyapatil22-hub`; Threat-Dragon AI ban; layer5 items
     layout/epic/enhancement (no cream); mastg assignment-gated content/tests/demos. No new
     gates discovered; zero submissions this cycle.
+- **Cycle 28 verification (2026-12-26 15:47–15:51Z).** Follow-ups: `OpenRefine#8191`
+  OPEN/MERGEABLE/BLOCKED, head `670a84f65f`, updated `2026-12-25T11:57:26Z`, 0 issue
+  comments/reviews/inline; own-repo `sarthakdev143/doomscroller#3` OPEN/MERGEABLE, head
+  `b51db1965a`, updated `2026-12-25T00:07:10Z`, 0/0/0; `sarthakdev143/umbra#36` MERGED
+  (`2026-12-26T00:42:15Z`); `neomjs/neo#24784` MERGED (`2026-12-25T16:35:27Z`). Assigned
+  open issues for `sarthakdev143`: 0. Scheduler tick at `2026-12-26T15:47:45.201Z` clean
+  (leader yes; followup 0 PRs/0 state changes/0 errors; autoApprove 0/0; discovery 0
+  added/230 skipped; screening 0; no task; selection skipped: no LLM host). Independent
+  full paginated REST scan at 15:48Z over all 23 allow-listed repos (`OWASP/mastg`
+  canonical; pinned OWASP/* all unassigned issues; case-insensitive target labels)
+  confirmed **793 unassigned eligible / 270 maintainer-filed** (per-repo breakdown
+  unchanged from Cycle 27: OWASP 564/179, DependencyTrack 43/14, apache 37/21, OpenRefine
+  22/18, openwisp 21/8, asyncapi 55/4, layer5 17/3, sugarlabs 14/14, freeCodeCamp 9/1,
+  neo 5/5, xerial 3/0, soxoj 2/2, kornia 1/1). Fresh delta `15:40–15:50Z`: `OWASP/wstg#1918`
+  closed (maintainer PR), `OWASP/Nest#6271`/`#6239` and `layer5#9033` open external PRs,
+  `neomjs/neo#25069`/`#25068`/`#25067` open PRs, `neomjs/neo#25064` closed (its issue
+  `#24979` closed, assigned `neo-gemini-maryam`), and `DependencyTrack#8342` (external
+  `NONE`, labels `defect, in triage`, unassigned — external-filed/non-target → ineligible
+  rule a/s1). Blockers re-verified: `neomjs/neo#24899`→OPEN `#24907` (`2026-12-25T20:15:14Z`;
+  `#25064` closed 15:48Z) + cooldown until `16:35Z`; `#24842`→OPEN `#24863` (updated
+  `2026-12-26T09:09:41Z`) + cooldown; `#22384` AC-1 body explicitly requires a real
+  app-flow witness ("Without one, this issue stays the record of the gap and no code
+  changes"), claim released `13:15:22Z`, no OPEN linked PR (`#24310` closed unmerged);
+  `#25054` docs/enhancement, `#24987` refactor burn-down thin; `OpenRefine#6289`→OPEN
+  `#8020`/`#8176` + slot occupied by `#8191`; `#588`→OPEN `#8190`; `#672` updated only by
+  external comment `2026-12-26T05:01:08Z` (last maintainer `wetneb` `2025-03-27`) + slot.
+  Musicblocks timelines verified every cream item has OPEN PR/assignee (`#1145`→`#1155`,
+  `#885`→`#1067`, `#1052`→`#1054`/`#1047`/`#1063`/`#1082`/`#1148`, `#1046`→`#1050`/`#1100`/
+  `#1062`, `#878`→`#1087`, `#874`→`#1037` + assignee, `#876`→`#916`/`#1069`, `#880`→
+  `#1069`/`#1176`, `#679`→`#945`, `#886` assigned `sarthakdev143-lite`).
+  `OWASP/Nest#3483` still unassigned with our single pending request `2026-12-25T07:54:17Z`
+  unanswered (latest update `2026-12-25T09:29:00Z`); other gates/open-PR blockers unchanged
+  from Cycles 23–27 (`pytm#396`/`#397`→`#400`/`#401`, parser-js `#876`/`#878`/`#403`,
+  `dolphinscheduler#18819`→`#18878`, openwisp validation/AI gate + `#744`/`#864`/`#1478`/
+  `#1424` linked, `kornia#6791` reserved/`#7100`, `maigret#3547` claimant/`#3794` k4,
+  `wrongsecrets#2845` maintainer-assigned, Threat-Dragon AI ban, freeCodeCamp `#65887`
+  feature + PRs, layer5 layout/epic/enhancement, mastg assignment-gated content/tests/
+  demos). No new gates discovered; zero submissions this cycle.
