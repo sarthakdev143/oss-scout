@@ -1557,3 +1557,34 @@ wording is read and accepted.
     `soxoj/maigret#3547` acknowledged claimant + OPEN `#3663`/`#3705`/`#3882`; `#3794`
     remaining sites unverifiable (k4); `sugarlabs` cream items all have OPEN PRs; `layer5`
     no cream defect. No new gates discovered; zero submissions this cycle.
+- **Cycle 25 verification (2026-12-26 15:29–15:33Z).**
+  - Follow-ups: `OpenRefine/OpenRefine#8191` OPEN/MERGEABLE/BLOCKED (base `master`), head
+    `670a84f65f`, updated `2026-12-25T11:57:26Z`, 0 issue comments/reviews/inline; own-repo
+    `sarthakdev143/doomscroller#3` OPEN/MERGEABLE, head `b51db1965a`, updated
+    `2026-12-25T00:07:10Z`, 0/0/0; `sarthakdev143/umbra#36` MERGED
+    (`2026-12-26T00:42:20Z`, head `53db5de8fa`); `neomjs/neo#24784` MERGED
+    (`2026-12-25T16:35:27Z`). Assigned open issues for `sarthakdev143`: 0. Scheduler tick at
+    `2026-12-26T15:30:29.717Z` clean (leader yes; followup polled 0 PRs, 0 state changes,
+    0 errors; autoApprove 0/0; discovery 0 added/0 known/230 skipped; screening 0; no task;
+    selection skipped: no LLM host).
+  - Pool: independent paginated full REST recount at 15:31Z over all 23 allow-listed repos
+    (`OWASP/mastg` canonical; pinned OWASP/* all unassigned issues; case-insensitive target
+    labels), 3,482 open issues scanned, confirmed **793 unassigned eligible / 270
+    maintainer-filed** (OWASP 564/179: Nest 367/43, mastg 115/77, Threat-Dragon 67/52 gated,
+    pytm 10/3, wrongsecrets 4/3, OWASP-Hunting 1/1, wstg 0/0; asyncapi 55/4;
+    DependencyTrack 43/14; apache 37/21; OpenRefine 22/18; openwisp 21/8; layer5 17/3;
+    sugarlabs 14/14; freeCodeCamp 9/1; neo 5/5; xerial 3/0; soxoj 2/2; kornia 1/1).
+    Fresh delta since 15:20Z: only `OWASP/Nest#6310` (created `2026-12-23T07:33:07Z`,
+    updated `2026-12-26T15:29:25Z`; external `AshuArmada` `NONE`, no labels, unassigned;
+    external-filed/non-target → ineligible rule a/s1; Nest assignment-gated + one-pending cap).
+    Recent PR activity only (`OWASP/wstg#1918`, `kornia#7171`/`#7178`/`#7172`). No new
+    unassigned maintainer-filed target issue.
+  - Re-verified blockers: `neomjs/neo#24899` timeline → OPEN `#24907` (updated
+    `2026-12-25T20:15:14Z`) + OPEN `#25064`; `#24842`→OPEN `#24863`; `#22384` AC-1 witness gate
+    + claim released `13:15:22Z`; Neo 1-day cooldown until `2026-12-26T16:35Z`.
+    `OpenRefine#6289`→OPEN `#8020` (updated `2026-10-19T17:07:34Z`) + `#8176` (updated
+    `2026-12-22T03:45:45Z`); `#8191` open slot. `OWASP/Nest#3483` pending request
+    `2026-12-25T07:54:17Z` still unanswered (latest external comment `Er-Sampoorn`
+    `2026-12-25T09:29:00Z`); `#6333` layout-thin/assignment-gated; `#6310` external above.
+    Other gates and linked-PR blockers unchanged from Cycles 23–24. No new gates discovered;
+    zero submissions this cycle.
