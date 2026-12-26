@@ -1428,3 +1428,30 @@ wording is read and accepted.
     `mastg` content/tests/demos + `TEMPORARILY-BLOCKED-FROM-ASSIGNMENT`; `musicblocks#876`
     →OPEN `#916`/`#1069`, `#880`→OPEN `#916`/`#1069`/`#1176`; `layer5#7337` layout/chore,
     `#8298` epic, `#4918` visual design. No new gates; zero submissions this cycle.
+- **Cycle 21 verification (2026-12-26 15:03–15:06Z).**
+  - Follow-ups: `OpenRefine/OpenRefine#8191` OPEN/MERGEABLE/BLOCKED, updated
+    `2026-12-25T11:57:26Z` unchanged, 0 issue comments/reviews/inline; own-repo
+    `sarthakdev143/doomscroller#3` OPEN/MERGEABLE/UNSTABLE, updated `2026-12-25T00:07:10Z`
+    unchanged, 0/0/0; `sarthakdev143/umbra#36` MERGED (`2026-12-26T00:42:15Z`);
+    `neomjs/neo#24784` MERGED (`2026-12-25T16:35:27Z`). Assigned open issues for
+    `sarthakdev143`: 0. Scheduler tick at `2026-12-26T15:03:31.302Z` clean (0 PRs polled,
+    0 state changes, 0 errors, discovery 0 added/230 skipped, no task; selection skipped:
+    no LLM host).
+  - Pool: Cycle 19/20's 14:55Z full REST recount stands (**793 unassigned eligible / 270
+    maintainer-filed** across 23 allow-listed repos). Fresh delta sweep at 15:04Z via REST
+    (`updated >= 2026-12-26T14:50:00Z`) over all 23 repos: 5 updated items — `kornia/kornia#7132`
+    (external feature request, labels `feature request, severity: low, exoticness: medium,
+    size:S`; ineligible under rule a/s3b and kornia AI-policy gate), `neomjs/neo#25066`
+    (MEMBER `neo-opus-grace`, `bug, ai, core`, assigned to `neo-opus-grace` → s2 assigned),
+    and OPEN PRs `OWASP/wstg#1911`, `neomjs/neo#25064`, `neomjs/neo#25067`. No new unassigned
+    maintainer-filed target issue.
+  - Top blockers re-verified: `neomjs/neo#24899`→OPEN PRs `#24907` + fresh `#25064`;
+    `#24842`→OPEN PRs `#24863` + fresh `#25064`; `#25066` assigned; `#22384` cooldown +
+    AC-1 witness gate; all under Neo 1-day cooldown until `2026-12-26T16:35Z`;
+    `OpenRefine#6289`→OPEN PRs `#8020`/`#8176`; `OpenRefine#672` last maintainer comment
+    `wetneb` `2025-03-27` (>180d stale) plus occupied repo slot (`#8191`); `OWASP/Nest#3483`
+    unassigned with our single pending request `2026-12-25T07:54:17Z` unanswered (latest
+    external comment `Er-Sampoorn` `2026-12-25T09:29:00Z`), `#4045`/`#5184`/`#3663`/`#2861`
+    assignment-gated under one-pending cap (`#2861`→OPEN `#3056`). Other gates and OPEN
+    linked-PR blockers unchanged from Cycles 19–20. No new gates discovered; zero submissions
+    this cycle.
