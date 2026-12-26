@@ -1734,3 +1734,29 @@ wording is read and accepted.
   `#8020`/`#8176`/`#8190` + occupied slot `#8191`, Nest `#3056`, musicblocks 12 PRs,
   `maigret#3663`/`#3705`/`#3882`, freeCodeCamp `#69817`/`#71577`) confirmed still OPEN.
   No new gates discovered; zero submissions this cycle.
+- **Cycle 31 verification (2026-12-26 23:22–23:33Z).** Follow-ups: `OpenRefine#8191`
+  OPEN/MERGEABLE, head `670a84f65f`, updated `2026-12-25T11:57:26Z`, 0 issue
+  comments/reviews/inline; `sarthakdev143/doomscroller#3` OPEN, updated
+  `2026-12-25T00:07:10Z`, 0/0/0; `umbra#36` and `neo#24784` MERGED. Assigned open issues
+  for `sarthakdev143`: 0. Tick at `2026-12-26T23:22:40.260Z` clean (leader yes; followup
+  polled 0 PRs, 0 changes, 0 errors; autoApprove 0/0; discovery 0 added/229 skipped;
+  screening 0; no task; selection skipped: no LLM host). Full paginated REST scan at 23:23Z
+  over all 23 allow-listed repos: **794 unassigned eligible / 269 maintainer-filed**
+  (Cycle 30's 795/270 minus three Neo issues now assigned; OWASP 567/179: Nest 370/43,
+  mastg 115/77, Threat-Dragon 67/52 gated, pytm 10/3, wrongsecrets 4/3, OWASP-Hunting 1/1,
+  wstg 0/0; DependencyTrack 43/14; OpenRefine 22/18; freeCodeCamp 9/1; sugarlabs 14/14;
+  layer5 16/3; apache 37/21; asyncapi 55/4; openwisp 21/8; kornia 1/1; xerial 3/0;
+  neomjs 4/4; soxoj 2/2). Fresh delta: `neomjs/neo#25086` (created `23:28:43Z`, MEMBER
+  `neo-opus-grace`, labels `documentation, ai, release`, assigned to author; docs/release
+  notes) — s2 assigned + non-cream; `#25077`/`#25083`/`#25084` assigned. Top 3:
+  `OWASP/Nest#6333` (maint-filed bug/frontend, updated `2026-12-26T09:19Z`, 9 external
+  claims, no linked PR) blocked by s2b assignment gate + single unanswered pending request
+  `Nest#3483` (`2026-12-25T07:54:17Z`, max 1 pending/repo); `neomjs/neo#24842`→OPEN
+  `#24863`; `neomjs/neo#24899`→OPEN `#24907`. `OpenRefine#672` (Priority High perf, no
+  linked PR) blocked by rule 7b repo slot occupied by our `#8191` + subtle/non-GFI per
+  maintainer. Re-verified OPEN linked-PR blockers: `pytm#400`/`#401`, `dolphinscheduler#18878`,
+  `parser-js#1268`/`#1184`/`#1182`/`#1135`, openwisp `#1252`/`#1574`/`#1433` +
+  `netjsonconfig#448`, `kornia#7100`, `OpenRefine#8020`/`#8176`/`#8190`, `Nest#3056`,
+  musicblocks PRs `#1067`/`#1155`/`#1154`/`#1062`/`#1063`/`#1148`/`#1082`/`#916`/`#1069`/
+  `#1087`/`#1176`/`#1037`/`#945`, `maigret#3663`/`#3705`/`#3882`. No new gates discovered;
+  zero submissions this cycle.
