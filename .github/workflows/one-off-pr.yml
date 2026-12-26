@@ -41,7 +41,7 @@ jobs:
       - name: opencode
         run: |
           set -euo pipefail
-          npm install --global @opencode/cli@2.2.1
+          npm install --global @opencode/cli@2.6.7
           opencode --version
 
       - name: Credentials

@@ -56,7 +56,7 @@ jobs:
       - name: opencode
         run: |
           set -euo pipefail
-          npm install --global @opencode/cli@2.2.1
+          npm install --global @opencode/cli@2.6.7
           opencode --version
           opencode auth import --help > /dev/null   # fail fast if this CLI cannot import credentials
 
@@ -129,14 +129,19 @@ jobs:
           set -euo pipefail
           reply=""
           # Model chain (owner preference): DeepSeek primary -> Muse Ember -> Qwen4/NVIDIA ->
-          # best free. fallback.ts prints primary + the effective chain (listed models only).
+          # Claude safety net -> every free opencode model. fallback.ts prints primary + the
+          # effective chain (listed models only). Log each failed attempt: silent exhaustion
+          # ("no model replied") cost a day of dead scheduled runs on 2026-12-25/26.
           for model in $(bun src/models/fallback.ts 2>/dev/null || echo "opencode/deepseek-v4.1-flash-free
           opencode/muse-ember-1.1-free
-          nvidia/qwen/qwen4-35b-a3b"); do
-            if out=$(opencode run --model "$model" "Reply with exactly: ok" 2>&1 | tail -3) && [ -n "$out" ]; then
+          nvidia/qwen/qwen4-35b-a3b
+          anthropic/claude-sonnet-5-5"); do
+            echo "trying model: $model"
+            if out=$(timeout 180 opencode run --model "$model" "Reply with exactly: ok" 2>&1 | tail -3) && [ -n "$out" ]; then
               reply="$out"
               break
             fi
+            echo "::warning::model $model did not reply; last output: ${out:-<empty>}"
           done
           [ -n "$reply" ] || { echo "::error::no model in the chain replied"; exit 1; }
           echo "$reply"

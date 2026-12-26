@@ -16,10 +16,13 @@ import type { Logger } from "../util/log.ts"
 /** Primary model: DeepSeek V4.1 Flash (free, on opencode). */
 export const PRIMARY_MODEL = "opencode/deepseek-v4.1-flash-free"
 
-/** Fallback chain after the primary, in preference order. */
+/** Fallback chain after the primary, in preference order (owner's first three, then safety nets). */
 export const MODEL_FALLBACKS: readonly string[] = [
   "opencode/muse-ember-1.1-free",
   "nvidia/qwen/qwen4-35b-a3b",
+  // Safety net only: the previous primary, kept after the owner's three so a registry or
+  // rate-limit outage on all of them still leaves a model that is known to answer in CI.
+  "anthropic/claude-sonnet-5-5",
 ]
 
 function readOpencodeModels(): string {
@@ -64,8 +67,20 @@ export function fallbackChain(tried: readonly string[], modelsOutput?: string): 
   // Curated fallbacks only count when this machine actually lists them; when the model
   // list is unavailable (CI without opencode?), keep the curated ids so the chain is
   // still attempted in order.
-  const curated = available.size === 0 ? [...MODEL_FALLBACKS] : MODEL_FALLBACKS.filter((id) => available.has(id))
-  for (const id of [...curated, bestFreeOpencodeModel(lines.join("\n"))]) {
+  // Curated fallbacks are attempted even when this machine does not list them: listing
+  // depends on local provider auth, but opencode can route some models (e.g. anthropic/*)
+  // through its gateway with only opencode credentials — the Claude safety net answered in
+  // CI exactly that way. An unlisted/bad id simply fails that attempt and the chain advances.
+  void available
+  const curated = [...MODEL_FALLBACKS]
+  // Last resort: every free opencode model listed, in order (rate limits differ per
+  // account/model, so one exhausted free model must not end the chain), then the first
+  // opencode model of any kind.
+  const lastResort = [
+    ...lines.filter((l) => /^opencode\/[^/]+-free$/.test(l)),
+    lines.find((l) => /^opencode\/[^/]+$/.test(l)),
+  ]
+  for (const id of [...curated, ...lastResort]) {
     if (!id || skip.has(id) || chain.some((c) => c.providerID + "/" + c.modelID === id)) continue
     const ref = parseModelRef(id)
     if (ref) chain.push(ref)
