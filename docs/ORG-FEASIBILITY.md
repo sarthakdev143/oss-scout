@@ -1618,3 +1618,34 @@ wording is read and accepted.
     unchanged from Cycles 23–25 (openwisp validation/AI gate + unvalidated #1396/#1419/#1339;
     Threat-Dragon AI ban; kornia reserved/AI; musicblocks cream items have OPEN PRs; maigret
     #3794 unverifiable sites / k4). No new gates discovered; zero submissions this cycle.
+- **Cycle 27 verification (2026-12-26 15:40–15:46Z).**
+  - Follow-ups: `OpenRefine/OpenRefine#8191` OPEN/MERGEABLE/`blocked`, head `670a84f65f`,
+    updated `2026-12-25T11:57:26Z`, 0 issue comments/reviews/inline; own-repo
+    `sarthakdev143/doomscroller#3` OPEN/MERGEABLE/`unstable`, head `b51db1965a`, updated
+    `2026-12-25T00:07:10Z`, 0/0/0; `sarthakdev143/umbra#36` and `neomjs/neo#24784` remain
+    MERGED. Assigned open issues for `sarthakdev143`: 0. Tick at `2026-12-26T15:40:43.950Z`
+    clean (leader yes; followup polled 0 PRs, 0 state changes, 0 errors; autoApprove 0/0;
+    discovery 0 added/0 known/230 skipped; screening 0; no task; selection skipped: no LLM
+    host).
+  - Pool: independent full REST recount at 15:41–15:42Z (3,482 open issues scanned across 23
+    allow-listed repos) confirmed **793 unassigned eligible / 270 maintainer-filed** (same
+    breakdown as Cycle 26: OWASP 564/179 etc.). Fresh delta since `15:31Z` through 15:43Z:
+    only `OWASP/Nest#6383` and `#6379` (external `NONE`, label `bug`, unassigned → ineligible
+    rule a/s1 + Nest gate/one-pending cap; `Nest#6379`/`#6383` had updated at 15:35Z) and
+    `neomjs/neo#24968` (MEMBER, label `ai` only, "[Evidence only · not claimable]"; Neo
+    cooldown). No new eligible issue.
+  - Re-verified blockers via REST: `neomjs/neo#24899`→OPEN `#24907`/`#25064`; `#24842`→OPEN
+    `#24863`; `#22384` AC-1 witness/no-code gate + claim released `13:15:22Z`; Neo 1-day
+    cooldown until `16:35Z`. `OpenRefine#6289`→OPEN `#8020`/`#8176`; `#588`→OPEN `#8190`;
+    slot occupied by `#8191`. `OWASP/Nest#3483` pending request `07:54:17Z` unanswered (latest
+    external `Er-Sampoorn` `09:29Z`); `#6333` layout-thin + gate; `#4045`/`#5184`/`#3663`/
+    `#2861` gated under one-pending cap (`#2861`→OPEN `#3056`; `#4045` prior `#5101` closed
+    unmerged). Other OPEN linked-PR blockers verified: pytm `#397`→`#401`, `#396`→`#400`,
+    `#373` fixed merged `#392`/`#411`; parser-js `#876`→`#1268`/`#1184`, `#878`→`#1182`,
+    `#403`→`#1135`; dolphinscheduler `#18819`→`#18878`; openwisp `#744`→netjsonconfig`#448`,
+    `#864`→`#1252`, `#1478`→`#1574`, `#1424`→`#1433`; freeCodeCamp `#65887`→`#69817`/`#71577`;
+    kornia `#6791`→`#7100`; maigret `#3547` acknowledged claimant + `#3663`/`#3705`/`#3882`,
+    `#3794` unverifiable sites / k4; musicblocks cream items have OPEN PRs; wrongsecrets
+    `#2845` maintainer-assigned `@shreyapatil22-hub`; Threat-Dragon AI ban; layer5 items
+    layout/epic/enhancement (no cream); mastg assignment-gated content/tests/demos. No new
+    gates discovered; zero submissions this cycle.
