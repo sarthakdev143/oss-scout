@@ -835,3 +835,48 @@ wording is read and accepted.
     `#679`→`#945`, `#886` assigned `sarthakdev143-lite`; `OpenRefine#230` covered by our
     OPEN `#8191` and `#6289`→OPEN `#8020`/`#8176`; `freeCodeCamp#65887` feature with OPEN
     `#69817`/`#71577`. No new gates discovered.
+- **2026-12-26 cycle 1 verification (00:27–00:35Z).**
+  - Follow-ups: `OpenRefine/OpenRefine#8191` OPEN/MERGEABLE/BLOCKED, updated
+    `2026-12-25T11:57:26Z` unchanged, 0 comments/reviews/inline; own-repo
+    `sarthakdev143/umbra#36` (updated `2026-12-25T23:44:05Z`) and
+    `sarthakdev143/doomscroller#3` unchanged with 0 review activity; `neomjs/neo#24784`
+    remains merged (2026-12-25T16:35:27Z). Assigned open issues for `sarthakdev143`: 0.
+    Scheduler tick at `2026-12-26T00:27:21Z` clean (1 PR polled, 0 state changes, no task;
+    selection skipped: no LLM host).
+  - Pool recount at 00:30Z (23 allow-listed repos, `OWASP/mastg` canonical, REST all pages):
+    **787 unassigned eligible**, **271 maintainer-filed** (OWASP 559/179: Nest 362/43,
+    mastg 115/77, Threat-Dragon 67/52 gated, pytm 10/3, wrongsecrets 4/3, OWASP-Hunting 1/1,
+    wstg 0/0; DependencyTrack 43/14; apache 37/21; OpenRefine 22/18; openwisp 21/8;
+    asyncapi 54/4; layer5 16/3; musicblocks-v4 14/14; freeCodeCamp 9/1; neo **6/6**;
+    xerial 3/0; maigret 2/2; kornia 1/1). Neo dropped 11→6 since yesterday's final sweep
+    (`#24710` merged 22:49:37Z; `#24738` assigned to `musaaak` at 23:22:21Z after the claim
+    bot acknowledged the claim; `#24799`→OPEN PR `#24974`; `#24947`→OPEN PR `#24975` opened
+    2026-12-26T00:16:56Z). Fresh non-Neo items were external-filed only: `OWASP/Nest#6381`
+    (00:03Z), `OWASP/Nest#6379` (22:56Z), `DependencyTrack/dependency-track#7141` (23:29Z),
+    all `NONE` → ineligible under rule a/s1.
+  - `neomjs/neo` remains on rule 7b 1-day cooldown until `2026-12-26T16:35Z` (yesterday's
+    `#24784`); `#24833` (AetherTunnelDesk e2e testing wedge) is the only unassigned Neo
+    bug without an OPEN linked PR, but is blocked by that cooldown plus the
+    one-submission-per-repo-per-day rule. `#24899`→OPEN `#24907`, `#24842`→OPEN `#24863`;
+    `#24463` docs deferral. `#24738` is no longer unassigned (s2 assigned to `musaaak`).
+  - `OWASP/Nest#3483` remains unassigned with our single pending assignment request
+    (`2026-12-25T07:54:17Z`) unanswered (latest comments external `Er-Sampoorn` 2026-12-25
+    09:29Z); `#4045`/`#2861`/`#5184`/`#3663` remain assignment-gated under the one-pending
+    cap; `#6333` layout-thin under s3b; `#3898`/`#3934` stale >180d.
+  - Re-verified blockers: `OWASP/pytm#373` fixed on master; `#397`→OPEN `#401`,
+    `#396`→OPEN `#400`, `#381`→OPEN `#382`; `asyncapi/parser-js#876`→OPEN `#1268`/`#1184`,
+    `#878`→OPEN `#1182`, `#403`→OPEN `#1135`; `apache/dolphinscheduler#18819`→OPEN `#18878`;
+    openwisp timeline: `#744`/`#864` have Aug-2024 `added_to_project_v2` events but are
+    blocked by OPEN upstream `netjsonconfig#448` and OPEN `#1252`; `#1478`→OPEN `#1574`,
+    `#1424`→OPEN `#1433`; `#1428` removed from projects 2026-10-07 and `blocked`;
+    `#1396`/`#1419`/`#1339` have no project-add events (unvalidated);
+    `OpenRefine#8191` occupies repo slot, `#6289`→OPEN `#8020`/`#8176`, `#672` stale;
+    `kornia#6791` reserved + OPEN `#7100`; `soxoj/maigret#3547` acknowledged claimant
+    `hakarrr` + OPEN `#3663`/`#3705`/`#3882`, `#3794` remaining sites verified no public
+    profile URL; `sugarlabs/musicblocks-v4` all cream items have OPEN PRs/claims
+    (`#885`→`#1067`, `#1145`→`#1155`, `#1046`→`#1062`, `#1052`→`#1063`/`#1148`/`#1082`,
+    `#876`→`#916`/`#1069`, `#878`→`#1087`, `#880`→`#1069`/`#1176`, `#874`→`#1037`,
+    `#679`→`#945`), `#886` assigned `sarthakdev143-lite`, fresh `#1210` assigned to
+    `Divyesh-Challa`; `OWASP/wrongsecrets#2845` maintainer-assigned comment stands;
+    `OWASP/Threat-Dragon` AI ban; `freeCodeCamp#65887` feature with OPEN `#69817`/`#71577`.
+    No new gates discovered.
