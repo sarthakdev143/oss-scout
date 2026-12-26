@@ -1687,3 +1687,28 @@ wording is read and accepted.
   `wrongsecrets#2845` maintainer-assigned, Threat-Dragon AI ban, freeCodeCamp `#65887`
   feature + PRs, layer5 layout/epic/enhancement, mastg assignment-gated content/tests/
   demos). No new gates discovered; zero submissions this cycle.
+- **Cycle 29 verification (2026-12-26 23:09–23:16Z).** Follow-ups: `OpenRefine#8191`
+  OPEN/MERGEABLE/BLOCKED, head `670a84f65f`, updated `2026-12-25T11:57:26Z`, 0 issue
+  comments/reviews/inline; own-repo `sarthakdev143/doomscroller#3` OPEN/MERGEABLE, head
+  `b51db1965a`, updated `2026-12-25T00:07:10Z`, 0/0/0; `sarthakdev143/umbra#36` MERGED
+  (`2026-12-26T00:42:15Z`); `neomjs/neo#24784` MERGED (`2026-12-25T16:35:27Z`). Assigned
+  open issues for `sarthakdev143`: 0. Tick at `2026-12-26T23:09:36.824Z` clean (leader
+  yes; followup polled 1 PR, 0 state changes, 0 errors; autoApprove 0/0; discovery 0
+  added/229 skipped; screening 0; no task; selection skipped: no LLM host). Full paginated
+  REST scan at 23:14Z over all 23 allow-listed repos confirmed **795 unassigned eligible /
+  270 maintainer-filed** (OWASP 567/179: Nest 370/43, mastg 115/77, Threat-Dragon 67/52
+  gated, pytm 10/3, wrongsecrets 4/3, OWASP-Hunting 1/1, wstg 0/0; DependencyTrack 43/14;
+  apache 37/21; OpenRefine 22/18; openwisp 21/8; asyncapi 55/4; layer5 16/3; sugarlabs
+  14/14; freeCodeCamp 9/1; neo 5/5; xerial 3/0; soxoj 2/2; kornia 1/1). Fresh delta since
+  `15:50Z`: Neo `#25077` assigned `oakawol` + OPEN PR `#25081`, `#25050` assigned
+  `dearlyzin` + OPEN PR `#25069`, `#25080` assigned `Bashamega`, `#25083` roadmap docs +
+  OPEN PR `#25082`; all other new items external-filed (`NONE`/`CONTRIBUTOR`) and
+  ineligible rule a/s1 (Nest `#6394`/`#6392`/`#6391`/`#6395`/`#6396`/`#4308`/`#6211`,
+  OpenRefine `#8199`/`#8032`, kornia `#7182`/`#7179`/`#7166`/`#7135`/`#7134`/`#7132`, cli
+  `#2412`/`#2411`, DependencyTrack `#8282`/`#2361`, layer5 `#9031`, wstg `#1919`, mastg
+  `#4077`). Neo `#22384` closed `20:46:33Z`; `#24899`→OPEN `#24907`; `#24842`→OPEN
+  `#24863`; `#24987` refactor burn-down thin + OPEN `#24997`; `#25054`/`#25083` docs/
+  non-cream; `#24968` evidence-only/not claimable. `OpenRefine#6289`→OPEN `#8020`/`#8176`;
+  `#588`→OPEN `#8190`; slot occupied by `#8191`. `OWASP/Nest#3483` pending request
+  `2026-12-25T07:54:17Z` unanswered; other Nest/gates/open-PR blockers unchanged from
+  Cycles 23–28. No new gates discovered; zero submissions this cycle.
