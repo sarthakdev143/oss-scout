@@ -936,3 +936,20 @@ wording is read and accepted.
   `openwisp/openwisp-controller#1574` for `#1478`; `OWASP/pytm#400`/`#401`/`#382` for
   `#396`/`#397`/`#381` (PR `#404` merged, `#373` fixed). `OWASP/wrongsecrets#1715` is a
   renovate Dependency Dashboard bot issue (external, no target labels). No gate changes.
+- **Cycle 4 verification (2026-12-26 00:44–00:46Z).** Scheduler tick at `00:44:50.343Z`
+  clean (0 PRs polled, 0 state changes, no task; selection skipped no LLM host). Follow-ups:
+  `OpenRefine#8191` unchanged (0 comments/reviews/inline); own-repo `sarthakdev143/umbra#36`
+  now CLOSED (`updated 00:42:20Z`, 0 comments/reviews/inline), `sarthakdev143/doomscroller#3`
+  unchanged (0 activity); `neomjs/neo#24784` merged. Assigned open issues for
+  `sarthakdev143`: 0. Per-repo delta sweep since `00:41:00Z` over all 23 allow-listed repos
+  (after Cycle 3 full recount 791/275) found only `freeCodeCamp#72160` (PR closed
+  `00:43:13Z`) and `neomjs/neo#24990` (`00:43:57Z`, MEMBER `neo-opus-grace`, labels
+  `documentation, ai, release`, already assigned to `neo-opus-grace`; release notes, not
+  cream and not in unassigned pool) — unassigned pool totals unchanged (791/275).
+  Re-verified top candidate states: `neomjs/neo#24985` (MEMBER `neo-opus-vega`, labels
+  `bug, help wanted, good first issue, ai, core`; unassigned, 0 comments, updated
+  `00:32:09Z`; blocked by Neo cooldown until `16:35Z`), `OpenRefine#6289` (MEMBER
+  `thadguidry`, unassigned, 2 comments, updated `2026-12-21T02:31:21Z`; OPEN linked PRs
+  `#8020`/`#8176` plus our OPEN `#8191` slot), `OWASP/Nest#3483` (COLLABORATOR
+  `anurag2787`, unassigned, 17 comments, latest external `09:29:00Z`; pending request
+  `07:54:17Z` unanswered + assignment gate/one-pending cap). No new gates discovered.
