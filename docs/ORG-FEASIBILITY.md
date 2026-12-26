@@ -1777,3 +1777,22 @@ wording is read and accepted.
   →OPEN `#24863`; `neomjs/neo#24899`→OPEN `#24907`. Also confirmed OPEN: `neo#25081` (with
   `#25077` assigned `oakawol`), `OpenRefine#8020`/`#8176`/`#8190` (slot `#8191` occupied),
   `Nest#3056`, `kornia#7100`. No new gates discovered; zero submissions this cycle.
+- **Cycle 33 verification (2026-12-26 23:36–23:42Z).** Follow-ups: `OpenRefine#8191`
+  OPEN/MERGEABLE/BLOCKED, head `670a84f65f`, updated `2026-12-25T11:57:26Z`, 0 issue
+  comments/reviews/inline; own-repo `sarthakdev143/doomscroller#3` OPEN, updated
+  `2026-12-25T00:07:10Z`, 0/0/0; own-repo `sarthakdev143/umbra#37` OPEN, head `2191f3378a`,
+  updated `2026-12-26T23:31:55Z`, 0/0/0 (not allow-listed); `umbra#36` and `neo#24784`
+  MERGED. Assigned open issues for `sarthakdev143`: 0. Tick at
+  `2026-12-26T23:38:33.270Z` clean (leader yes; followup 0 PRs/0 state changes/0 errors;
+  autoApprove 0/0; discovery 0 added/229 skipped; screening 0; no task; selection skipped:
+  no LLM host). Full per-repo REST scan at 23:39Z over all 23 allow-listed repos confirmed
+  **794 unassigned eligible / 269 maintainer-filed** (same breakdown as Cycles 31–32).
+  Neo 1-day cooldown expired at `16:35Z`; post-cooldown recheck shows only 4 unassigned
+  target issues: `#24899`→OPEN `#24907`, `#24842`→OPEN `#24863`, `#24987` refactor
+  burn-down with OPEN `#24997` + external claim (thin), `#25054` docs. Fresh delta: only
+  external-filed issues (`kornia#7182`, `OpenRefine#8032`, `Nest#6392`/`#6391`,
+  `DependencyTrack#2361`, `cli#2412`) and non-claimable `neo#24968`; no new eligibles.
+  Top 3 re-verified: `neo#24899`→OPEN `#24907`; `neo#24842`→OPEN `#24863`;
+  `OWASP/Nest#6333` assignment-gated + unanswered single pending request `Nest#3483`
+  (`2026-12-25T07:54:17Z`). `OpenRefine#672` remains rule 7b slot-blocked by `#8191`.
+  No new gates discovered; zero submissions this cycle.
