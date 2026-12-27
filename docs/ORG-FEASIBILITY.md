@@ -2620,3 +2620,39 @@ wording is read and accepted.
   gates discovered.** Outcome: 0 PR submissions, 0 new assignment requests;
   pool not empty, every cream candidate had a provable s2 blocker, recorded
   mandatory upstream gate, or rule 7b cap/cooldown.
+
+## Cycle 63 verification (2026-12-27 03:44–03:52Z)
+
+- Caps: 0 submitted today, 0/42 this week, 0 pending queue, 1 open allow-listed
+  PR (`OpenRefine#8191`), 1 assigned open issue (`neomjs/neo#25088`), Neo
+  cooldown until `2026-12-28T00:02Z`. Follow-ups: `OpenRefine#8191` 0 issue
+  comments / 0 reviews / 0 inline comments (OPEN/MERGEABLE, unchanged head
+  `670a84f`); own-repo `sarthakdev143/doomscroller#3` 0/0/0 (not allow-listed);
+  `neomjs/neo#25092` remains CLOSED NOT-VERIFIED. Scheduler tick
+  `03:44:38Z` clean.
+- Fresh full pool sweep at 03:46Z: **795 unassigned eligible / 270
+  maintainer-filed**, unchanged from Cycle 62 (OWASP 567/179: Nest 370/43,
+  mastg 115/77, Threat-Dragon 67/52 gated, pytm 10/3, wrongsecrets 4/3,
+  OWASP-Hunting 1/1, wstg 0/0; DependencyTrack 43/14; OpenRefine 22/18;
+  freeCodeCamp 9/1; sugarlabs 14/14; layer5 16/3; apache 37/21; asyncapi 55/4;
+  openwisp 21/8; kornia 1/1; xerial 3/0; neomjs 5/5; soxoj 2/2). No
+  allow-listed open issue updated since `03:20Z`.
+- Top 3 unchanged and blocked: `neo#25088` (assigned to us but rule 7b Neo
+  cooldown + prior NOT-VERIFIED `#25092`; 24h claim reservation ends
+  `2026-12-27T23:52Z`), `OpenRefine#672` (s2 stale, no linked PR, plus
+  one-open-PR slot `#8191`), `OWASP/Nest#6333` (s2b assignment gate +
+  unanswered pending request `#3483` from `2026-12-25T07:54:17Z`).
+- Re-verified skips via REST timeline: `pytm#396`→OPEN `#400`, `#397`→OPEN
+  `#401`, `#373` fixed on master (`_copy_default`); parser-js `#878`→OPEN
+  `#1182`, `#876`→OPEN `#1184`/`#1268`, `#403`→OPEN `#1135`; asyncapi/cli
+  `#1829`→OPEN `#1953`/`#1956`/`#1979`; dolphinscheduler `#18819`→OPEN
+  `#18878`; DependencyTrack `#3230`→OPEN `#7170`; kornia `#6791` reserved +
+  OPEN `#7100`; maigret `#3547`→OPEN `#3663`/`#3705`/`#3882`, `#3794` all 25
+  sites handled/no public profile; openwisp `#864`→`#1252`, `#1478`→`#1574`,
+  `#1424`→`#1433` + validation/AI gate; wrongsecrets `#2845`
+  maintainer-assigned; all 12 musicblocks cream items OPEN-linked; layer5
+  `#7337`/`#8298`/`#4918` non-cream or claimed; Threat-Dragon AI ban;
+  mastg/Nest assignment gates. **No new gates discovered.** Outcome: 0 PR
+  submissions, 0 new assignment requests; pool not empty, every cream
+  candidate had a provable s2 blocker, recorded mandatory upstream gate, or
+  rule 7b cap/cooldown.
