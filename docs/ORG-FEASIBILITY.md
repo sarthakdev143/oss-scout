@@ -1890,3 +1890,48 @@ wording is read and accepted.
   `freeCodeCamp`, `layer5io`, `asyncapi/cli`, `OWASP/OWASP-Hunting` maint pools have no
   cream defect. No new gates discovered.
 - Outcome: 0 PR submissions, 0 new assignment requests.
+
+## Cycle 37 verification (2026-12-27 00:11–00:16Z)
+
+- Follow-ups: `OpenRefine/OpenRefine#8191` OPEN / MERGEABLE / BLOCKED, head `670a84f65f`,
+  updated `2026-12-25T11:57:26Z`, 0 comments / 0 reviews / 0 inline comments. Own-repo
+  `sarthakdev143/umbra#37` and `sarthakdev143/doomscroller#3` have 0 review activity (not
+  allow-listed). `neomjs/neo#25092` remains CLOSED (`2026-12-27T00:02:55Z`, NOT-VERIFIED);
+  issue `neomjs/neo#25088` remains OPEN and assigned to `sarthakdev143`; no open PR from
+  us in Neo.
+- Scheduler tick at `2026-12-27T00:11:48Z` clean: followup polled 1 PR, 1 state change
+  (recorded closed `neo#25092`), 0 errors; autoApprove 0/0; discovery 0 added / 247
+  skipped; screening 0; no task; selection skipped (no LLM host). Status now shows
+  `Cooldowns: neomjs/neo until 2026-12-28 00:02Z` (closed PR + 1 day).
+- Assigned issue `neomjs/neo#25088` remains OPEN/assigned to `sarthakdev143`, no open PR
+  from us, no s2 blocker, but rule 7b 1-day repo cooldown from closed `#25092` blocks a new
+  Neo submission until `2026-12-28T00:02:55Z`; prior `#25092` NOT-VERIFIED also requires a
+  targeted reproducible `verify_cmd` on any retry.
+- Fresh paginated REST scan at 00:11–00:12Z over all 23 allow-listed repos (canonical
+  `OWASP/mastg`; pinned OWASP include all unassigned open issues; target labels
+  case-insensitive; maintainer-filed = `MEMBER`/`COLLABORATOR`/`OWNER`; unassigned only):
+  **796** unassigned eligible / **271** maintainer-filed (OWASP 567/179: Nest 370/43,
+  mastg 115/77, Threat-Dragon 67/52 gated, pytm 10/3, wrongsecrets 4/3, OWASP-Hunting 1/1,
+  wstg 0/0; DependencyTrack 43/14; OpenRefine 22/18; freeCodeCamp 9/1; sugarlabs 14/14;
+  layer5 16/3; apache 37/21; asyncapi 55/4; openwisp 21/8; kornia 1/1; xerial 3/0;
+  neomjs 6/6; soxoj 2/2).
+- Fresh delta since 00:00Z: `OWASP/Nest#5506` (maintainer-filed bug/frontend, assigned to
+  four contributors → s2 assigned); `neomjs/neo#25091` (assigned `oakawol`), `#25086`
+  (assigned author, docs/release), `#22800` (enhancement/testing). None eligible cream.
+- Top 3 re-verified: `neomjs/neo#25088` (cooldown until 2026-12-28T00:02:55Z + prior
+  NOT-VERIFIED); `OpenRefine/OpenRefine#672` (rule 7b open-PR cap, slot occupied by our
+  OPEN `#8191`; no linked PR); `OWASP/Nest#6333` (s2b assignment gate + unanswered single
+  pending request `Nest#3483` from `2026-12-25T07:54:17Z`; same gate blocks `#5184`/`#3934`).
+- Re-verified blockers unchanged: `neo#24899`→OPEN `#24907`; `neo#24842`→OPEN `#24863`;
+  `OpenRefine#230` covered by `#8191`, `#588`→OPEN `#8190`, `#6289`→OPEN
+  `#8020`/`#8176`; `pytm#396`→OPEN `#400`, `#397`→OPEN `#401`;
+  `dolphinscheduler#18819`→OPEN `#18878`; `wrongsecrets#2845` maintainer-assigned;
+  `parser-js#876`→OPEN `#1268`/`#1184`, `#878`→OPEN `#1182`, `#403`→OPEN `#1135`;
+  `kornia#6791` reserved + OPEN `#7100`; `maigret#3547` claimant + OPEN
+  `#3663`/`#3705`/`#3882`, `#3794` no remaining verifiable site; musicblocks cream items
+  all have OPEN PRs/claims; `layer5` assignment-gated/chore/epic/design; `openwisp`
+  validation/AI gate + linked PRs/upstream blocker; `mastg` assignment-gated
+  content/tests/demos (`#3906` deferred); Threat-Dragon AI ban stands; DependencyTrack,
+  freeCodeCamp, asyncapi/cli, OWASP-Hunting maintainer pools have no cream defect;
+  sqlite-jdbc has 0 maintainer-filed issues. No new gates discovered.
+- Outcome: 0 PR submissions, 0 new assignment requests.
