@@ -199,6 +199,12 @@ important settings:
 | `stateDir` | `~/.oss-scout` | DB, workspaces, queue files, logs, kill switch. Must be outside any git repository: agent sessions are refused there, and `doctor` fails. |
 | `github.tokenEnv` / `github.writeTokenEnv` | `GITHUB_TOKEN` / `OSS_SCOUT_WRITE_TOKEN` | Environment variables holding the tokens. The name must be upper case and contain `GITHUB`, `GH_` or `OSS_SCOUT`, so a config cannot send another secret (such as `OPENAI_API_KEY`) as a GitHub token. |
 | `github.apiBaseUrl` | `https://api.github.com` | The only host the token is sent to. Another `https://` host is accepted only when the environment sets `OSS_SCOUT_ALLOW_CUSTOM_GITHUB_API=1`. |
+| `github.apiVersion` / `github.concurrency` / `github.minWriteIntervalMs` | `2022-11-28` / `1` / `1500` | GitHub API version, max requests in flight and the minimum delay between mutating requests. |
+| `autoApprove` | `true` | When set, the scheduler may auto-approve and submit queued items without a human in the loop. |
+| `discovery.*` | | Dependency/search discovery pass settings: fromDependencies, fromSearch, intervalHours, maxOwnRepos, maxNewReposPerRun, searchPushedWithinDays, searchResultsPerQuery, includeDevDependencies. |
+| `followup.*` | | Follow-up polling of your PRs: enabled, pollIntervalMinutes, draftReplies, draftFixes, model. |
+| `scheduler.*` | | Scheduler loop: autostart, tickSeconds, backoffBaseSeconds, backoffMaxSeconds, leaseSeconds. |
+| `logging.*` | | Logging: level and console output. |
 
 ## Run in dry-run
 
