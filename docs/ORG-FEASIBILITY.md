@@ -3204,3 +3204,36 @@ wording is read and accepted.
   `#397`→OPEN `#401`, `#373` fixed; parser-js/openwisp/dolphinscheduler/
   kornia/musicblocks/layer5/mastg/Threat-Dragon); no new gates discovered;
   0 submissions, 0 new assignment requests.
+
+## Cycle 86 verification (2026-12-27 17:53–17:57Z)
+
+- Follow-ups: `OpenRefine#8191` OPEN/MERGEABLE/BLOCKED, head `670a84f65f`,
+  updated `2026-12-25T11:57:26Z` unchanged; 0 issue comments / 0 reviews /
+  0 inline comments. Own-repo `oss-scout#1`, `umbra#44`, `doomscroller#3`
+  0/0/0 (not allow-listed). `neo#25092` CLOSED NOT-VERIFIED at
+  `2026-12-27T00:02:55Z`; `neo#24784` MERGED. Scheduler tick `17:53:33Z`
+  clean (0 PRs polled, 0 errors, selection skipped: no LLM host).
+- Assigned open issue remains only `neomjs/neo#25088` (claim reservation
+  ends `2026-12-27T23:52:40Z`; Neo cooldown until `2026-12-28T00:02Z`, plus
+  one-open-claim cap and prior NOT-VERIFIED closure).
+- Full paginated sweep at 17:55Z (23 allow-listed repos, canonical
+  `OWASP/mastg`): **848 unassigned eligible / 304 maintainer-filed**.
+  OWASP 586/179 (Nest 388/43, mastg 115/77, Threat-Dragon 67/52 gated,
+  pytm 11/3, wrongsecrets 4/3, OWASP-Hunting 1/1, wstg 0/0);
+  DependencyTrack 43/14; apache 38/21; OpenRefine 22/18; openwisp 21/8;
+  asyncapi 55/4; layer5io 15/3; sugarlabs 14/14; freeCodeCamp 9/1;
+  xerial 3/0; soxoj 2/2; kornia 1/1; neomjs 39/39. Fresh delta since
+  17:50Z: neo `#25301` (grid enhancement, non-cream) and Nest `#6426`
+  (external `NONE`, rule a/s1 and assignment-gated).
+- Cream blockers re-verified live: neo `#25088`/`#25193`/`#25252` all under
+  rule 7b Neo cooldown until `2026-12-28T00:02:55Z` plus one-open-claim cap
+  (`#25088`), no linked PRs on `#25193`/`#25252`; OpenRefine `#672` s2 stale
+  >180d (`wetneb` `2025-03-27T09:42:41Z`) + open-PR slot occupied by
+  `#8191`, `#588`→OPEN `#8190`, `#6289`→OPEN `#8020`/`#8176`; Nest `#6333`
+  s2b assignment gate + unanswered `#3483` request (`2026-12-25T07:54:17Z`,
+  latest external `Er-Sampoorn` `2026-12-25T09:29:00Z`); `OWASP/pytm`
+  `#396`→OPEN `#400` (+`#395`), `#397`→OPEN `#401` (+`#395`), `#373` fixed;
+  layer5 `#8298` fresh epic meta (non-cream), `#7337` chore, `#4918` design;
+  maigret `#3794` OPEN `#3932`/`#3935` (+closed `#3920`), `#3547` claimant +
+  OPEN PRs; other recorded blockers/gates unchanged. No new gates
+  discovered; 0 submissions, 0 new assignment requests.
