@@ -3396,3 +3396,42 @@ wording is read and accepted.
   own-repo `oss-scout#1`, `umbra#44`, `doomscroller#3` likewise 0/0/0; Neo
   `#25092` CLOSED, `#24784` MERGED. No new gates discovered; 0 submissions,
   0 new assignment requests.
+
+## Cycle 95 evidence (2026-12-27 21:21–21:29Z)
+
+- Full paginated REST sweep (23 allow-listed repos, canonical `OWASP/mastg`):
+  **860 unassigned eligible / 307 maintainer-filed**; OWASP 596/179 (Nest
+  397/43, mastg 116/77, Threat-Dragon 67/52 gated, pytm 11/3, wrongsecrets
+  4/3, OWASP-Hunting 1/1, wstg 0/0); DependencyTrack 43/14; OpenRefine 22/18;
+  freeCodeCamp 9/1; sugarlabs 14/14; layer5io 13/3; apache 38/21; asyncapi
+  56/4; openwisp 21/8; kornia 1/1; xerial 3/0; neomjs 42/42; soxoj 2/2.
+- Fresh delta: no new unassigned maintainer-filed target issue outside Neo
+  (post-sweep updates were Neo assigned `#25139`/`#24264`, epic `#25289`, and
+  PRs `neo#25328`/`#25319`, `kornia#6333`). New cream `neomjs/neo#25330`
+  (duplicate Clear trigger on saved-field reopen; created 21:12:29Z,
+  unassigned, 0 comments, no linked PR, requires `/claim`) and `#25193`
+  (Store Undo/Redo replacement rows; linked PRs `#25298`/`#25137` closed,
+  no open linked PR) remain blocked by rule 7b Neo 1-day cooldown until
+  `2026-12-28T00:02Z` (closed `#25092`) plus one-open-curated-claim cap
+  (`#25088` reservation until `2026-12-27T23:52:58Z`).
+- Re-verified blockers: Nest `#4045`→ only open issue `#2701` and closed
+  `#5101`/`#3517`, blocked by s2b assignment gate + unanswered pending
+  `#3483` request (`2026-12-25T07:54:17Z`, latest comment `Er-Sampoorn`
+  `2026-12-25T09:29:00Z`); OpenRefine slot occupied by our OPEN `#8191`,
+  `#588`→OPEN `#8190`, `#6289`→OPEN `#8020`/`#8176`, `#672` stale >180d;
+  pytm `#396`/`#397`→OPEN `#400`/`#401`; parser-js `#876`/`#878`/`#403`→
+  OPEN `#1184`/`#1268`/`#1182`/`#1135`; dolphinscheduler `#18819`→OPEN
+  `#18878`, `#16479`→OPEN `#18961`; maigret `#3547` acknowledged claimant +
+  OPEN `#3663`/`#3705`/`#3882`, `#3794` work in OPEN `#3932`/`#3935` (no
+  remaining verifiable profile sites); kornia `#6791` reserved + OPEN
+  `#7100`; musicblocks cream items all OPEN-linked PRs; layer5 non-cream/
+  claimed; openwisp validation/AI gate + OPEN `#1574`/`#1433`/`#1252`/
+  upstream `netjsonconfig#448`, `#1339` unvalidated + stale since
+  `2026-05-30` (`#232` is unrelated to `#1339`, merged 2020 for `#215`);
+  wrongsecrets `#2845` maintainer-assigned; DependencyTrack labeled maint
+  pool enhancements/spikes/docs; Threat-Dragon AI ban. No new gates
+  discovered.
+- Follow-ups: `OpenRefine#8191` OPEN/MERGEABLE/BLOCKED, head `670a84f65f`,
+  updated `2026-12-25T11:57:26Z` unchanged, 0 comments/0 reviews/0 inline;
+  own-repo `oss-scout#1`, `umbra#44`, `doomscroller#3` likewise 0/0/0; Neo
+  `#25092` CLOSED, `#24784` MERGED. 0 submissions, 0 new assignment requests.
