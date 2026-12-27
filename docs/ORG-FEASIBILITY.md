@@ -2184,3 +2184,30 @@ wording is read and accepted.
   to `neo-gpt-euclid`, `Nest#6394`/`#6395` external `NONE`). Top 3 unchanged and blocked
   (`neo#25088` cooldown, `OpenRefine#672` open-PR slot + stale >180d, `Nest#6333`
   assignment gate + unanswered `#3483`). 0 submissions; no new gates.
+- **Cycle 46 verification (2026-12-27 01:26–01:31Z).**
+  - Follow-ups: `OpenRefine/OpenRefine#8191` OPEN/MERGEABLE/BLOCKED, head
+    `670a84f65fc80b8f7d73072ca8aff4e7ec09bc63`, updated `2026-12-25T11:57:26Z`
+    unchanged, 0 issue comments / 0 reviews / 0 inline comments. Own-repo
+    `sarthakdev143/doomscroller#3` 0/0/0 (not allow-listed); `umbra#37` merged.
+  - Scheduler tick at `2026-12-27T01:27:23.818Z` clean (leader yes): 0 PRs polled,
+    0 state changes, 0 errors, no task due, selection skipped: no LLM host.
+  - Pool: **795 unassigned eligible / 270 maintainer-filed** (OWASP 567/179,
+    DependencyTrack 43/14, OpenRefine 22/18, freeCodeCamp 9/1, sugarlabs 14/14, layer5
+    16/3, apache 37/21, asyncapi 55/4, openwisp 21/8, kornia 1/1, xerial 3/0, neomjs
+    5/5, soxoj 2/2), unchanged from Cycle 45. Fresh since `01:22Z` only `neomjs/neo`
+    `#25089`/`#25090` (maintainer-filed enhancement/examples, non-cream) and `#25094`
+    closed (docs/enhancement).
+  - Top 3: `neomjs/neo#25088` (assigned to us, no s2 blocker, blocked by rule 7b Neo
+    cooldown until `2026-12-28T00:02Z` from closed `#25092` + NOT-VERIFIED retry
+    needs targeted verify_cmd); `OpenRefine#672` (maint performance cream, blocked by
+    rule 7b open-PR cap `#8191` + s2 stale >180d since `wetneb` `2025-03-27T09:42:41Z`);
+    `OWASP/Nest#6333` (maint bug, blocked by s2b assignment gate + unanswered single
+    pending request on `#3483` from `2026-12-25T07:54:17Z`). Re-verified blockers
+    unchanged (pytm `#396`/`#397`→OPEN `#400`/`#401`; parser-js `#878`→`#1182`,
+    `#876`→`#1268`, `#403`→`#1135`; dolphinscheduler `#18819`→OPEN `#18878`; kornia
+    `#6791` reserved + `#7100`; wrongsecrets `#2845` assigned; maigret `#3547` claimant;
+    musicblocks cream items all OPEN-linked PRs; Threat-Dragon AI ban; openwisp
+    validation/AI gate). No new gates discovered.
+  - Outcome: 0 PR submissions, 0 new assignment requests; pool not empty, every cream
+    candidate had a provable s2 blocker, recorded mandatory upstream gate, or rule 7b
+    cap/cooldown; nothing thin submitted under s3b.
