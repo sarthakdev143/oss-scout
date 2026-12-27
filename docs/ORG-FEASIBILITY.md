@@ -3090,3 +3090,24 @@ wording is read and accepted.
   `DependencyTrack` 878, `OpenRefine` 681. Full-sweep totals at 17:00Z:
   **936 unassigned eligible / 397 maintainer-filed** (non-Neo maintainer pool
   unchanged at 265).
+- **Cycle 77 verification (2026-12-27 17:05–17:09Z).** Follow-ups unchanged:
+  `OpenRefine#8191` OPEN/MERGEABLE/BLOCKED, head `670a84f` unchanged, 0
+  comments/reviews/inline; own-repo `oss-scout#1`, `umbra#44`,
+  `doomscroller#3` 0 review activity (not allow-listed); `neo#25092` CLOSED
+  NOT-VERIFIED, `neo#24784` MERGED. Scheduler tick `17:05:11Z` clean (0 PRs
+  polled). Assigned open issue remains only `neomjs/neo#25088` (claim expires
+  `2026-12-27T23:52:40Z`; Neo cooldown until `2026-12-28T00:02Z`). Full
+  paginated sweep at 17:06–17:07Z: **891 unassigned eligible / 352
+  maintainer-filed**; non-Neo unchanged at **804 / 265**, Neo **87/87** (down
+  from 132 at 17:02Z as items were assigned/closed). OWASP 581/179 (Nest
+  383/43, mastg 115/77, Threat-Dragon 67/52 gated, pytm 11/3, wrongsecrets
+  4/3, OWASP-Hunting 1/1, wstg 0/0); DependencyTrack 43/14; apache 38/21;
+  OpenRefine 22/18; openwisp 21/8; asyncapi 55/4; layer5io 15/3; sugarlabs
+  14/14; freeCodeCamp 9/1; xerial 3/0; soxoj 2/2; kornia 1/1. Fresh non-Neo
+  maintainer-filed activity today only `layer5#8298` (meta epic) and
+  `maigret#3794` (OPEN linked `#3932`/`#3935`). Cream blockers re-verified:
+  Neo `#25088`/`#25192`/`#25193`/`#25252` under rule 7b cooldown until
+  `2026-12-28T00:02Z` (and one-open-claim cap); OpenRefine `#672` s2 stale
+  >180d + open-PR slot occupied by `#8191`; Nest `#6333`/`#4045`/`#5184`
+  assignment gate + pending `#3483` request unanswered. No new gates
+  discovered; 0 submissions, 0 new assignment requests.
