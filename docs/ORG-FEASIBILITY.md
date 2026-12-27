@@ -3171,3 +3171,36 @@ wording is read and accepted.
   Re-verified `OWASP/pytm` `#396`→OPEN `#400`, `#397`→OPEN `#401` (+ OPEN
   `#395`), `#373` fixed on master; other blockers unchanged from Cycle 78.
   No new gates discovered; 0 submissions, 0 new assignment requests.
+
+## Cycle 80 verification (2026-12-27 17:19–17:22Z)
+
+- Follow-ups: `OpenRefine#8191` OPEN/MERGEABLE/BLOCKED, head `670a84f65f`,
+  updated `2026-12-25T11:57:26Z` unchanged; 0 issue comments / 0 reviews /
+  0 inline comments. Own-repo `oss-scout#1`, `umbra#44`, `doomscroller#3`
+  0/0/0 (not allow-listed). `neo#25092` CLOSED NOT-VERIFIED at
+  `2026-12-27T00:02:55Z`; `neo#24784` MERGED. Scheduler tick `17:19:22Z`
+  clean (0 PRs polled, 0 errors, selection skipped: no LLM host).
+- Assigned open issue remains only `neomjs/neo#25088` (reservation ends
+  `2026-12-27T23:52:40Z`; Neo cooldown until `2026-12-28T00:02Z`, plus prior
+  NOT-VERIFIED verification means any retry needs a targeted reproducible
+  `verify_cmd`).
+- Full paginated pool sweep at 17:20Z (23 allow-listed repos, canonical
+  `OWASP/mastg`): **843 unassigned eligible / 303 maintainer-filed**. Non-Neo
+  unchanged at **805 / 265**; Neo **38/38** (down from 57 at 17:16Z as fresh
+  batch items were claimed/assigned/closed). OWASP 582/179 (Nest 384/43, mastg
+  115/77, Threat-Dragon 67/52 gated, pytm 11/3, wrongsecrets 4/3,
+  OWASP-Hunting 1/1, wstg 0/0); DependencyTrack 43/14; apache 38/21;
+  OpenRefine 22/18; openwisp 21/8; asyncapi 55/4; layer5io 15/3; sugarlabs
+  14/14; freeCodeCamp 9/1; xerial 3/0; soxoj 2/2; kornia 1/1.
+- Fresh non-Neo maintainer-filed activity today remains only `layer5#8298`
+  (meta epic) and `maigret#3794` (OPEN linked `#3932` verified updated
+  `09:15:22Z` / `#3935` `12:48:12Z`). Neo cream bugs `#25192`/`#25193`/`#25252`
+  remain unassigned, 0 comments, no linked PR, blocked today by rule 7b Neo
+  1-day cooldown and the `#25088` one-open-claim cap. Top 3: `neo#25088` /
+  fresh cream (rule 7b cooldown/claim cap), `OpenRefine#672` (s2 stale >180d +
+  open-PR slot `#8191`), `OWASP/Nest#6333` (s2b assignment gate + unanswered
+  `#3483` pending request saturating max-1-pending-per-repo).
+- Other blockers unchanged from Cycle 79 (`OWASP/pytm` `#396`→OPEN `#400`,
+  `#397`→OPEN `#401`, `#373` fixed; parser-js/openwisp/dolphinscheduler/
+  kornia/musicblocks/layer5/mastg/Threat-Dragon); no new gates discovered;
+  0 submissions, 0 new assignment requests.
