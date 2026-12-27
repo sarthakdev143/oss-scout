@@ -1991,3 +1991,25 @@ wording is read and accepted.
     `asyncapi/cli`, `OWASP-Hunting` non-cream maint pools; `xerial/sqlite-jdbc` 0 maint.
     No new gates discovered.
   - Outcome: 0 PR submissions, 0 new assignment requests.
+- **Cycle 40 verification (2026-12-27 00:55–01:00Z).**
+  - Follow-ups: `OpenRefine/OpenRefine#8191` OPEN/MERGEABLE/BLOCKED, head
+    `670a84f65f`, updated `2026-12-25T11:57:26Z` unchanged, 0 issue comments / 0 reviews /
+    0 inline comments; own-repo `sarthakdev143/doomscroller#3` 0/0/0 (not allow-listed).
+    `neomjs/neo#25092` remains CLOSED (`2026-12-27T00:02:55Z`, NOT-VERIFIED). Scheduler
+    tick at `2026-12-27T00:55:30.524Z` clean (0 PRs polled, 0 errors, discovery 0
+    added/247 skipped, no task, selection skipped: no LLM host).
+  - Pool: **796 unassigned eligible / 271 maintainer-filed** (OWASP 567/179: Nest
+    370/43, mastg 115/77, Threat-Dragon 67/52 gated, pytm 10/3, wrongsecrets 4/3,
+    OWASP-Hunting 1/1, wstg 0/0; DependencyTrack 43/14; OpenRefine 22/18; freeCodeCamp
+    9/1; sugarlabs 14/14; layer5 16/3; apache 37/21; asyncapi 55/4; openwisp 21/8;
+    kornia 1/1; xerial 3/0; neomjs 6/6; soxoj 2/2).
+  - Fresh: `neomjs/neo#25095` (MEMBER, `bug, help wanted, good first issue, ai, core`,
+    unassigned, 0 comments, no linked PR — timeline references issue `#24968` only;
+    "Docked table columns miss their scrollbar insets on first load") added to pool;
+    blocked by Neo rule 7b cooldown until `2026-12-28T00:02Z` (from closed `#25092`).
+    Assigned `neomjs/neo#25088` remains under the same cooldown; its claim reservation
+    expires `2026-12-27T23:52:40Z` (before cooldown clears), and prior `#25092` was
+    NOT-VERIFIED. Top 3: `neo#25095` (cooldown), `neo#25088` (cooldown + NOT-VERIFIED),
+    `OpenRefine#672` (slot `#8191` + s2 stale). Nest `#3483` single pending request
+    (`2026-12-25T07:54:17Z`) still unanswered; other blockers unchanged. No new gates
+    discovered. Outcome: 0 PR submissions, 0 new assignment requests.
