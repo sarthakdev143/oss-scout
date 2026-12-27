@@ -2248,3 +2248,24 @@ wording is read and accepted.
   `OWASP/Nest#6333` (s2b assignment gate + unanswered single pending request on `#3483`
   from `2026-12-25T07:54:17Z`). No new gates discovered. Outcome: 0 submissions, 0 new
   assignment requests.
+- **Cycle 50 verification (2026-12-27 01:44–01:49Z):** follow-ups clean
+  (`OpenRefine#8191` OPEN/MERGEABLE/BLOCKED, head `670a84f65f`, updated
+  `2026-12-25T11:57:26Z`, 0 comments/reviews/inline comments; own-repo
+  `doomscroller#3` OPEN, updated `01:44:12Z` with same commit `b51db1965a`, 0/0/0, not
+  allow-listed); assigned issue `neomjs/neo#25088` still under rule 7b Neo cooldown
+  until `2026-12-28T00:02Z` plus prior NOT-VERIFIED closure; its claim reservation
+  expires `2026-12-27T23:52:40Z` (~10 min before cooldown clears) — next cycle should
+  verify whether a re-claim is needed. Scheduler tick `01:44:48Z` clean. Full paginated
+  core-REST sweep confirms **795 unassigned eligible / 270 maintainer-filed** (OWASP
+  567/179, DependencyTrack 43/14, OpenRefine 22/18, freeCodeCamp 9/1, sugarlabs 14/14,
+  layer5 16/3, apache 37/21, asyncapi 55/4, openwisp 21/8, kornia 1/1, xerial 3/0,
+  neomjs 5/5, soxoj 2/2), unchanged from Cycle 49; only fresh delta since `01:30Z` was
+  non-cream/assigned `neomjs/neo#22854` (then closed; depends on `#22800`) and
+  `#20726`. Top 3 unchanged: `neo#25088` (cooldown + NOT-VERIFIED), `OpenRefine#672`
+  (open-PR slot `#8191` + stale >180d since `wetneb` `2025-03-27T09:42:41Z`),
+  `OWASP/Nest#6333` (s2b assignment gate + unanswered single pending request on `#3483`
+  from `2026-12-25T07:54:17Z`). Musicblocks cream items all still have OPEN linked PRs
+  (`#1145`→`#1155`, `#1052`→`#1063`/`#1082`/`#1148`, `#1046`→`#1062`, `#885`→`#1067`,
+  `#880`→`#916`/`#1069`/`#1176`, `#876`→`#916`/`#1069`, `#874`→`#1037`); layer5 and
+  mastg assignment-gated with no cream target. No new gates discovered. Outcome: 0
+  submissions, 0 new assignment requests.
