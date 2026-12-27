@@ -3284,3 +3284,39 @@ wording is read and accepted.
   own-repo `oss-scout#1`, `umbra#44`, `doomscroller#3` likewise 0/0/0; Neo
   `#25092` CLOSED NOT-VERIFIED, `#24784` MERGED. No new gates discovered;
   0 submissions, 0 new assignment requests.
+
+## Cycle 92 evidence (2026-12-27 21:00–21:06Z)
+
+- Full paginated sweep (23 allow-listed repos, canonical `OWASP/mastg`):
+  **860 unassigned eligible / 307 maintainer-filed**; OWASP 596/179 (Nest
+  397/43, mastg 116/77, Threat-Dragon 67/52 gated, pytm 11/3, wrongsecrets
+  4/3, OWASP-Hunting 1/1, wstg 0/0); DependencyTrack 43/14; OpenRefine 22/18;
+  freeCodeCamp 9/1; sugarlabs 14/14; layer5io 13/3; apache 38/21; asyncapi
+  56/4; openwisp 21/8; kornia 1/1; xerial 3/0; neomjs 42/42; soxoj 2/2.
+- Fresh delta since Cycle 91: only `OWASP/Nest#6438` (external `NONE`, no
+  labels, unassigned, 20:58Z) — fails rule a/s1 maintainer-filed requirement
+  and Nest assignment gate. No new maintainer-filed issue.
+- Re-verified blockers: Neo cream `#25314` (grid sort arrow) and `#25193`
+  (Store Undo/Redo replacement rows) remain unassigned with no open linked PR
+  (`#25193` links closed `#25298`/`#25137`) but blocked by Neo 1-day cooldown
+  until `2026-12-28T00:02Z` (PR `#25092` closed `2026-12-27T00:02:55Z`) plus
+  one-open-curated-claim cap (`#25088` reservation until
+  `2026-12-27T23:52:58Z`). Nest `#4045`→closed `#5101`, blocked by s2b
+  assignment gate + unanswered pending request on `#3483`
+  (`2026-12-25T07:54:17Z`; latest external comment `Er-Sampoorn`
+  `2026-12-25T09:29:00Z`). Pytm `#396`/`#397`→OPEN `#400`/`#401` (+`#395`);
+  parser-js `#876`/`#878`/`#403`→OPEN `#1184`/`#1268`/`#1182`/`#1135`;
+  dolphinscheduler `#18819`→OPEN `#18878`, `#16479`→OPEN `#18961`; maigret
+  `#3547` acknowledged claimant + OPEN `#3663`/`#3705`/`#3882`, `#3794`→OPEN
+  `#3932`/`#3935`; OpenRefine slot occupied by our OPEN `#8191`, `#6289`→OPEN
+  `#8020`/`#8176`, `#588`→OPEN `#8190`, `#672` stale >180d; openwisp
+  validation/AI gate + open linked/upstream PRs; wrongsecrets `#2845`
+  maintainer-assigned to `shreyapatil22-hub`; kornia `#6791` reserved + OPEN
+  `#7100`; musicblocks cream items OPEN-linked; layer5 mint pool
+  non-cream/claimed; DependencyTrack labeled maint pool
+  enhancements/spikes/docs.
+- Follow-ups: `OpenRefine#8191` OPEN/MERGEABLE/BLOCKED, head `670a84f65f`,
+  updated `2026-12-25T11:57:26Z` unchanged, 0 comments/0 reviews/0 inline;
+  own-repo `oss-scout#1`, `umbra#44`, `doomscroller#3` likewise 0/0/0; Neo
+  `#25092` CLOSED NOT-VERIFIED, `#24784` MERGED. No new gates discovered;
+  0 submissions, 0 new assignment requests.
