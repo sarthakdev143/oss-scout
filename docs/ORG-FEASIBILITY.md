@@ -3254,3 +3254,33 @@ wording is read and accepted.
   cooldown until `2026-12-28T00:02Z` and the one-open-claim cap (`#25088`).
 - Follow-ups on all 4 open authored PRs had 0 comments/reviews/inline; no
   action. No new gates discovered; 0 submissions, 0 new assignment requests.
+
+## Cycle 88 evidence (2026-12-27 20:35–20:41Z)
+
+- Full paginated sweep (23 allow-listed repos, canonical `OWASP/mastg`):
+  **857 unassigned eligible / 305 maintainer-filed**; OWASP 595/179 (Nest
+  396/43, mastg 116/77, Threat-Dragon 67/52 gated, pytm 11/3, wrongsecrets
+  4/3, OWASP-Hunting 1/1, wstg 0/0); DependencyTrack 43/14; neomjs 40/40;
+  apache 38/21; asyncapi 56/4; OpenRefine 22/18; openwisp 21/8; sugarlabs
+  14/14; layer5io 13/3; freeCodeCamp 9/1; xerial 3/0; soxoj 2/2; kornia 1/1.
+- Fresh delta since Cycle 87: only two new maintainer-filed Neo enhancement
+  issues `#25322` (20:28:37Z) and `#25323` (20:30:50Z), both non-cream and
+  under Neo's rule 7b cooldown until `2026-12-28T00:02Z`. No new non-Neo
+  maintainer-filed issue. Re-verified blockers: Neo `#25314`/`#25193` cream
+  bugs (cooldown + `#25088` claim cap); `OpenRefine#672` stale >180d
+  (`wetneb` 2025-03-27) + open-PR slot `#8191`; Nest `#4045` assignment gate +
+  unanswered `#3483` pending request; pytm `#396`/`#397`→OPEN
+  `#400`/`#401`; parser-js `#878`/`#876`/`#403`→OPEN
+  `#1182`/`#1184`/`#1268`/`#1135`; dolphinscheduler `#18819`→OPEN `#18878`,
+  `#18937`–`#18942` non-cream SQL-task features/improvements; maigret `#3794`
+  →OPEN `#3932`/`#3935`, `#3547` acknowledged claimant + OPEN
+  `#3663`/`#3705`/`#3882`; openwisp validation/AI gate + open linked/upstream
+  PRs or unvalidated board status; wrongsecrets `#2845` maintainer-assigned
+  to `shreyapatil22-hub`; musicblocks cream items OPEN-linked; layer5 mint
+  pool non-cream/claimed; DependencyTrack maint pool enhancements/spikes/
+  docs; kornia `#6791` reserved + OPEN `#7100`.
+- Follow-ups: `OpenRefine#8191` OPEN/MERGEABLE/BLOCKED, head `670a84f65f`,
+  updated `2026-12-25T11:57:26Z` unchanged, 0 comments/0 reviews/0 inline;
+  own-repo `oss-scout#1`, `umbra#44`, `doomscroller#3` likewise 0/0/0; Neo
+  `#25092` CLOSED NOT-VERIFIED, `#24784` MERGED. No new gates discovered;
+  0 submissions, 0 new assignment requests.
