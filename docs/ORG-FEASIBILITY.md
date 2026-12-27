@@ -2582,3 +2582,41 @@ wording is read and accepted.
     `#8176`/`#8190`, `kornia#7100`, maigret `#3663`/`#3705`/`#3882`,
     freeCodeCamp `#69817`/`#71577`, `neomjs/neo#24907`/`#24863`, and all 12
     musicblocks PRs. No new gates discovered; zero submissions this cycle.
+
+## Cycle 62 verification (2026-12-27 03:36–03:41Z)
+
+- Caps: 0 submitted today, 0/42 this week, 0 pending queue, 1 open allow-listed
+  PR (`OpenRefine#8191`), 1 assigned open issue (`neomjs/neo#25088`), Neo
+  cooldown until `2026-12-28T00:02Z`. Follow-ups: `OpenRefine#8191` 0 issue
+  comments / 0 reviews / 0 inline comments (OPEN/MERGEABLE/BLOCKED, unchanged
+  head `670a84f`); own-repo `sarthakdev143/doomscroller#3` 0/0/0 (not
+  allow-listed); `neomjs/neo#25092` remains CLOSED NOT-VERIFIED. Scheduler
+  tick `03:37:02Z` clean.
+- Fresh full pool sweep at 03:38Z: **795 unassigned eligible / 270
+  maintainer-filed**, unchanged from Cycle 61 (OWASP 567/179: Nest 370/43,
+  mastg 115/77, Threat-Dragon 67/52 gated, pytm 10/3, wrongsecrets 4/3,
+  OWASP-Hunting 1/1, wstg 0/0; DependencyTrack 43/14; OpenRefine 22/18;
+  freeCodeCamp 9/1; sugarlabs 14/14; layer5 16/3; apache 37/21; asyncapi 55/4;
+  openwisp 21/8; kornia 1/1; xerial 3/0; neomjs 5/5; soxoj 2/2). No
+  allow-listed open issue updated since `03:20Z`.
+- Top 3 unchanged and blocked: `neo#25088` (assigned to us but rule 7b Neo
+  cooldown + prior NOT-VERIFIED `#25092`; 24h claim reservation ends
+  `2026-12-27T23:52Z`, before cooldown), `OpenRefine#672` (s2 stale, no linked
+  PR, plus one-open-PR slot `#8191`), `OWASP/Nest#6333` (s2b assignment gate +
+  unanswered pending request `#3483` from `2026-12-25T07:54:17Z`).
+- Stale Neo note resolved: `neomjs/neo#24710` merged `2026-12-25T22:49:35Z`;
+  `#24738` was then claimed by `musaaak` and closed via merged PR `#24982`
+  (`2026-12-26T06:19:20Z`). No Neo candidate from `#24738`.
+- Re-verified skips: all maint-filed `bug`/`confirmed` items checked; open
+  linked PRs still OPEN (`pytm #400/#401`, parser-js `#1268`/`#1184`/`#1182`/
+  `#1135`, asyncapi/cli `#1953`/`#1956`/`#1979`, dolphinscheduler `#18878`,
+  openwisp `#1252`/`#1574`/`#1433`, kornia `#7100`, maigret `#3663`/`#3705`/
+  `#3882`, freeCodeCamp `#69817`/`#71577`, neo `#24907`/`#24863`, all 12
+  musicblocks PRs). `soxoj/maigret#3794` all 25 sites already handled/merged;
+  `wrongsecrets#2845` maintainer-assigned; `kornia#6791` reserved;
+  `OWASP/OWASP-Hunting#366` docs umbrella (50 assigned sub-issues);
+  `DependencyTrack` maint pool non-cream enhancements/spikes/docs;
+  `asyncapi/generator` approval gate; `openwisp` validation/AI gate. **No new
+  gates discovered.** Outcome: 0 PR submissions, 0 new assignment requests;
+  pool not empty, every cream candidate had a provable s2 blocker, recorded
+  mandatory upstream gate, or rule 7b cap/cooldown.
