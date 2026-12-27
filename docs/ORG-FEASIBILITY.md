@@ -3070,3 +3070,23 @@ wording is read and accepted.
   **No new gates discovered.** Outcome: 0 PR submissions, 0 new assignment
   requests; pool not empty, every cream candidate had a provable s2 blocker,
   recorded mandatory upstream gate, or rule 7b cap/cooldown.
+
+## Cycle 76 evidence (2026-12-27 17:00Z)
+
+- **neomjs/neo fresh maintainer-filed batch.** Between 16:45 and 16:58Z on
+  2026-12-27, Neo maintainer accounts created 129 new unassigned issues with
+  target labels (`good first issue` / `help wanted`), lifting the Neo
+  maintainer-filed pool from 3 to 132 (mostly A2UI/calendar/grid/agent UI
+  enhancements). Cream bugs in the batch: `#25192` (Store batch failure must
+  roll back every raw row), `#25193` (Store Undo/Redo must ignore replacement
+  rows), `#25252` (Big Data Grid advertises a column count it does not
+  render). All Neo submissions remain blocked today by rule 7b 1-day cooldown
+  from closed `#25092` (`2026-12-27T00:02:55Z` → `2026-12-28T00:02Z`); the
+  assigned `#25088` claim reservation expires `2026-12-27T23:52:40Z` (10 min
+  before cooldown). Re-check after `00:02Z` 2026-12-28; Neo's `/claim` and PR
+  body/Authored-by contract still applies.
+- **Pool correction.** Full pagination matters on issue-heavy repos (GitHub's
+  issues endpoint includes PRs): `OWASP/Nest` 592 open non-PR issues,
+  `DependencyTrack` 878, `OpenRefine` 681. Full-sweep totals at 17:00Z:
+  **936 unassigned eligible / 397 maintainer-filed** (non-Neo maintainer pool
+  unchanged at 265).
