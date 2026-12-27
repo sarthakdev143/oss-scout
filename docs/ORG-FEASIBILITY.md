@@ -3237,3 +3237,20 @@ wording is read and accepted.
   maigret `#3794` OPEN `#3932`/`#3935` (+closed `#3920`), `#3547` claimant +
   OPEN PRs; other recorded blockers/gates unchanged. No new gates
   discovered; 0 submissions, 0 new assignment requests.
+
+## Cycle 87 evidence (2026-12-27 20:29–20:33Z)
+
+- Full paginated sweep (23 allow-listed repos): **856 unassigned eligible /
+  304 maintainer-filed**; OWASP 595/179 (Nest 396/43, mastg 116/77,
+  Threat-Dragon 67/52 gated, pytm 11/3, wrongsecrets 4/3, OWASP-Hunting 1/1,
+  wstg 0/0); DependencyTrack 43/14; neomjs 39/39; apache 38/21; asyncapi 56/4;
+  OpenRefine 22/18; openwisp 21/8; sugarlabs 14/14; layer5io 13/3;
+  freeCodeCamp 9/1; xerial 3/0; soxoj 2/2; kornia 1/1.
+- Fresh Nest external issues `#6428`/`#6431`–`#6437` (`NONE`/`CONTRIBUTOR`) fail
+  rule a/s1 and remain under the Nest assignment gate with our unanswered
+  `#3483` pending request. Neo fresh maintainer-filed cream bugs `#25193`
+  (Store Undo/Redo replacement rows, 18:10Z) and `#25314` (Grid header sort
+  arrow, 19:23Z) are unassigned with no linked PR, but blocked by rule 7b Neo
+  cooldown until `2026-12-28T00:02Z` and the one-open-claim cap (`#25088`).
+- Follow-ups on all 4 open authored PRs had 0 comments/reviews/inline; no
+  action. No new gates discovered; 0 submissions, 0 new assignment requests.
