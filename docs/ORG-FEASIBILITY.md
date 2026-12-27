@@ -1935,3 +1935,33 @@ wording is read and accepted.
   freeCodeCamp, asyncapi/cli, OWASP-Hunting maintainer pools have no cream defect;
   sqlite-jdbc has 0 maintainer-filed issues. No new gates discovered.
 - Outcome: 0 PR submissions, 0 new assignment requests.
+- **Cycle 38 verification (2026-12-27 00:18–00:21Z).**
+  - Follow-ups: `OpenRefine/OpenRefine#8191` OPEN/MERGEABLE/BLOCKED (`REVIEW_REQUIRED`),
+    head `670a84f65f`, updated `2026-12-25T11:57:26Z` unchanged, 0 issue comments /
+    0 reviews / 0 inline comments; own-repo `sarthakdev143/umbra#37` (updated
+    `2026-12-26T23:48:13Z`) and `sarthakdev143/doomscroller#3` (updated
+    `2026-12-25T00:07:10Z`) have 0 comments/reviews/inline (not allow-listed);
+    `neomjs/neo#25092` remains CLOSED (`2026-12-27T00:02:55Z`, NOT-VERIFIED). Assigned open
+    issues for `sarthakdev143`: only `neomjs/neo#25088`. Scheduler tick at
+    `2026-12-27T00:18:42.921Z` clean (0 PRs polled, 0 errors, discovery 0 added/247
+    skipped, no task, selection skipped: no LLM host).
+  - Fresh paginated REST sweep at 00:19Z (23 allow-listed repos, canonical `OWASP/mastg`,
+    pinned OWASP include all unassigned issues; target labels case-insensitive;
+    maintainer-filed = `MEMBER`/`COLLABORATOR`/`OWNER`): **796 unassigned eligible / 271
+    maintainer-filed** (OWASP 567/179: Nest 370/43, mastg 115/77, Threat-Dragon 67/52
+    gated, pytm 10/3, wrongsecrets 4/3, OWASP-Hunting 1/1, wstg 0/0; DependencyTrack 43/14;
+    OpenRefine 22/18; freeCodeCamp 9/1; sugarlabs 14/14; layer5 16/3; apache 37/21;
+    asyncapi 55/4; openwisp 21/8; kornia 1/1; xerial 3/0; neomjs 6/6; soxoj 2/2).
+    Fresh since 00:00Z: only `neomjs/neo#22800` (MEMBER, `enhancement, help wanted, good
+    first issue, ai, testing`; non-cream). No new unassigned maintainer-filed target issue.
+  - Top 3: `neomjs/neo#25088` assigned to us but rule 7b Neo cooldown until
+    `2026-12-28T00:02Z` (from closed `#25092`) plus prior NOT-VERIFIED; `OpenRefine#672`
+    (maint, cream performance, unassigned, no open linked PR — timeline cross-refs are
+    issues `#700` open and `#817`/`#1395`/`#2032` closed) blocked by rule 7b open-PR cap
+    (our OPEN `#8191`) and s2 stale (>180d since maintainer comment `wetneb`
+    `2025-03-27T09:42:41Z`; latest external `Lucky-Gupta-coder` `2026-12-26T05:01:08Z`);
+    `OWASP/Nest#6333` (maint bug/frontend, unassigned, updated `2026-12-26T09:19:25Z`,
+    9 comments) blocked by recorded s2b assignment gate + one-pending cap (`Nest#3483`
+    request `2026-12-25T07:54:17Z` unanswered, latest external `Er-Sampoorn`
+    `2026-12-25T09:29:00Z`; 17 comments). No new gates discovered; 0 submissions, 0 new
+    assignment requests.
