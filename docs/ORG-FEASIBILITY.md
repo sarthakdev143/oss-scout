@@ -1853,3 +1853,40 @@ wording is read and accepted.
   `check-pr-body.mjs`, ends with the verbatim disclosure line; issue `#25088` assigned/linked).
   Neo's open-PR slot, 2026-12-26 per-repo/day submission slot, and 1-day cooldown
   (~2026-12-27T23:58Z) now apply to `neomjs/neo`; no new gates discovered.
+
+## Cycle 36 verification (2026-12-27 00:05–00:10Z)
+
+- Follow-ups: `OpenRefine/OpenRefine#8191` still OPEN/BLOCKED, updated
+  `2026-12-25T11:57:26Z`, head `670a84f65f`, 0 comments / 0 reviews / 0 inline comments.
+  Own-repo `sarthakdev143/umbra#37` and `sarthakdev143/doomscroller#3` have 0 review
+  activity (not allow-listed). `neomjs/neo#25092` was auto-closed at
+  `2026-12-27T00:02:55Z` after independent verification failed to reproduce its recorded
+  verify command (`NOT-VERIFIED`; command bundled unrelated `app/content/Container.spec.mjs`).
+  Issue `neomjs/neo#25088` remains OPEN and assigned to `sarthakdev143`; no open PR from
+  us in Neo.
+- Scheduler tick at `2026-12-27T00:05:29Z`: clean, no tasks due, selection skipped (no LLM
+  host).
+- Pool re-sweep at ~00:05–00:06Z across all 23 allow-listed repos (canonical
+  `OWASP/mastg`; pinned OWASP include all unassigned open issues; target labels
+  case-insensitive; maintainer-filed = `MEMBER`/`COLLABORATOR`/`OWNER`; unassigned only):
+  **797** unassigned eligible / **272** maintainer-filed.
+- Assigned issue `neomjs/neo#25088` remains assigned to `sarthakdev143`, but rule 7b
+  1-day repo cooldown from yesterday's `#25092` (closed today `00:02:55Z`) blocks another
+  Neo submission in this cycle; no new Neo PR was opened.
+- `OpenRefine/OpenRefine#672` (maintainer-filed performance cream, unassigned, no linked
+  open PR; `#700` is an open issue, not a PR) remains blocked by rule 7b open-PR cap
+  because our `#8191` is OPEN in OpenRefine.
+- `OWASP/Nest` remains assignment-gated with our single pending request on `#3483`
+  (`2026-12-25T07:54:17Z`) unanswered, blocking `#5184`/`#6333` and any second request.
+- Re-verified blockers unchanged: `sugarlabs/musicblocks-v4` cream items all have OPEN
+  PRs/claims; `soxoj/maigret#3547` has acknowledged claimant plus OPEN PRs
+  `#3663`/`#3705`/`#3882` and `#3794` has no remaining actionable site; `OWASP/pytm`
+  `#396`/`#397`→OPEN `#400`/`#401`; `OWASP/wrongsecrets#2845` maintainer-assigned to
+  `@shreyapatil22-hub`; `apache/dolphinscheduler#18819`→OPEN `#18878`;
+  `asyncapi/parser-js#876`/`#878`/`#403`→OPEN `#1268`/`#1184`/`#1135`/`#1182`;
+  `openwisp` validation/AI-policy gate and `#744`/`#1478`/`#864`/`#1424` blockers stand;
+  `kornia#6791` maintainer-reserved + OPEN `#7100`; `OWASP/Threat-Dragon` AI-policy
+  prohibition stands; `xerial/sqlite-jdbc` has 0 maintainer-filed issues; `DependencyTrack`,
+  `freeCodeCamp`, `layer5io`, `asyncapi/cli`, `OWASP/OWASP-Hunting` maint pools have no
+  cream defect. No new gates discovered.
+- Outcome: 0 PR submissions, 0 new assignment requests.
