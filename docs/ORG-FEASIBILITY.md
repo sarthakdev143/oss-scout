@@ -2222,3 +2222,17 @@ wording is read and accepted.
   >180d), `OWASP/Nest#6333` (s2b assignment gate + unanswered single pending request on
   `#3483` from `2026-12-25T07:54:17Z`). No new gates discovered. Outcome: 0 submissions,
   0 new assignment requests.
+- **Cycle 48 verification (2026-12-27 01:37–01:39Z):** follow-ups clean
+  (`OpenRefine#8191` OPEN/MERGEABLE, head `670a84f65f`, updated `2026-12-25T11:57:26Z`,
+  0 comments/reviews/inline comments; own-repo `doomscroller#3` 0/0/0, not allow-listed);
+  assigned issue `neomjs/neo#25088` still under rule 7b Neo cooldown until
+  `2026-12-28T00:02Z` plus prior NOT-VERIFIED closure; scheduler tick `01:37:16Z` clean.
+  Full paginated sweep of all 23 allow-listed repos at `01:38Z` confirms **795 unassigned
+  eligible / 270 maintainer-filed** (OWASP 567/179, DependencyTrack 43/14, OpenRefine
+  22/18, freeCodeCamp 9/1, sugarlabs 14/14, layer5 16/3, apache 37/21, asyncapi 55/4,
+  openwisp 21/8, kornia 1/1, xerial 3/0, neomjs 5/5, soxoj 2/2), unchanged from Cycle 47;
+  no unassigned eligible issue updated since `01:30Z`. Top 3 unchanged: `neo#25088`
+  (cooldown + NOT-VERIFIED), `OpenRefine#672` (open-PR slot `#8191` + stale >180d),
+  `OWASP/Nest#6333` (s2b assignment gate + unanswered single pending request on `#3483`
+  from `2026-12-25T07:54:17Z`). No new gates discovered. Outcome: 0 submissions, 0 new
+  assignment requests.
