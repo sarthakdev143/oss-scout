@@ -3111,3 +3111,32 @@ wording is read and accepted.
   >180d + open-PR slot occupied by `#8191`; Nest `#6333`/`#4045`/`#5184`
   assignment gate + pending `#3483` request unanswered. No new gates
   discovered; 0 submissions, 0 new assignment requests.
+
+## Cycle 78 verification (2026-12-27 17:10–17:13Z)
+
+- Follow-ups: `OpenRefine#8191` OPEN/MERGEABLE/BLOCKED, head `670a84f65f`,
+  0 comments/0 reviews/0 inline; own-repo `oss-scout#1`, `umbra#44`,
+  `doomscroller#3` 0 review activity (not allow-listed); `neo#25092` CLOSED
+  NOT-VERIFIED, `neo#24784` MERGED. Scheduler tick `17:10:16Z` clean.
+  Assigned open issue remains only `neomjs/neo#25088` (claim reserves until
+  `2026-12-27T23:52:40Z`; Neo cooldown until `2026-12-28T00:02Z`).
+- Pool sweep (paginated REST at 17:11–17:12Z, 23 allow-listed repos, canonical
+  `OWASP/mastg`): **882 unassigned eligible / 343 maintainer-filed**; non-Neo
+  unchanged at **804 / 265**; Neo 78/78 (down from 87 at 17:06Z as fresh-batch
+  items were assigned/closed). New Neo cream bugs `#25192`/`#25193`/`#25252`
+  remain unassigned, 0 comments, only issue cross-references (no linked PR),
+  but all are blocked today by rule 7b Neo 1-day cooldown from `#25092`
+  (`2026-12-28T00:02Z`) and the one-open-claim cap (`#25088`). Neo `#24738`
+  closed 2026-12-26 (assignee `musaaak`); prerequisite `#24710` merged.
+- Non-Neo fresh activity today only `layer5#8298` (epic meta) and
+  `maigret#3794` (OPEN linked `#3932`/`#3935`). Top 3: `neo#25192` (rule 7b
+  cooldown/claim cap), `OpenRefine#672` (s2 stale >180d + open-PR slot `#8191`),
+  `OWASP/Nest#6333` (s2b assignment gate + unanswered `#3483` pending request
+  saturating max-1-pending-per-repo). Re-verified OPEN blockers:
+  parser-js `#1182`/`#1184`/`#1268`/`#1135`; pytm `#400`/`#401`; dolphinscheduler
+  `#18878` (for `#18819`); openwisp `#1252`/`#1574`/`#1433` + netjsonconfig
+  `#448`; OpenRefine `#8190`/`#8020`/`#8176`/`#7958`/`#7944`; kornia `#7100`;
+  maigret `#3663`/`#3705`/`#3882` + `#3932`/`#3935`; freeCodeCamp
+  `#69817`/`#71577`; musicblocks `#1063`/`#1148`/`#1062`/`#1067`/`#1037`/`#916`/
+  `#1069`/`#1155`/`#945`; Nest `#3056` + pending `#3483`; layer5 `#8930`.
+  No new gates discovered; 0 submissions, 0 new assignment requests.
