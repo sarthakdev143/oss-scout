@@ -2013,3 +2013,25 @@ wording is read and accepted.
     `OpenRefine#672` (slot `#8191` + s2 stale). Nest `#3483` single pending request
     (`2026-12-25T07:54:17Z`) still unanswered; other blockers unchanged. No new gates
     discovered. Outcome: 0 PR submissions, 0 new assignment requests.
+- **Cycle 41 verification (2026-12-27 01:00–01:05Z).**
+  - Follow-ups: `OpenRefine/OpenRefine#8191` OPEN/MERGEABLE, head `670a84f65f`, updated
+    `2026-12-25T11:57:26Z` unchanged, 0 issue comments / 0 reviews / 0 inline comments;
+    own-repo `sarthakdev143/doomscroller#3` 0/0/0 (not allow-listed); `umbra#37` MERGED;
+    `neomjs/neo#25092` remains CLOSED (`2026-12-27T00:02:55Z`, NOT-VERIFIED). Scheduler
+    tick at `2026-12-27T01:00:21.667Z` clean (0 PRs polled, 0 errors, discovery 0
+    added/247 skipped, no task, selection skipped: no LLM host).
+  - Pool: **796 unassigned eligible / 271 maintainer-filed** (unchanged from Cycle 40;
+    OWASP 567/179: Nest 370/43, mastg 115/77, Threat-Dragon 67/52 gated, pytm 10/3,
+    wrongsecrets 4/3, OWASP-Hunting 1/1, wstg 0/0; DependencyTrack 43/14; OpenRefine
+    22/18; freeCodeCamp 9/1; sugarlabs 14/14; layer5 16/3; apache 37/21; asyncapi 55/4;
+    openwisp 21/8; kornia 1/1; xerial 3/0; neomjs 6/6; soxoj 2/2). No fresh delta since
+    `00:56Z`.
+  - Top 3: `neo#25095` (fresh cream maint bug, unassigned, 0 comments, no linked PR)
+    blocked by rule 7b Neo cooldown until `2026-12-28T00:02Z` + one-open-curated-claim
+    cap consumed by assigned `#25088`; `neo#25088` assigned to us but same cooldown +
+    prior NOT-VERIFIED closure; `OpenRefine#672` slot `#8191` + s2 stale. Nest `#3483`
+    single pending request (`2026-12-25T07:54:17Z`) still unanswered.
+  - New evidence: `kornia#6601`/`#6319` are also maintainer-reserved (body: "reserved
+    for a maintainer implementation"; outside PRs closed) and carry label `bug :bug:`
+    rather than target label `bug`, so they fail s1 as well as the reservation gate.
+    No new gates discovered; outcome: 0 PR submissions, 0 new assignment requests.
