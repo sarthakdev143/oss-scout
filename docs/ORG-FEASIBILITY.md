@@ -2147,3 +2147,32 @@ wording is read and accepted.
     maintainer reservation), or a rule 7b cap/cooldown. Nothing thin was submitted
     under s3b. No branch, fresh clone, source edit, or Docker run was needed because no
     candidate passed selection.
+- **Cycle 44 verification (2026-12-27 01:17–01:22Z).**
+  - Follow-ups: `OpenRefine/OpenRefine#8191` OPEN/MERGEABLE/BLOCKED, head
+    `670a84f65fc80b8f7d73072ca8aff4e7ec09bc63`, updated `2026-12-25T11:57:26Z`
+    unchanged, 0 issue comments / 0 reviews / 0 inline review comments. Own-repo
+    `sarthakdev143/doomscroller#3` OPEN, 0/0/0 (not allow-listed); `umbra#37` merged.
+    Assigned open issues for `sarthakdev143`: only `neomjs/neo#25088` (OPEN, assigned
+    `2026-12-26T23:52:58Z`, no open PR from us in Neo). Scheduler tick at
+    `2026-12-27T01:18:04.105Z` clean (leader yes): followup polled 0 PRs, 0 errors;
+    autoApprove 0/0; discovery 0 added/247 skipped; screening 0; no task due;
+    maintenance nothing; selection skipped: no LLM host.
+  - Pool: **795 unassigned eligible / 270 maintainer-filed** (OWASP 567/179: Nest
+    370/43, mastg 115/77, Threat-Dragon 67/52 gated, pytm 10/3, wrongsecrets 4/3,
+    OWASP-Hunting 1/1, wstg 0/0; DependencyTrack 43/14; OpenRefine 22/18; freeCodeCamp
+    9/1; sugarlabs 14/14; layer5 16/3; apache 37/21; asyncapi 55/4; openwisp 21/8;
+    kornia 1/1; xerial 3/0; neomjs 5/5; soxoj 2/2). Delta since Cycle 43:
+    `neomjs/neo#25095` claimed by external `yashhbeladiya` at 01:15:16Z and
+    auto-assigned (Neo 6/6 → 5/5); no new unassigned maintainer-filed target defect.
+  - Top 3: `neomjs/neo#25088` (assigned to us, no s2 blocker, blocked by rule 7b Neo
+    cooldown until `2026-12-28T00:02Z` + prior `#25092` NOT-VERIFIED closure);
+    `OpenRefine#672` (maint-filed performance cream, unassigned, no linked PR, blocked
+    by rule 7b open-PR cap `#8191` + s2 stale >180d since maintainer comment
+    `2025-03-27T09:42:41Z`; cross-refs are issues only); `OWASP/Nest#6333` (maint bug,
+    unassigned, blocked by s2b assignment gate + unanswered single pending request on
+    `#3483` from `2026-12-25T07:54:17Z`). Re-verified blockers unchanged: parser-js
+    `#878`→OPEN `#1182`; dolphinscheduler `#18819`→OPEN `#18878`; all other gates/skips
+    as Cycle 43; no new gates discovered.
+  - Outcome: **0 PR submissions, 0 new assignment requests.** Pool was not empty; every
+    cream candidate had a provable s2 blocker, recorded mandatory upstream gate, or
+    rule 7b cap/cooldown. Nothing thin submitted under s3b.
