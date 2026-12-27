@@ -2447,3 +2447,40 @@ wording is read and accepted.
   validation/AI gate; Threat-Dragon AI ban; Neo `#25095` assigned `yashhbeladiya`
   + OPEN `#25097`). No new gates discovered. Outcome: 0 submissions, 0 new
   assignment requests.
+
+## Cycle 58 verification (2026-12-27 03:14–03:20Z)
+
+- Caps: 0 submitted today, 0/42 this week, 0 pending queue, 1 open allow-listed PR
+  (`OpenRefine#8191`), 1 assigned open issue (`neomjs/neo#25088`), Neo cooldown
+  until `2026-12-28T00:02Z`. Follow-up checks: `OpenRefine#8191` and
+  `sarthakdev143/doomscroller#3` had 0 issue comments / 0 reviews / 0 inline
+  comments; no actionable feedback.
+- Fresh full pool sweep at 03:15–03:17Z: **795 unassigned eligible / 270
+  maintainer-filed**, unchanged from Cycle 57 (OWASP 567/179: Nest 370/43,
+  mastg 115/77, Threat-Dragon 67/52 gated, pytm 10/3, wrongsecrets 4/3,
+  OWASP-Hunting 1/1, wstg 0/0; DependencyTrack 43/14; OpenRefine 22/18;
+  freeCodeCamp 9/1; sugarlabs 14/14; layer5 16/3; apache 37/21; asyncapi 55/4;
+  openwisp 21/8; kornia 1/1; xerial 3/0; neomjs 5/5; soxoj 2/2).
+- Re-verified skips: `asyncapi/cli` `#2409`→OPEN `#2410`, `#2393`→OPEN `#2394`,
+  `#2347`→OPEN `#2351`, `#2222`→OPEN `#2339`, `#2011`→OPEN `#2136`,
+  `#1993`→OPEN `#1996`/`#2370`, `#2001`→OPEN `#2002`, `#2007`→OPEN `#2008`,
+  `#1829`→OPEN `#1953`/`#1956`/`#1979`, `#1962`→OPEN `#2135`,
+  `#1990`→OPEN `#2199`/`#2374`; `asyncapi/parser-js` `#876`→OPEN
+  `#1184`/`#1268`, `#924`→OPEN `#1274`, `#1249`→OPEN `#1252`; `asyncapi/studio
+  #1359` answered as expected behavior; `asyncapi/generator #2191` on hold
+  pending `.github#421` and out of scope (`.github/`); `freeCodeCamp #71819`→
+  6 OPEN PRs (`#71923`/`#71951`/`#71955`/`#72047`/`#72096`/`#72122`),
+  `#71585`→3 OPEN PRs, `#70025`→OPEN `#71843`, `#70497`→OPEN
+  `#71845`/`#71848`, `#68680`→OPEN `#71952`, `#68957`→OPEN `#71892`;
+  `apache/dolphinscheduler #19016`→OPEN `#19019`, `#19015`→OPEN `#19018`,
+  `#18819`→OPEN `#18878`; `soxoj/maigret #3547`→OPEN
+  `#3663`/`#3705`/`#3882`, `#3794` no remaining actionable site;
+  `OWASP/pytm` `#396`/`#397`/`#381`→OPEN PRs and `#373` fixed;
+  `OWASP/wrongsecrets #1715` Renovate dashboard, `#2845` maintainer-assigned;
+  `DependencyTrack #3898`→OPEN `DependencyTrack/docs#333`, `#1698`/`#4411`/
+  `#2150` stale >180d; `kornia #6791` reserved + OPEN `#7100`;
+  musicblocks/layer5/mastg/Nest gates unchanged (Nest pending `#3483`).
+  **No new gates discovered.**
+- Outcome: 0 PR submissions, 0 new assignment requests; pool not empty, every
+  cream candidate had a provable s2 blocker, recorded mandatory upstream gate,
+  or rule 7b cap/cooldown.
