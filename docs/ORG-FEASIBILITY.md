@@ -1965,3 +1965,29 @@ wording is read and accepted.
     request `2026-12-25T07:54:17Z` unanswered, latest external `Er-Sampoorn`
     `2026-12-25T09:29:00Z`; 17 comments). No new gates discovered; 0 submissions, 0 new
     assignment requests.
+- **Cycle 39 verification (2026-12-27 00:48–00:57Z).**
+  - Pool 795 unassigned eligible / 270 maintainer-filed across the 23 allow-listed repos
+    (down 1/1 from Cycle 38 solely because `neomjs/neo#25088` is assigned to us and
+    excluded from the unassigned pool). Fresh: only `neomjs/neo#25094` (created
+    00:50:18Z, assigned `neo-gpt-euclid`, documentation/enhancement/examples, non-cream);
+    no new unassigned maintainer-filed target issue.
+  - Scheduler tick at `2026-12-27T00:49:16.492Z` clean (0 PRs polled, 0 errors, discovery
+    0 added/247 skipped, no task, selection skipped: no LLM host).
+  - Follow-ups: `OpenRefine/OpenRefine#8191` unchanged (OPEN/MERGEABLE/BLOCKED, head
+    `670a84f65fc80b8f7d73072ca8aff4e7ec09bc63`, 0 issue comments/reviews/inline
+    comments); own-repo `sarthakdev143/umbra#37` MERGED `2026-12-27T00:32:21Z`,
+    `sarthakdev143/doomscroller#3` OPEN with 0 activity (not allow-listed). Assigned
+    `neomjs/neo#25088` remains blocked by rule 7b Neo cooldown until
+    `2026-12-28T00:02Z` plus prior NOT-VERIFIED.
+  - Re-verified blockers: `neo#24899`→OPEN `#24907`, `#24842`→OPEN `#24863`;
+    `OpenRefine#230` covered by our OPEN `#8191`, `#588`→OPEN `#8190`,
+    `#6289`→OPEN `#8020`/`#8176`; `pytm#396`→OPEN `#400`, `#397`→OPEN `#401`;
+    `dolphinscheduler#18819`→OPEN `#18878`; `parser-js#876`→OPEN `#1268`/`#1184`,
+    `#878`→OPEN `#1182`, `#403`→OPEN `#1135`; `kornia#6791` maintainer-reserved + OPEN
+    `#7100`; `maigret#3547` acknowledged claimant + OPEN `#3663`/`#3705`/`#3882`;
+    musicblocks cream items all OPEN PRs/claims; `layer5`/`mastg`/`Nest`
+    assignment-gated (`Nest#3483` request still pending); `openwisp` validation/AI gate
+    + OPEN PRs/upstream blocker; Threat-Dragon AI ban; `DependencyTrack`, `freeCodeCamp`,
+    `asyncapi/cli`, `OWASP-Hunting` non-cream maint pools; `xerial/sqlite-jdbc` 0 maint.
+    No new gates discovered.
+  - Outcome: 0 PR submissions, 0 new assignment requests.
