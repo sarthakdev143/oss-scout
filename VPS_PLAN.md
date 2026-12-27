@@ -8,13 +8,13 @@ Baseline: main green on typecheck; full suite to be confirmed on VPS.
 ## Milestones
 
 ### M1 — Keep main green (CI hygiene)
-- [ ] T1: `bun install` clean + typecheck green on VPS (node 24 / bun 1.3)
-- [ ] T2: full `bun test --timeout 30000` green, record failures as issues
-- [ ] T3: `bun src/cli.ts config-schema` regenerates schema/ without diff drift
+- [x] T1: `bun install` clean + typecheck green on VPS (node 24 / bun 1.3)
+- [x] T2: full `bun test --timeout 30000` green, record failures as issues
+- [x] T3: `bun src/cli.ts config-schema` regenerates schema/ without diff drift
 
 ### M2 — Docs / config parity
-- [ ] T4: README + docs/CODESPACES.md + oss-scout.config.example.json agree on config keys
-- [ ] T5: `oss-doctor` covers missing-token and wrong-config-path cases (tested)
+- [x] T4: README + docs/CODESPACES.md + oss-scout.config.example.json agree on config keys
+- [x] T5: `oss-doctor` covers missing-token and wrong-config-path cases (tested)
 
 ### M3 — Known-limitations fixes (small, one PR each)
 - [ ] T6: pick smallest item from README "Known limitations" with a unit test
