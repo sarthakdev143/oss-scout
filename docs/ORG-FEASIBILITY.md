@@ -3435,3 +3435,27 @@ wording is read and accepted.
   updated `2026-12-25T11:57:26Z` unchanged, 0 comments/0 reviews/0 inline;
   own-repo `oss-scout#1`, `umbra#44`, `doomscroller#3` likewise 0/0/0; Neo
   `#25092` CLOSED, `#24784` MERGED. 0 submissions, 0 new assignment requests.
+
+## Cycle 96 evidence (2026-12-27 21:29–21:32Z)
+
+- Full paginated sweep (23 allow-listed repos, canonical `OWASP/mastg`):
+  **860 unassigned eligible / 307 maintainer-filed** — unchanged from
+  Cycle 95. OWASP 596/179 (Nest 397/43, mastg 116/77, Threat-Dragon 67/52
+  gated, pytm 11/3, wrongsecrets 4/3, OWASP-Hunting 1/1, wstg 0/0);
+  DependencyTrack 43/14; OpenRefine 22/18; freeCodeCamp 9/1;
+  sugarlabs 14/14; layer5io 13/3; apache 38/21; asyncapi 56/4;
+  openwisp 21/8; kornia 1/1; xerial 3/0; neomjs 42/42; soxoj 2/2.
+- Fresh maintainer-filed delta only Neo batch items (`#25301`, `#25262`,
+  `#25263`, `#25295`–`#25297`, `#25322`–`#25326`, `#25324`, `#25193`,
+  `#25330`); no new non-Neo maintainer-filed issue.
+- Top 3: Neo `#25330` (unassigned, 0 comments, no linked PR; blocked rule
+  7b cooldown until `2026-12-28T00:02Z` + one-open-curated-claim cap
+  `#25088`), Neo `#25193` (linked PRs `#25298`/`#25137` closed; same
+  rule 7b blockers), OpenRefine `#672` (s2 stale >180d since `wetneb`
+  `2025-03-27T09:42:41Z` + open-PR slot occupied by our OPEN `#8191`).
+- Follow-ups: `OpenRefine#8191` OPEN/MERGEABLE/BLOCKED head `670a84f65f`
+  updated `2026-12-25T11:57:26Z` unchanged, 0 comments/reviews/inline;
+  own-repo `oss-scout#1`, `umbra#44`, `doomscroller#3` 0/0/0. Assigned
+  open issue remains only `neomjs/neo#25088` (reservation until
+  `2026-12-27T23:52:58Z`; Neo cooldown until `2026-12-28T00:02Z`).
+- No new gates discovered; 0 submissions, 0 new assignment requests.
