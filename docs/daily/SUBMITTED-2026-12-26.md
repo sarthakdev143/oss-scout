@@ -1,0 +1,1 @@
+- neomjs/neo https://github.com/neomjs/neo/pull/25092 c5fa4b6a5dded2dbee89e93479c20149a237aafd code+tests https://github.com/neomjs/neo/issues/25088 src/component/Splitter.mjs npm run test-components -- SplitterKeyboardResize.spec.mjs app/content/Container.spec.mjs

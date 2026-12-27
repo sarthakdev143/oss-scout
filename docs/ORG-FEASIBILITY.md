@@ -1819,3 +1819,37 @@ wording is read and accepted.
   (`#885`→`#1067`, `#1052`→`#1148`, `#1046`→`#1062`/`#1100`, `#874`→`#1037`,
   `#876`→`#916`, `#880`→`#1069`/`#1176`, `#1145`→`#1155`). No new gates discovered;
   zero submissions this cycle.
+- **Cycle 35 verification (2026-12-26 23:50–23:59Z).** Follow-ups: `OpenRefine#8191`
+  OPEN/MERGEABLE/BLOCKED, head `670a84f65f`, updated `2026-12-25T11:57:26Z`, 0 issue
+  comments/reviews/inline; own-repo `sarthakdev143/umbra#37` and `doomscroller#3` 0/0/0 (not
+  allow-listed); `umbra#36` and `neo#24784` MERGED. Assigned open issues for `sarthakdev143`: 0
+  before claim. Tick at `2026-12-26T23:49:42Z` clean (leader yes; followup 0 PRs/0 changes/0
+  errors; autoApprove 0/0; discovery 0 added/229 skipped; screening 0; no task; selection
+  skipped: no LLM host). Full paginated REST scan at ~23:52Z over all 23 allow-listed repos:
+  **795 unassigned eligible / 270 maintainer-filed** (OWASP 567/179: Nest 370/43, mastg 115/77,
+  Threat-Dragon 67/52 gated, pytm 10/3, wrongsecrets 4/3, OWASP-Hunting 1/1, wstg 0/0;
+  DependencyTrack 43/14; OpenRefine 22/18; freeCodeCamp 9/1; sugarlabs 14/14; layer5 16/3;
+  apache 37/21; asyncapi 55/4; openwisp 21/8; kornia 1/1; xerial 3/0; neomjs 5/5; soxoj 2/2).
+  Fresh delta since 23:35Z was only `neomjs/neo#25088` (MEMBER `neo-gpt-emmy`, label set
+  `bug, help wanted, good first issue, ai, core, accessibility`, unassigned, 0 comments, no
+  linked PR) — unblocked cream and claimable under Neo's public claim rule. Posted `/claim`
+  at `2026-12-26T23:52:40Z` and the claim-responder bot assigned `sarthakdev143` at
+  `2026-12-26T23:52:58Z`, confirming the existing Neo curated-claim gate/flow (public `/claim`,
+  bot assignment, 24h substantive-PR window) — no new gate discovered. Implemented fix in
+  clean `/tmp/neo-2026-12-26` clone (rebased onto `dev` `ebb2c7d`; commit/head
+  `c5fa4b6a5dded2dbee89e93479c20149a237aafd`) with Docker `node:24-bookworm` sandbox:
+  `Splitter#onDragEnd` now awaits the committed target sibling's `promiseUpdate()` before
+  `measureSeparatorBounds()`, so the follow-up measurement no longer overwrites
+  `separatorValue`/`aria-valuenow` with pre-drag 350px geometry. Failing-first Learn browser
+  assertion added to
+  `test/playwright/component/component/SplitterKeyboardResize.spec.mjs`: base `1194b80` failed
+  (pane settled at 400, `aria-valuenow` and worker `separatorValue` stayed 350 for 5000ms);
+  fixed tree passed `npm run test-components -- SplitterKeyboardResize.spec.mjs
+  app/content/Container.spec.mjs` (16 passed), `npm run test-unit -- component/Splitter.spec.mjs
+  app/content/Container.spec.mjs` (14 passed), `npm run check-coding-guidelines -- --staged`
+  (OK, 0 added), and `node buildScripts/util/check-block-alignment.mjs --staged
+  src/component/Splitter.mjs` (exit 0). Opened non-draft PR `neomjs/neo#25092` to `dev`
+  (`https://github.com/neomjs/neo/pull/25092`, head `c5fa4b6a5d`, body passed
+  `check-pr-body.mjs`, ends with the verbatim disclosure line; issue `#25088` assigned/linked).
+  Neo's open-PR slot, 2026-12-26 per-repo/day submission slot, and 1-day cooldown
+  (~2026-12-27T23:58Z) now apply to `neomjs/neo`; no new gates discovered.
