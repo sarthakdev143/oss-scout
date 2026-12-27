@@ -2549,3 +2549,36 @@ wording is read and accepted.
   OPEN PRs. **No new gates discovered.** Outcome: 0 PR submissions, 0 new
   assignment requests; pool not empty, every cream candidate had a provable s2
   blocker, recorded mandatory upstream gate, or rule 7b cap/cooldown.
+- **Cycle 61 verification (2026-12-27 03:32–03:34Z).**
+  - Follow-ups: `OpenRefine/OpenRefine#8191` OPEN/MERGEABLE/BLOCKED, head
+    `670a84f65f`, updated `2026-12-25T11:57:26Z` unchanged, 0 issue
+    comments/reviews/inline; own-repo `sarthakdev143/doomscroller#3`
+    OPEN/MERGEABLE/UNSTABLE, updated `2026-12-27T01:44:12Z`, 0/0/0 (not
+    allow-listed); `sarthakdev143/umbra#37` no longer open;
+    `neomjs/neo#25092` remains CLOSED (`2026-12-27T00:02:55Z`, NOT-VERIFIED);
+    `neomjs/neo#24784` remains MERGED. Assigned open issues for
+    `sarthakdev143`: only `neomjs/neo#25088`. Scheduler tick at
+    `2026-12-27T03:32:18.831Z` clean (0 PRs polled, 0 state changes, 0 errors,
+    discovery 0 added/0 known/247 skipped, no task; selection skipped: no LLM
+    host).
+  - Pool recount at 03:33Z (23 allow-listed repos, `OWASP/mastg` canonical,
+    REST all pages): **795 unassigned eligible**, **270 maintainer-filed**,
+    unchanged from Cycle 60 (OWASP 567/179: Nest 370/43, mastg 115/77,
+    Threat-Dragon 67/52 gated, pytm 10/3, wrongsecrets 4/3, OWASP-Hunting
+    1/1, wstg 0/0; DependencyTrack 43/14; OpenRefine 22/18; freeCodeCamp 9/1;
+    sugarlabs 14/14; layer5 16/3; apache 37/21; asyncapi 55/4; openwisp 21/8;
+    kornia 1/1; xerial 3/0; neomjs 5/5; soxoj 2/2). Fresh delta since
+    `03:20Z`: none.
+  - Top candidates unchanged: `neomjs/neo#25088` cream assigned to us but
+    rule 7b cooldown until `2026-12-28T00:02Z` plus prior NOT-VERIFIED
+    closure; `OpenRefine#672` maint-filed perf cream but s2 stale (last maint
+    comment `wetneb` `2025-03-27`) plus one-open-PR cap (`#8191` OPEN; no
+    linked PR); `OWASP/Nest#6333` maint-filed bug/frontend but s2b assignment
+    gate + pending request cap (`#3483` `2026-12-25T07:54:17Z` unanswered).
+    Re-verified all OPEN linked-PR blockers still OPEN: `OWASP/pytm#395`/
+    `#400`/`#401`/`#382`, parser-js `#1268`/`#1184`/`#1182`/`#1135`,
+    `apache/dolphinscheduler#18878`, openwisp `#1252`/`#1574`/`#1433` +
+    `openwisp/netjsonconfig#448`, `OWASP/Nest#3056`, OpenRefine `#8020`/
+    `#8176`/`#8190`, `kornia#7100`, maigret `#3663`/`#3705`/`#3882`,
+    freeCodeCamp `#69817`/`#71577`, `neomjs/neo#24907`/`#24863`, and all 12
+    musicblocks PRs. No new gates discovered; zero submissions this cycle.
