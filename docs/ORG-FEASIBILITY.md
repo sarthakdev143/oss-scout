@@ -2697,3 +2697,42 @@ wording is read and accepted.
   submissions, 0 new assignment requests; pool not empty, every cream
   candidate had a provable s2 blocker, recorded mandatory upstream gate, or
   rule 7b cap/cooldown.
+
+## Cycle 65 verification (2026-12-27 06:22–06:47Z)
+
+- Caps: 0 submitted today, 0/42 this week, 0 pending queue, 1 open
+  allow-listed PR (`OpenRefine#8191`), 1 assigned open issue
+  (`neomjs/neo#25088`), Neo cooldown until `2026-12-28T00:02Z` (status).
+  Follow-ups: `OpenRefine#8191` 0 issue comments / 0 reviews / 0 inline
+  comments (OPEN/MERGEABLE/BLOCKED, head `670a84f` unchanged); own-repo
+  `sarthakdev143/doomscroller#3` 0/0/0 (not allow-listed); `umbra#37` merged
+  `2026-12-27T00:32:14Z`; `neomjs/neo#25092` remains CLOSED NOT-VERIFIED.
+  Scheduler tick `06:29:09Z` clean.
+- Full paginated pool sweep at 06:24–06:29Z: **798 unassigned eligible / 270
+  maintainer-filed**. Breakdown: OWASP 570/179 (Nest 373/43, mastg 115/77,
+  Threat-Dragon 67/52 gated, pytm 10/3, wrongsecrets 4/3, OWASP-Hunting 1/1,
+  wstg 0/0); DependencyTrack 43/14; OpenRefine 22/18; freeCodeCamp 9/1;
+  sugarlabs 14/14; layer5 16/3; apache 37/21; asyncapi 55/4; openwisp 21/8;
+  kornia 1/1; xerial 3/0; neomjs 5/5; soxoj 2/2. Fresh delta since 06:20Z:
+  only `soxoj/maigret#2938` (external `NONE`, assigned to `soxoj`), ineligible;
+  earlier fresh Nest `#6402`/`#6399`/`#6398` external-filed and gate-blocked.
+- Top 3: `neo#25088` (assigned to us; rule 7b Neo cooldown until
+  `2026-12-28T00:02Z` + prior NOT-VERIFIED `#25092`; claim reservation ends
+  `2026-12-27T23:52:40Z`), `OpenRefine#672` (s2 stale >180d + one-open-PR slot
+  occupied by our OPEN `#8191`), `OWASP/Nest#4045` (s2b assignment gate +
+  unanswered pending request `#3483` from `2026-12-25T07:54:17Z`). All blocked;
+  0 submissions, 0 new assignment requests. Pool not empty, every cream
+  candidate had a provable s2 blocker, recorded mandatory upstream gate, or
+  rule 7b cap/cooldown.
+- Re-verified skips: pytm `#396`/`#397`→OPEN `#400`/`#401`, `#373` fixed on
+  master by merged `#392`/`#411`; parser-js `#878`/`#876`/`#403`→OPEN
+  `#1182`/`#1184`/`#1268`/`#1135`; asyncapi/cli `#1829` stale feature with
+  OPEN `#1953`/`#1956`/`#1979`; dolphinscheduler `#18819`→OPEN `#18878`;
+  DependencyTrack `#3230`→OPEN `#7170`; freeCodeCamp `#65887`→OPEN
+  `#69817`/`#71577`; kornia `#6791` reserved + OPEN `#7100`; maigret `#3547`
+  acknowledged claimant + OPEN `#3663`/`#3705`/`#3882`, `#3794` all sites
+  handled; openwisp `#1252`/`#1574`/`#1433` + `netjsonconfig#448` open and
+  validation/AI gate; wrongsecrets `#2845` maintainer-assigned to
+  `@shreyapatil22-hub`; musicblocks all cream items OPEN-linked; layer5
+  `#7337`/`#8298`/`#4918` non-cream/claimed; Threat-Dragon AI ban; mastg/Nest
+  assignment gates. **No new gates discovered.**
