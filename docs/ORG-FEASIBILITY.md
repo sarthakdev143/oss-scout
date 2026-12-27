@@ -2211,3 +2211,14 @@ wording is read and accepted.
   - Outcome: 0 PR submissions, 0 new assignment requests; pool not empty, every cream
     candidate had a provable s2 blocker, recorded mandatory upstream gate, or rule 7b
     cap/cooldown; nothing thin submitted under s3b.
+- **Cycle 47 verification (2026-12-27 01:33–01:36Z):** follow-ups clean
+  (`OpenRefine#8191` OPEN/MERGEABLE/BLOCKED, head `670a84f65f`, updated
+  `2026-12-25T11:57:26Z`, 0 comments/reviews/inline comments); assigned issue
+  `neomjs/neo#25088` still under rule 7b Neo cooldown until `2026-12-28T00:02Z` plus prior
+  NOT-VERIFIED closure; scheduler tick `01:33:53Z` clean. Fresh scan of all 23 allow-listed
+  repos since `2026-12-26T22:00Z` found only non-cream `neomjs/neo#22800`; recorded pool
+  totals stand at 795 unassigned eligible / 270 maintainer-filed. Top 3 unchanged:
+  `neo#25088` (cooldown + NOT-VERIFIED), `OpenRefine#672` (open-PR slot `#8191` + stale
+  >180d), `OWASP/Nest#6333` (s2b assignment gate + unanswered single pending request on
+  `#3483` from `2026-12-25T07:54:17Z`). No new gates discovered. Outcome: 0 submissions,
+  0 new assignment requests.
