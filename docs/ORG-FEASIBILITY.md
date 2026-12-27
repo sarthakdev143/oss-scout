@@ -3320,3 +3320,43 @@ wording is read and accepted.
   own-repo `oss-scout#1`, `umbra#44`, `doomscroller#3` likewise 0/0/0; Neo
   `#25092` CLOSED NOT-VERIFIED, `#24784` MERGED. No new gates discovered;
   0 submissions, 0 new assignment requests.
+
+## Cycle 93 evidence (2026-12-27 21:07–21:15Z)
+
+- Full paginated sweep (23 allow-listed repos, canonical `OWASP/mastg`):
+  **859 unassigned eligible / 306 maintainer-filed**; OWASP 596/179 (Nest
+  397/43, mastg 116/77, Threat-Dragon 67/52 gated, pytm 11/3, wrongsecrets
+  4/3, OWASP-Hunting 1/1, wstg 0/0); DependencyTrack 43/14; OpenRefine 22/18;
+  freeCodeCamp 9/1; sugarlabs 14/14; layer5io 13/3; apache 38/21; asyncapi
+  56/4; openwisp 21/8; kornia 1/1; xerial 3/0; neomjs 41/41; soxoj 2/2.
+- Fresh delta since Cycle 92: `neomjs/neo#25314` (cream bug) assigned to
+  `dearlyzin` at 21:07:05Z (s2 assigned blocker); `#25320` assigned to
+  `neo-gemini-julia`; `#25327` assigned to `neo-gpt-euclid`; new Neo
+  maintainer-filed issues `#25322`/`#25323`/`#25324`/`#25326` are non-cream
+  action-feature enhancements; `OWASP/Nest#6438` external `NONE` (rule a/s1 +
+  assignment gate).
+- Re-verified blockers: Neo cream `#25193` (Store Undo/Redo replacement
+  rows; linked PRs `#25298`/`#25137` closed) and `#25252` (Big Data Grid
+  column count; no linked open PR) under Neo 1-day cooldown until
+  `2026-12-28T00:02Z` plus one-open-curated-claim cap (`#25088` reservation
+  from `2026-12-26T23:52:40Z`). Nest `#4045`→closed `#5101`, blocked by s2b
+  assignment gate + unanswered pending request on `#3483`
+  (`2026-12-25T07:54:17Z`; latest comment `Er-Sampoorn`
+  `2026-12-25T09:29:00Z`). Pytm `#396`/`#397`→OPEN `#400`/`#401` (+`#395`);
+  parser-js `#878`/`#876`/`#403`→OPEN `#1182`/`#1184`/`#1268`/`#1135`;
+  cli `#1829`→OPEN `#1953`/`#1956`/`#1979`; dolphinscheduler `#18819`→OPEN
+  `#18878`; maigret `#3547` acknowledged claimant + OPEN
+  `#3663`/`#3705`/`#3882`, `#3794` remaining work in OPEN `#3932`/`#3935`
+  (closed `#3920` unfixable); OpenRefine slot occupied by our OPEN `#8191`,
+  `#588`→OPEN `#8190`, `#6289`→OPEN `#8020`/`#8176`, `#672` stale >180d;
+  openwisp validation/AI gate + OPEN `#1574`/`#1433`/`#1252`/`#232`/upstream
+  `netjsonconfig#448`; wrongsecrets `#2845` maintainer-assigned to
+  `shreyapatil22-hub`; kornia `#6791` reserved + OPEN `#7100`; musicblocks
+  cream items OPEN-linked; layer5 mint pool non-cream/claimed; DependencyTrack
+  labeled maint pool enhancements/spikes/docs; freeCodeCamp `#65887` feature
+  + OPEN `#69817`/`#71577`.
+- Follow-ups: `OpenRefine#8191` OPEN/MERGEABLE/BLOCKED, head `670a84f65f`,
+  updated `2026-12-25T11:57:26Z` unchanged, 0 comments/0 reviews/0 inline;
+  own-repo `oss-scout#1`, `umbra#44`, `doomscroller#3` likewise 0/0/0; Neo
+  `#25092` CLOSED NOT-VERIFIED, `#24784` MERGED. No new gates discovered;
+  0 submissions, 0 new assignment requests.
