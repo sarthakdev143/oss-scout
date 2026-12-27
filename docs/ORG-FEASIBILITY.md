@@ -2780,3 +2780,50 @@ wording is read and accepted.
   `@shreyapatil22-hub`; musicblocks all cream items OPEN-linked; layer5
   `#7337`/`#8298` non-cream/claimed; Threat-Dragon AI ban; mastg/Nest
   assignment gates. **No new gates discovered.**
+
+## Cycle 67 verification (2026-12-27 06:39–06:48Z)
+
+- Caps: 0 submitted today, 0/42 this week, 0 pending queue, 1 open allow-listed
+  PR (`OpenRefine#8191`), 1 assigned open issue (`neomjs/neo#25088`), Neo
+  cooldown until `2026-12-28T00:02Z` (status). Follow-ups: `OpenRefine#8191`
+  0 issue comments / 0 reviews / 0 inline comments (OPEN/MERGEABLE/BLOCKED,
+  head `670a84f` unchanged, updated 2026-12-25T11:57:26Z); own-repo
+  `sarthakdev143/doomscroller#3` 0/0/0 (not allow-listed); `umbra#37` merged
+  2026-12-27T00:32:14Z; `neomjs/neo#25092` remains CLOSED NOT-VERIFIED.
+  Scheduler tick `06:39:34Z` clean.
+- Full paginated pool sweep at 06:40–06:43Z: **798 unassigned eligible / 270
+  maintainer-filed**, unchanged from Cycle 66. Breakdown: OWASP 570/179 (Nest
+  373/43, mastg 115/77, Threat-Dragon 67/52 gated, pytm 10/3, wrongsecrets 4/3,
+  OWASP-Hunting 1/1, wstg 0/0); DependencyTrack 43/14; OpenRefine 22/18;
+  freeCodeCamp 9/1; sugarlabs 14/14; layer5 16/3; apache 37/21; asyncapi 55/4;
+  openwisp 21/8; kornia 1/1; xerial 3/0; neomjs 5/5; soxoj 2/2.
+- Fresh delta since 06:20Z: new `soxoj/maigret#3921` (CONTRIBUTOR, unlabeled,
+  external-filed → rule a ineligible); `soxoj/maigret#3794` now OPEN PR `#3920`
+  by `hakarrr` (06:34:19Z) → s2 linked-open-PR blocker; other activity PR-only
+  (`OWASP/Nest#6088`, `kornia#7191`, `maigret#3919`/`#3918`/`#3917`/`#3910`).
+- Top 3: `neo#25088` (assigned to us; rule 7b Neo cooldown until
+  `2026-12-28T00:02Z` + prior NOT-VERIFIED `#25092`; claim reservation ends
+  `2026-12-27T23:52:40Z`), `OpenRefine#672` (s2 stale >180d, no linked PR, slot
+  occupied by our OPEN `#8191`), `OWASP/Nest#6333` (maintainer-filed UI bug,
+  updated 2026-12-26; s2b assignment gate + unanswered pending request `#3483`
+  from `2026-12-25T07:54:17Z` saturating max-1-pending-per-repo). All blocked;
+  0 submissions, 0 new assignment requests. Pool not empty, every cream
+  candidate had a provable s2 blocker, recorded mandatory upstream gate, or
+  rule 7b cap/cooldown.
+- Re-verified skips: pytm `#396`/`#397`→OPEN `#400`/`#401`, `#373` fixed on
+  master by merged `#392`/`#411`; parser-js `#876`/`#878`/`#403`→OPEN
+  `#1184`/`#1268`/`#1182`/`#1135`; asyncapi/cli `#1829` feature with OPEN
+  `#1953`/`#1956`/`#1979`; dolphinscheduler `#18819`→OPEN `#18878`;
+  DependencyTrack no bug defects (enhancements/spikes/docs); freeCodeCamp
+  `#65887`→OPEN `#69817`/`#71577`; kornia `#6791`→OPEN `#7100`; maigret
+  `#3547` acknowledged claimant + OPEN `#3663`/`#3705`/`#3882`, `#3794`→OPEN
+  `#3920`; openwisp validation/AI gate with `#1478`→`#1574`, `#864`→`#1252`,
+  `#1424`→`#1433`, `#744` upstream `netjsonconfig#448`, `#1428` blocked,
+  `#1396`/`#1419`/`#1339` unvalidated; wrongsecrets `#2845` maintainer-assigned
+  to `@shreyapatil22-hub`; musicblocks all cream items OPEN-linked
+  (`#1052`/`#1145`/`#885`/`#1046`/`#874`); layer5 `#7337`/`#8298`/`#4918`
+  non-cream/claimed; OWASP-Hunting `#366` docs umbrella (62 category
+  sub-issues, non-cream); Threat-Dragon AI ban; mastg/Nest assignment gates.
+  **No new gates discovered.** Outcome: 0 PR submissions, 0 new assignment
+  requests; pool not empty, every cream candidate had a provable s2 blocker,
+  recorded mandatory upstream gate, or rule 7b cap/cooldown.
