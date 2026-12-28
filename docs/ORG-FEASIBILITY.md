@@ -1294,3 +1294,43 @@ wording is read and accepted.
   prohibition, Threat-Dragon `AGENTS.md` prohibition, and openwisp Anti-AI-
   Spam validation gate remain in force. No new gate discovered; zero
   submissions and zero new assignment requests (cycle 155).
+
+## Cycle 156 evidence (2026-12-28 21:55–22:00Z)
+
+- Fresh full paginated sweep across all 47 allow-listed repo entries at
+  21:55–22:00Z: **2045 unassigned eligible / 568 maintainer-filed** (OWASP
+  635/189: Hunting 1/1, wstg 1/0, mastg 116/77, Nest 405/43, Threat-Dragon
+  67/52, wrongsecrets 4/3, pytm 11/3, DockSec 30/10; DependencyTrack 43/14;
+  OpenRefine 22/18; freeCodeCamp 39/1; sugarlabs 13/13; layer5 10/2; apache
+  233/90; asyncapi 56/4; openwisp 21/8; kornia 1/1; xerial 3/0; neomjs 51/51;
+  soxoj 2/2; jenkinsci 18/0; openhab 127/15; DSheirer 57/18; OpenAEV 109/45;
+  NewPipe 503/54; exchange-core 12/12; mozilla 90/31).
+- **exchange-core/exchange-core** now has 12 maintainer-filed unassigned
+  issues from 2026-12-28 (`mzheravin`), including cream bugs `#248`, `#249`,
+  `#253`, `#254`, `#265`, `#266`, `#267`, `#268`; all eight have OPEN linked
+  PRs (`#284`, `#279`, `#276`, `#275`, `#272`, `#281`, `#273`/`#274`, `#280`),
+  so s2 blocks new work. Docs/enhancements `#256`→OPEN `#277`/`#278`,
+  `#250`→OPEN `#285`, `#271`→OPEN `#282`/`#283`, `#246` unconsumed
+  enhancement.
+- Live blocker re-verification: `kornia#6791`→OPEN `#7100`;
+  `dolphinscheduler#18819`→OPEN `#18878`; `maigret` `#3547`→OPEN
+  `#3663`/`#3705`/`#3882`, `#3794`→OPEN `#3932`/`#3935`;
+  `parser-js` `#403`→OPEN `#1135`, `#876`→OPEN `#1184`/`#1268`,
+  `#878`→OPEN `#1182`; `incubator-graphar` `#1003`→OPEN `#1027`,
+  `#1000`→OPEN `#1129`, `#1010` fixed by merged `#1147`;
+  `luovell#1455`→OPEN `#1609`; `freeCodeCamp#65887`→OPEN
+  `#69817`/`#71577`; `pytm#396`→OPEN `#400`/`#395`, `#397`→OPEN `#401`/`#395`,
+  `#373` fixed by merged `#392`; `wrongsecrets#2845` maintainer-assigned to
+  `@shreyapatil22-hub`; `kvrocks#3906` additionally claimed in comment
+  (`saiprasadveluru139`) and blocked by rule 7b open `#3910`;
+  `OpenRefine#672` stale (latest maintainer `wetneb` 2025-03-27) + rule 7b
+  open `#8191`; `Nest#6333` assignment gate + unanswered `#3483` request
+  (`2026-12-25T07:54:17Z`); `DockSec#495` external-filed + claimed;
+  `sdrtrunk#3105`/`#3107` (owner-filed 2026-12-28) and `#2977` not
+  reproducible without JavaFX/recorded baseband; `jena` `#2402`/`#2419` and
+  `mozilla` maint items stale >180d; `magpie`/DependencyTrack/
+  `shardingsphere-elasticjob#2545` are enhancements/docs/discussion.
+- Recorded gates remain in force (Threat-Dragon AGENTS.md, openwisp Anti-AI-
+  Spam validation, sugarlabs verified signed commits, openhab identity/DCO,
+  OpenAEV signed commits, NewPipe AI prohibition). No new gates discovered;
+  zero submissions, zero assignment requests.
