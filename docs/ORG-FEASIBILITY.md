@@ -193,3 +193,23 @@ wording is read and accepted.
   `#25092` CLOSED NOT-VERIFIED, `#24784` MERGED. Top other candidates blocked
   by rule 7b caps: Neo `#25330`/`#25193` (Neo's single submission/day slot used
   by `#25380`) and OpenRefine `#672` (our OPEN `#8191` occupies the repo slot).
+
+## Cycle 98 evidence (2026-12-28 00:19–00:26Z)
+
+- Re-read the OpenWISP code-of-conduct page linked from the repo PR template:
+  https://openwisp.io/docs/dev/general/code-of-conduct.html#anti-ai-spam-policy.
+  It permits AI assistance but explicitly rejects "Unsolicited or unvalidated pull
+  requests": external PRs must target an issue validated by maintainers. Evidence that
+  `openwisp/openwisp-controller#1419` is unvalidated: `openwisp-companion` auto-closed
+  PR #1501 for an unvalidated issue (2026-10-05), and maintainer `nemesifier` closed PR
+  #1442 citing the Anti AI Spam Policy (2026-07-23). Treat openwisp as gated on a
+  maintainer-validated issue; do not submit unvalidated PRs there.
+- `OWASP/Threat-Dragon` AGENTS.md (read 2026-12-28) explicitly states: "Agents must
+  not open issues, comment on GitHub, open PRs, approve PRs, merge, release, or
+  publish" and "Agents must not commit or push unless a human explicitly asks for that
+  exact git action." Keep it gated/do not touch.
+- Zero-submission sweep: 889 unassigned / 337 maintainer-filed across 23 allow-listed
+  repos at 00:19Z; all non-stale maint candidates blocked by s2, assignment gate,
+  AI-policy gate, or rule 7b caps. No assignment requests were possible/allowed this
+  cycle (Nest request #3483 still unanswered; mastg/layer5 no cream defect;
+  sugarlabs cream items have open PRs/claims).
