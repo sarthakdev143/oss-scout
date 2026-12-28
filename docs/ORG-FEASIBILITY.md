@@ -525,3 +525,35 @@ wording is read and accepted.
   `OWASP/owasp-mastg`, `sugarlabs`, `layer5`, `DependencyTrack`, `freeCodeCamp`,
   `OWASP/OWASP-Hunting`, `OWASP/wstg`, `xerial/sqlite-jdbc`, `apache/amoro`.
   Zero submissions, zero new assignment requests.
+
+## Cycle 121 evidence (2026-12-28 04:06–04:10Z)
+
+- Follow-up re-check: `OpenRefine#8191` OPEN/MERGEABLE/BLOCKED/REVIEW_REQUIRED
+  on head `670a84f65f`, updated `2026-12-25T11:57:26Z` unchanged, 0 comments /
+  0 reviews / 0 inline; own-repo `oss-scout#1`, `umbra#44`, `doomscroller#3`
+  likewise 0/0/0. `neomjs/neo#25380` MERGED `01:48:09Z` (merge commit
+  `80fd7f40b2`); only post-merge comment is a non-actionable standing bot
+  notice; assigned-issue search for `sarthakdev143` returned `[]`. Scheduler
+  tick `04:06:15Z` (leader yes): followup polled 0 PRs, 0 errors; discovery
+  0 added / 2 known / 226 skipped; screening 0; selection skipped.
+- Fresh full paginated REST sweep at 04:06Z: **892 unassigned eligible / 338
+  maintainer-filed** across 23 allow-listed repos, identical to cycles
+  118–120 (OWASP 598/179, DependencyTrack 43/14, OpenRefine 22/18, freeCodeCamp
+  9/1, sugarlabs 14/14, layer5io 10/2, apache 39/21, asyncapi 56/4, openwisp
+  21/8, kornia 1/1, xerial 3/0, neomjs 74/74, soxoj 2/2).
+- Top blockers re-verified live: `neomjs/neo#25400` (maintainer-filed cream
+  bug, 0 comments, timeline refs are open issues #2581/#25338 not PRs; rule 7b
+  today's Neo slot used by merged `#25380` + status reports cooldown until
+  `2027-01-27T01:48Z`), `OWASP/Nest#6333` (assignment gate + unanswered
+  `Nest#3483` request from `2026-12-25T07:54:17Z`; 9 comments, no assignee),
+  `OpenRefine#672` (rule 7b OPEN `#8191` slot + latest maintainer comment
+  `wetneb` `2025-03-27` >180d).
+- Newly checked `OWASP/wrongsecrets#2845` (RSA private-key redaction):
+  maintainer `commjoen` explicitly commented "assigned to @shreyapatil22-hub"
+  on `2026-12-23T07:08:21Z` (s2 acknowledged assignment), no assignee field.
+  Other gates/blocks remain as recorded above (no new gate found):
+  `OWASP/pytm`, `kornia`, `soxoj/maigret`, `apache/dolphinscheduler`,
+  `asyncapi/parser-js`, `openwisp`, `OWASP/Threat-Dragon`,
+  `OWASP/owasp-mastg`, `sugarlabs`, `layer5`, `DependencyTrack`,
+  `freeCodeCamp`, `OWASP/OWASP-Hunting`, `OWASP/wstg`, `xerial/sqlite-jdbc`,
+  `apache/amoro`. Zero submissions, zero new assignment requests.
