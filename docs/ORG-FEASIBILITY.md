@@ -793,3 +793,55 @@ wording is read and accepted.
   Threat-Dragon AGENTS.md prohibition, layer5 epic/visual-design,
   DependencyTrack enhancements/spikes/docs). Zero submissions, zero new
   assignment requests, no new gates discovered.
+
+## Cycle 129 evidence (2026-12-28 07:28–07:35Z)
+
+- Follow-up re-check: `OpenRefine#8191` OPEN/MERGEABLE/BLOCKED/REVIEW_REQUIRED
+  on head `670a84f65f`, updated `2026-12-25T11:57:26Z`, 0 comments/reviews/
+  inline; own-repo `oss-scout#1`, `umbra#46`, `doomscroller#3` each 0/0/0;
+  `neomjs/neo#25380` MERGED `01:48:09Z` with no unaddressed feedback (2
+  comments, reviews changes-requested then approved; assigned `#25088` closed).
+  Scheduler tick `07:28:33Z` (leader yes): followup polled 0 PRs, 0 errors;
+  autoApprove 0/0; discovery 0 added / 2 known / 228 skipped; screening 0;
+  tasks none; selection skipped (no LLM host). Assigned-issue search for
+  `sarthakdev143` returned `[]`.
+- Fresh full paginated sweep at 07:29–07:31Z (search + core REST):
+  **888 unassigned eligible / 333 maintainer-filed** across 23 allow-listed
+  repos (OWASP 599/179: Hunting 1/1, wstg 0/0, mastg 116/77, Nest 400/43,
+  Threat-Dragon 67/52, wrongsecrets 4/3, pytm 11/3; DependencyTrack 43/14;
+  OpenRefine 22/18; freeCodeCamp 9/1; sugarlabs 14/14; layer5 10/2; apache
+  39/21 including amoro 2/0; asyncapi 56/4; openwisp 21/8; kornia 1/1;
+  xerial 3/0; neomjs 69/69; soxoj 2/2). Note label matching is
+  case-insensitive: OpenRefine's `Good First Issue` / `Type: Documentation`
+  labels account for the 6-issue difference vs an exact-lowercase filter.
+- Top blockers live-verified: `neomjs/neo#25363` (maintainer-filed cream bug,
+  unassigned, 0 comments; timeline PR `#25386` closed, other refs are open
+  issues; rule 7b today's Neo slot used by merged `#25380` + status cooldown
+  until `2026-12-29T01:48Z`), `OWASP/Nest#6333` (assignment gate + unanswered
+  `Nest#3483` request from `2026-12-25T07:54:17Z`; latest comment external
+  `2026-12-25T09:29:00Z`, 9 comments, no linked open PR), `OpenRefine#672`
+  (rule 7b OPEN `#8191` slot; latest maintainer comment `wetneb`
+  `2025-03-27T09:42:41Z` >180d; latest external `Lucky-Gupta-coder`
+  `2026-12-26T05:01:08Z`, 12 comments). `OpenRefine#230` (up-side-down
+  scatterplot labels) is the defect our open `#8191` fixes; other
+  `Good First Issue` OpenRefine items are docs/enhancements, not cream.
+- Other blockers live-verified this cycle: linked PRs remain OPEN for
+  `OWASP/pytm` `#396`→`#400`/`#395` and `#397`→`#401`/`#395` (`#373` fixed by
+  merged `#392`); `kornia#6791`→`#7100`; `apache/dolphinscheduler#18819`→
+  `#18878`; `asyncapi/parser-js` `#403`→`#1135`, `#876`→`#1184`/`#1268`,
+  `#878`→`#1182`; `soxoj/maigret` `#3547`→`#3663`/`#3705`/`#3882`,
+  `#3794`→`#3932`/`#3935`; `freeCodeCamp#65887`→`#69817`/`#71577`;
+  `openwisp` `#1424`→`#1433`, `#1478`→`#1574`, `#864`→`#1252`, plus
+  Anti-AI-Spam maintainer-validation gate (`#1339` has an active maintainer/
+  contributor local-fix claim and remains unvalidated; old `#232` cross-ref
+  is an unrelated 2020 merged PR); `sugarlabs` cream items all retain open
+  linked PRs (`#1052`→`#1063`/`#1082`/`#1148`, `#1145`→`#1155`,
+  `#1046`→`#1062`, `#885`→`#1067`, `#880`→`#916`/`#1069`/`#1176`,
+  `#876`→`#916`/`#1069`, `#874`→`#1037`, `#878`→`#1087`).
+  `OWASP/wrongsecrets#2845` has maintainer comment "assigned to
+  @shreyapatil22-hub" (`2026-12-23T07:08:21Z`); `OWASP/mastg` maint pool is
+  `TEMPORARILY-BLOCKED-FROM-ASSIGNMENT` / content/tests/tools with no cream
+  code defect for an s2b request (fresh 116/77, newest maint 2026-11-14);
+  `OWASP/Threat-Dragon` AGENTS.md agent-prohibition gate; `layer5` only
+  epic/visual-design; `DependencyTrack` enhancements/spikes/docs only.
+  Zero submissions, zero new assignment requests, no new gates discovered.
