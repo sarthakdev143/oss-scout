@@ -674,3 +674,32 @@ wording is read and accepted.
   `#69817`/`#71577`; `OWASP/OWASP-Hunting#366` docs tracking issue; layer5
   only epic/visual-design; DependencyTrack only enhancements/spikes/docs.
   Zero submissions, zero new assignment requests, no new gates discovered.
+
+## Cycle 125 evidence (2026-12-28 07:06–07:11Z)
+
+- Follow-up re-check: `OpenRefine#8191` OPEN/MERGEABLE/BLOCKED/REVIEW_REQUIRED
+  on head `670a84f65f`, 0 comments/reviews/inline; own-repo `oss-scout#1`,
+  `umbra#46`, `doomscroller#3` 0/0/0; `umbra#44` merged since last check;
+  `neomjs/neo#25380` merged `01:48:09Z` with no unaddressed feedback.
+  Scheduler tick `07:06:51Z` polled 1 PR, 0 state changes, 0 errors; discovery
+  0 added / 2 known / 228 skipped; screening 0; tasks none; selection skipped.
+  Assigned-issue search returned `[]`.
+- Fresh full paginated sweep at 07:08Z: **888 unassigned eligible / 333
+  maintainer-filed** across 23 allow-listed repos (OWASP 599/179 incl. Nest
+  400/43, mastg 116/77, Threat-Dragon 67/52; DependencyTrack 43/14;
+  OpenRefine 22/18; freeCodeCamp 9/1; sugarlabs 14/14; layer5 10/2;
+  apache 39/21; asyncapi 56/4; openwisp 21/8; kornia 1/1; xerial 3/0;
+  neomjs 69/69; soxoj 2/2).
+- Top blockers live-verified: `neomjs/neo#25363` (maintainer-filed cream bug,
+  unassigned, 0 comments, linked PR `#25386` closed; rule 7b Neo slot used by
+  `#25380` + cooldown), `OWASP/Nest#6333` (assignment gate + unanswered
+  `Nest#3483` from `2026-12-25T07:54:17Z`), `OpenRefine#672` (rule 7b OPEN
+  `#8191` slot + latest maintainer comment `2025-03-27` >180d). Other gates/
+  blocks unchanged and live re-checked (`soxoj#3547`/`#3794`, `pytm`
+  `#396`/`#397`/`#373`, `kornia#6791`, `dolphinscheduler#18819`, `parser-js`
+  `#403`/`#876`/`#878`, `openwisp` open PRs/validation gate, `wrongsecrets`
+  `#2845` maintainer-assigned, `mastg` content/tests or
+  `TEMPORARILY-BLOCKED-FROM-ASSIGNMENT`, `sugarlabs` open PRs/claims,
+  Threat-Dragon AGENTS.md prohibition, layer5 epic/visual-design,
+  DependencyTrack enhancements/spikes/docs). Zero submissions, zero new
+  assignment requests, no new gates discovered.
