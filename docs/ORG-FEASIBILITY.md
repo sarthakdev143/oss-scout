@@ -348,3 +348,29 @@ wording is read and accepted.
   unblocked cream defect for an s2b assignment request; openwisp still requires
   a maintainer-validated issue; no new gates discovered; zero new submissions
   and zero new assignment requests.
+
+## Cycle 115 evidence (2026-12-28 02:05–02:10Z)
+
+- Follow-up re-check: `OpenRefine#8191` OPEN/MERGEABLE/BLOCKED/REVIEW_REQUIRED
+  on head `670a84f65f`, updated `2026-12-25T11:57:26Z` unchanged, 0 comments/
+  0 reviews/0 inline; own-repo `oss-scout#1`, `umbra#44`, `doomscroller#3`
+  likewise 0/0/0. `neomjs/neo#25380` MERGED `01:48:09Z` (head `d5342136bc`);
+  assigned issue `neomjs/neo#25088` closed `01:48:10Z`; no assigned open issues
+  remain for `sarthakdev143`.
+- Fresh full paginated sweep at 02:06Z: **892 unassigned eligible / 338
+  maintainer-filed** across 23 allow-listed repos (deltas vs 01:58Z: Neo maint
+  `#25400` created 02:03Z; Nest external `#6440` created 01:58Z). Top
+  candidates live-verified: `neomjs/neo#25400` (new maintainer-filed cream bug;
+  rule 7b Neo daily slot occupied by merged `#25380`), `OWASP/Nest#6333`
+  (assignment gate + pending unanswered `Nest#3483` request), `OpenRefine#672`
+  (rule 7b open `#8191` slot + latest maintainer `wetneb` 2025-03-27 >180d).
+  Other blockers unchanged: `OWASP/pytm#373` already fixed by merged PR `#392`
+  (issue still open; no live defect); `#396`/`#397`→OPEN `#400`/`#401`;
+  `kornia#6791`→OPEN `#7100`; `soxoj/maigret` #3547/#3794→OPEN PRs;
+  `apache/dolphinscheduler#18819`→OPEN `#18878`; `asyncapi/parser-js`
+  #403/#876/#878→OPEN PRs; `OWASP/wrongsecrets#2845` acknowledged claim;
+  `openwisp/openwisp-controller` unvalidated bug issues under Anti-AI-Spam
+  gate (`#744` PR `#1215` closed; `#864`→OPEN `#1252`); sugarlabs cream items
+  all have open linked PRs; mastg/layer5 have no unblocked cream code defect;
+  Neo capped by rule 7b. Zero submissions, zero new assignment requests, no
+  new gates discovered.
