@@ -1147,3 +1147,25 @@ wording is read and accepted.
   fresh-clone `ops/verify-claim.sh` positive exit 0 / reverted-source negative
   exit 1, full `unit/expire` suite passes; ledgered in
   `docs/daily/SUBMITTED-2026-12-28.md` (cycle 150/151).
+
+## Cycle 152 gate evidence (2026-12-28 17:42Z–)
+
+- **OpenAEV-Platform/openaev — mandatory signed-commit gate; current tooling
+  cannot satisfy it while keeping the mandated identity.** `CONTRIBUTING.md:61`
+  says "All commits must be signed"; `AGENTS.md` repeats "Sign your commits."
+  The active `Org ruleset` (id 17030080) enforces `required_signatures` on the
+  default branch, and `openaev-check-signed-commit.yml` runs on pull requests.
+  The write token scopes are `gist, read:org, repo, workflow`: it cannot read
+  or add GPG/SSH signing keys (`admin:gpg_key` / `admin:ssh_signing_key` are
+  required; API returns 404), and the host has no local signing key. A
+  server-side GitHub-signed probe via GraphQL `createCommitOnBranch` yielded a
+  verified signature but set the git author name to the profile name
+  `Sarthak Parulekar`, not the mandatory rule-4 identity `sarthakdev143`; an
+  exact-identity local commit remains unsigned. Treat OpenAEV like
+  `OpenCTI-Platform/opencti` (signed commits) until the owner supplies a
+  signing key/token scope or relaxes rule 4. Candidate `#10611` was
+  maintainer-filed (`mariot`, `MEMBER`, label `bug`), unassigned, 0 comments,
+  no linked PR; a fix was implemented in `/tmp` and the relevant suite passed
+  44/44, but no PR/fork branch was pushed and no ledger entry was added
+  (cycle 152 zero-submission). The prepared diff also exceeds
+  `implementation.maxDiffLines` (200).
