@@ -279,3 +279,24 @@ wording is read and accepted.
   `kornia#6791` (OPEN `#7100` + reserved), `OWASP/pytm` #397/#396 (OPEN `#401`/`#400`),
   `OWASP/wrongsecrets#2845` (acknowledged claim). No new gates discovered; zero new
   submissions and zero new assignment requests.
+
+## Cycle 102 evidence (2026-12-28 00:45–00:52Z)
+
+- Follow-up re-check: `neomjs/neo#25380` still OPEN/MERGEABLE/BLOCKED with
+  `CHANGES_REQUESTED` from 00:31Z and our 00:35Z fix commit + reply; no new review
+  or inline comments. `OpenRefine#8191` unchanged (0 comments/reviews). Own-repo PRs
+  0/0/0.
+- Fresh full sweep at 00:49Z (core API, all pages): **891 unassigned eligible / 338
+  maintainer-filed** across 23 allow-listed repos (counts unchanged from 00:40Z).
+  Live-verified top blockers: new `neomjs/neo#25388` (maintainer-filed cream bug,
+  created 00:46Z; rule 7b Neo slot occupied by open `#25380`), `OpenRefine#672`
+  (rule 7b OPEN `#8191` slot + stale maintainer activity 2025-03-27),
+  `OWASP/Nest#6333` (assignment gate + pending unanswered `Nest#3483`),
+  `apache/dolphinscheduler#18819` (OPEN linked `#18878`), `soxoj/maigret#3547`
+  (OPEN `#3663`/`#3705`/`#3882`), `soxoj/maigret#3794` (OPEN `#3932`/`#3935`),
+  `kornia#6791` (OPEN `#7100`), `OWASP/pytm` #397/#396 (OPEN `#401`/`#400`),
+  `OWASP/wrongsecrets#2845` (acknowledged claim). `OWASP/mastg` request-assignment
+  pool is assigned, content/tests, or external-filed; `TEMPORARILY-BLOCKED` labels
+  still apply. Sugarlabs cream items all have open PRs; openwisp still has no
+  validated issue; no new assignment request available. No new gates discovered;
+  zero new submissions and zero new assignment requests.
