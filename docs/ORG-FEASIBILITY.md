@@ -497,3 +497,31 @@ wording is read and accepted.
   `OWASP/owasp-mastg`, `sugarlabs`, `layer5`, `DependencyTrack`, `freeCodeCamp`,
   `OWASP/OWASP-Hunting`, `OWASP/wstg`, `xerial/sqlite-jdbc`, `apache/amoro`.
   Zero submissions, zero new assignment requests.
+
+## Cycle 120 evidence (2026-12-28 04:01–04:05Z)
+
+- Follow-up re-check: `OpenRefine#8191` OPEN/MERGEABLE/BLOCKED/REVIEW_REQUIRED
+  on head `670a84f65f`, updated `2026-12-25T11:57:26Z` unchanged, 0 comments /
+  0 reviews / 0 inline; own-repo `oss-scout#1`, `umbra#44`, `doomscroller#3`
+  likewise 0/0/0. `neomjs/neo#25380` MERGED `01:48:09Z`; no unaddressed
+  feedback; assigned-issue search for `sarthakdev143` returned `[]`. Scheduler
+  tick `04:01:39Z` (leader yes): followup polled 0 PRs, 0 errors; discovery 0
+  added / 2 known / 226 skipped; selection skipped.
+- Fresh full paginated REST sweep at 04:02Z: **892 unassigned eligible / 338
+  maintainer-filed** across 23 allow-listed repos, identical counts to cycle
+  119 (OWASP 598/179, DependencyTrack 43/14, OpenRefine 22/18, freeCodeCamp
+  9/1, sugarlabs 14/14, layer5io 10/2, apache 39/21, asyncapi 56/4, openwisp
+  21/8, kornia 1/1, xerial 3/0, neomjs 74/74, soxoj 2/2).
+- Top blockers re-verified live: `neomjs/neo#25400` (maintainer-filed cream
+  bug; rule 7b today's Neo slot used by merged `#25380` + status cooldown until
+  `2026-12-29T01:48Z`; timeline cross-refs are open issues `#2581`/`#25338`,
+  not PRs), `OWASP/Nest#6333` (assignment gate + unanswered `Nest#3483`
+  request from `2026-12-25T07:54:17Z`), `OpenRefine#672` (rule 7b OPEN
+  `#8191` slot + latest maintainer comment `wetneb` `2025-03-27` >180d;
+  latest comment external `2026-12-26`).
+- Other gates/blocks remain as recorded above (no new gate found):
+  `OWASP/pytm`, `kornia`, `soxoj/maigret`, `apache/dolphinscheduler`,
+  `asyncapi/parser-js`, `OWASP/wrongsecrets`, `openwisp`, `OWASP/Threat-Dragon`,
+  `OWASP/owasp-mastg`, `sugarlabs`, `layer5`, `DependencyTrack`, `freeCodeCamp`,
+  `OWASP/OWASP-Hunting`, `OWASP/wstg`, `xerial/sqlite-jdbc`, `apache/amoro`.
+  Zero submissions, zero new assignment requests.
