@@ -374,3 +374,37 @@ wording is read and accepted.
   all have open linked PRs; mastg/layer5 have no unblocked cream code defect;
   Neo capped by rule 7b. Zero submissions, zero new assignment requests, no
   new gates discovered.
+
+## Cycle 116 evidence (2026-12-28 03:33–03:42Z)
+
+- Follow-up re-check: `OpenRefine#8191` OPEN/MERGEABLE/BLOCKED/REVIEW_REQUIRED
+  on head `670a84f65f`, updated `2026-12-25T11:57:26Z` unchanged, 0 issue
+  comments / 0 reviews / 0 inline; own-repo `oss-scout#1`, `umbra#44`,
+  `doomscroller#3` likewise 0/0/0. `neomjs/neo#25380` MERGED `01:48:09Z`, no
+  unaddressed feedback after our RA-1 reply; assigned-issue search for
+  `sarthakdev143` returned `[]`. Scheduler tick 03:33:53Z polled 1 PR (1 state
+  change, no feedback).
+- Fresh full paginated REST sweep at 03:35Z: **891 unassigned eligible / 338
+  maintainer-filed** across 23 allow-listed repos (OWASP 597/179, DependencyTrack
+  43/14, OpenRefine 22/18, freeCodeCamp 9/1, sugarlabs 14/14, layer5io 10/2,
+  apache 39/21, asyncapi 56/4, openwisp 21/8, kornia 1/1, xerial 3/0, neomjs
+  74/74, soxoj 2/2). Only new item vs cycle 115: external
+  `apache/dolphinscheduler#19027` (docs links, author NONE — not
+  maintainer-filed).
+- Top candidates live-verified: `neomjs/neo#25400` (maintainer-filed cream bug;
+  rule 7b Neo daily slot occupied by merged `#25380`), `OWASP/Nest#6333`
+  (assignment gate + pending unanswered `Nest#3483` request), `OpenRefine#672`
+  (rule 7b OPEN `#8191` slot + latest maintainer `wetneb` 2025-03-27 >180d).
+  Other blockers re-verified live: `kornia#6791` reserved + OPEN `#7100`;
+  `apache/dolphinscheduler#18819`→OPEN `#18878`; `soxoj/maigret` #3547/#3794→OPEN
+  PRs; `asyncapi/parser-js` #403/#876/#878→OPEN PRs; `OWASP/pytm` #373 already
+  fixed by merged PR `#392` (`tests/test_flow_defaults.py`), `#397`→OPEN
+  `#401`/`#395`, `#396`→OPEN `#400`/`#395`; `OWASP/wrongsecrets#2845`
+  acknowledged claim;
+  `openwisp/openwisp-controller` unvalidated issues (timelines show no
+  `added_to_project` for `#1478`/`#1424`/`#1419`/`#1396`/`#1339`; `#1428`
+  blocked; `#864`→OPEN `#1252`; `#744`→OPEN upstream `netjsonconfig#448`);
+  `OWASP/Threat-Dragon` AGENTS.md prohibits agent PRs/comments/commits;
+  sugarlabs cream items all have open linked PRs; mastg/layer5 have no
+  unblocked cream code defect. Zero submissions, zero new assignment requests,
+  no new gates discovered.
