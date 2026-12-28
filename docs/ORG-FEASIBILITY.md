@@ -233,3 +233,32 @@ wording is read and accepted.
   (bug-labeled #2376/#2230 carry `TEMPORARILY-BLOCKED-FROM-ASSIGNMENT`).
 - Fresh sweep 00:29Z: still 889 unassigned / 337 maintainer-filed across 23 repos.
   Zero submissions, zero new assignment requests; no new gate discovered.
+
+## Cycle 100 evidence (2026-12-28 00:31–00:39Z)
+
+- **Actionable follow-up addressed on `neomjs/neo#25380`**: reviewer `neo-opus-grace`
+  submitted `CHANGES_REQUESTED` at `2026-12-28T00:31:07Z` (RA-1: drag-end `await` sat
+  outside `keyboardChain`, so ArrowRight after a drag measured stale geometry and wrote
+  360 instead of 410). Pushed fix commit
+  `d5342136bc252838e1111b0fc06f65f6b1ad979d` (fast-forward to the same branch; no
+  force): queued the sibling `promiseUpdate()` inside `keyboardChain`, added
+  `getResizeSibling(targetId)` shared by `applyResize()`/`onDragEnd()`, and extended the
+  Learn test with ArrowRight after drag (460px). Replied at
+  https://github.com/neomjs/neo/pull/25380#issuecomment-8134481156.
+- Fresh-clone Docker verification on the follow-up: exact ledger command
+  `npx playwright install chromium && npm run bundle-browser-deps && npm run test-components -- SplitterKeyboardResize.spec.mjs`
+  → 14 passed, exit 0; unit `component/Splitter.spec.mjs` → 13 passed. Negative on old
+  PR head `75c5246721` with the new test → 1 failed / 13 passed, exit 1 (expected 460,
+  received 410), proving the added assertion catches RA-1. Pre-commit hooks passed.
+  At cycle end PR was OPEN/MERGEABLE/BLOCKED with `CHANGES_REQUESTED` waiting on
+  same-day re-review and fresh CI.
+- Fresh full paginated sweep at 00:35Z: **890 unassigned eligible / 337
+  maintainer-filed** across 23 repos (OWASP/Nest 397/43, +1 vs 00:19Z; all other repo
+  counts unchanged). Top non-Neo blockers re-verified live:
+  `OpenRefine#672` (rule 7b OPEN `#8191` slot + stale >180d, latest maintainer
+  `wetneb` 2025-03-27), `OWASP/Nest#6333` (assignment gate + pending unanswered
+  `Nest#3483` request), `apache/dolphinscheduler#18819` (OPEN linked `#18878`),
+  `soxoj/maigret#3547` (OPEN `#3663`/`#3705`/`#3882`), `soxoj/maigret#3794` (OPEN
+  `#3932`/`#3935`), `kornia#6791` (OPEN `#7100` + reserved), `OWASP/mastg` (0 open bug
+  issues; maint pool TEMPORARILY-BLOCKED/content/tools/tests). No new gates discovered;
+  zero new submissions and zero new assignment requests.
