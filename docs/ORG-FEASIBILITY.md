@@ -732,3 +732,32 @@ wording is read and accepted.
   Threat-Dragon AGENTS.md prohibition, layer5 epic/visual-design,
   DependencyTrack enhancements/spikes/docs). Zero submissions, zero new
   assignment requests, no new gates discovered.
+
+## Cycle 127 evidence (2026-12-28 07:17–07:24Z)
+
+- Follow-up re-check: `OpenRefine#8191` OPEN/MERGEABLE/BLOCKED/REVIEW_REQUIRED
+  on head `670a84f65f`, updated `2026-12-25T11:57:26Z`, 0 comments/reviews/
+  inline; own-repo `oss-scout#1`, `umbra#46`, `doomscroller#3` 0/0/0;
+  `neomjs/neo#25380` MERGED `01:48:09Z` with no unaddressed feedback.
+  Scheduler tick `07:17:22Z` polled 0 PRs, 0 state changes, 0 errors; discovery
+  0 added / 2 known / 228 skipped; screening 0; tasks none; selection skipped.
+  Assigned-issue search for `sarthakdev143` returned `[]`.
+- Fresh full paginated sweep at 07:18Z: **888 unassigned eligible / 333
+  maintainer-filed** across 23 allow-listed repos, identical counts to cycle 126
+  (OWASP 599/179 incl. Nest 400/43, mastg 116/77, Threat-Dragon 67/52;
+  DependencyTrack 43/14; OpenRefine 22/18; freeCodeCamp 9/1; sugarlabs 14/14;
+  layer5 10/2; apache 39/21; asyncapi 56/4; openwisp 21/8; kornia 1/1; xerial
+  3/0; neomjs 69/69; soxoj 2/2).
+- Top blockers live-verified: `neomjs/neo#25363` (maintainer-filed cream bug,
+  unassigned, 0 comments, timeline PR `#25386` closed; rule 7b Neo slot used by
+  merged `#25380` + cooldown until `2027-01-27T01:48Z`), `OWASP/Nest#6333`
+  (assignment gate + unanswered `Nest#3483` request from `2026-12-25T07:54:17Z`,
+  still latest comment), `OpenRefine#672` (rule 7b OPEN `#8191` slot + latest
+  maintainer comment `2025-03-27` >180d). Other gates/blocks live re-checked
+  (`soxoj#3547`/`#3794`, `pytm` `#396`/`#397`/`#373`, `kornia#6791`,
+  `dolphinscheduler#18819`, `parser-js` `#403`/`#876`/`#878`, `openwisp` open
+  PRs/validation gate, `wrongsecrets` `#2845` maintainer-assigned, `mastg`
+  content/tests or `TEMPORARILY-BLOCKED-FROM-ASSIGNMENT`, `sugarlabs` open
+  PRs/claims, Threat-Dragon AGENTS.md prohibition, layer5 epic/visual-design,
+  DependencyTrack enhancements/spikes/docs). Zero submissions, zero new
+  assignment requests, no new gates discovered.
