@@ -1,0 +1,1 @@
+- neomjs/neo https://github.com/neomjs/neo/pull/25380 75c52467219453bbb08b1655239bbff8c7f2adc0 code+tests https://github.com/neomjs/neo/issues/25088 src/component/Splitter.mjs npx playwright install chromium && npm run bundle-browser-deps && npm run test-components -- SplitterKeyboardResize.spec.mjs

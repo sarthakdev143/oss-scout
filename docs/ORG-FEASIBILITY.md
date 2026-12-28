@@ -163,3 +163,33 @@ wording is read and accepted.
   - `asyncapi/parser-js` (50% merge, TypeScript, clean `CONTRIBUTING.md`)
   - `openwisp/openwisp-controller` (59% merge, Python, `AGENTS.md` project guide)
   - `apache/dolphinscheduler` (53% merge, Java, `AGENTS.md` project guide)
+
+## Cycle 97 evidence (2026-12-28 00:05–00:16Z)
+
+- Fresh full paginated sweep (23 allow-listed repos, canonical `OWASP/mastg`):
+  **889 unassigned eligible / 337 maintainer-filed**; OWASP 595/179 (Nest
+  396/43, mastg 116/77, Threat-Dragon 67/52 gated, pytm 11/3, wrongsecrets
+  4/3, OWASP-Hunting 1/1, wstg 0/0); DependencyTrack 43/14; OpenRefine 22/18;
+  freeCodeCamp 9/1; sugarlabs 14/14; layer5io 12/2; apache 38/21; asyncapi
+  56/4; openwisp 21/8; kornia 1/1; xerial 3/0; neomjs 73/73; soxoj 2/2.
+- Assigned-issue priority (rule 8c): only `neomjs/neo#25088` is assigned to
+  `sarthakdev143`; Neo cooldown from closed `#25092` expired at
+  `2026-12-28T00:02:55Z`. Implemented and submitted `neomjs/neo#25380` (base
+  `dev` at `689cdc150`, head `75c52467219453bbb08b1655239bbff8c7f2adc0`,
+  `src/component/Splitter.mjs` + Learn regression test in
+  `SplitterKeyboardResize.spec.mjs`). Outcome: 1 submission, 0 new assignment
+  requests.
+- Verified Neo fresh-clone browser/component setup: `ops/verify-claim.sh`
+  with `npx playwright install chromium && npm run bundle-browser-deps && npm run
+  test-components -- SplitterKeyboardResize.spec.mjs` passed positive
+  (14 passed, exit 0) and failed negative with `src/component/Splitter.mjs`
+  reverted to `origin/dev` (1 failed/13 passed, exit 1). Prior `#25092` command
+  omitted this setup and bundled an unrelated spec; target only the relevant spec
+  and include browser bundle/Chromium setup in future Neo browser `verify_cmd`s.
+  This is operational setup evidence, not a new policy/CLA/assignment gate.
+- Follow-ups: `OpenRefine#8191` OPEN/MERGEABLE/BLOCKED, head `670a84f65f`,
+  updated `2026-12-25T11:57:26Z` unchanged, 0 comments/0 reviews/0 inline;
+  own-repo `oss-scout#1`, `umbra#44`, `doomscroller#3` likewise 0/0/0; Neo
+  `#25092` CLOSED NOT-VERIFIED, `#24784` MERGED. Top other candidates blocked
+  by rule 7b caps: Neo `#25330`/`#25193` (Neo's single submission/day slot used
+  by `#25380`) and OpenRefine `#672` (our OPEN `#8191` occupies the repo slot).
