@@ -845,3 +845,44 @@ wording is read and accepted.
   `OWASP/Threat-Dragon` AGENTS.md agent-prohibition gate; `layer5` only
   epic/visual-design; `DependencyTrack` enhancements/spikes/docs only.
   Zero submissions, zero new assignment requests, no new gates discovered.
+
+## Cycle 133 evidence (2026-12-28 07:51–07:56Z)
+
+- Follow-up re-check: `OpenRefine#8191` OPEN/MERGEABLE/BLOCKED/REVIEW_REQUIRED,
+  head `670a84f65fc80b8f7d73072ca8aff4e7ec09bc63`, updated
+  `2026-12-25T11:57:26Z`, 0 comments/reviews/inline; own-repo
+  `umbra#46`/`oss-scout#1`/`doomscroller#3` each 0/0/0; `neomjs/neo#25380`
+  MERGED `2026-12-28T01:48:09Z`; no open PRs by us in Neo. Scheduler tick
+  `07:51:51Z` (leader yes): 0 polled PRs, 0 errors; discovery 0 added /
+  2 known / 228 skipped; screening 0; tasks none; selection skipped (no LLM
+  host). Assigned-issue search for `sarthakdev143` returned `[]`.
+- Fresh full paginated REST sweep at 07:52–07:54Z: **888 unassigned eligible /
+  333 maintainer-filed** across 23 allow-listed repos (OWASP 599/179: Hunting
+  1/1, wstg 0/0, mastg 116/77, Nest 400/43, Threat-Dragon 67/52, wrongsecrets
+  4/3, pytm 11/3; DependencyTrack 43/14; OpenRefine 22/18; freeCodeCamp 9/1;
+  sugarlabs 14/14; layer5 10/2; apache 39/21 incl. amoro 2/0; asyncapi 56/4;
+  openwisp 21/8; kornia 1/1; xerial 3/0; neomjs 69/69; soxoj 2/2). Only one
+  maintainer-filed item changed since 07:45Z: Neo `#25400` updated
+  `07:50:39Z`.
+- New evidence: `neomjs/neo#25400` (maintainer-filed cream bug, `neo-gpt-sophie`)
+  has timeline OPEN linked PR `#25406` (`Torch4084`, created
+  `04:48:54Z`/updated `07:19:00Z`), so it is s2-blocked independently of the
+  rule 7b Neo per-repo/day cap (used by merged `#25380`) and active cooldown
+  until `2026-12-29T01:48Z` (CLI status). `OWASP/Nest#6333` remains
+  assignment-gated with the unanswered `#3483` request
+  (`2026-12-25T07:54:17Z`; latest comment external `2026-12-25T09:29:00Z`).
+  `OpenRefine#672` remains capped by our OPEN `#8191` and stale maintainer
+  activity (`wetneb` `2025-03-27T09:42:41Z`).
+- Live re-verified blockers: `OWASP/pytm#373` fix confirmed in merged `#392`
+  (merged test PR `#374` states it), `#396`→OPEN `#400`/`#395`,
+  `#397`→OPEN `#401`/`#395`; `kornia#6791`→OPEN `#7100`;
+  `dolphinscheduler#18819`→OPEN `#18878`; `parser-js` `#403`→`#1135`,
+  `#876`→`#1184`/`#1268`, `#878`→`#1182`; `maigret` `#3547`→OPEN
+  `#3663`/`#3705`/`#3882`, `#3794`→OPEN `#3932`/`#3935`;
+  `freeCodeCamp#65887`→OPEN `#69817`/`#71577`; `openwisp` open PRs/upstream
+  `netjsonconfig#448`; `wrongsecrets#2845` maintainer-assigned
+  `@shreyapatil22-hub`; `sugarlabs` cream items all retain open PRs;
+  `mastg` content/tests or `TEMPORARILY-BLOCKED-FROM-ASSIGNMENT`; Threat-Dragon
+  AGENTS.md prohibition; layer5 epic/visual-design; DependencyTrack
+  enhancements/spikes/docs. Zero submissions, zero new assignment requests,
+  no new gates discovered.
