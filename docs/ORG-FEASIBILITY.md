@@ -262,3 +262,20 @@ wording is read and accepted.
   `#3932`/`#3935`), `kornia#6791` (OPEN `#7100` + reserved), `OWASP/mastg` (0 open bug
   issues; maint pool TEMPORARILY-BLOCKED/content/tools/tests). No new gates discovered;
   zero new submissions and zero new assignment requests.
+
+## Cycle 101 evidence (2026-12-28 00:40–00:44Z)
+
+- Follow-up re-check: `neomjs/neo#25380` still OPEN/MERGEABLE/BLOCKED with
+  `CHANGES_REQUESTED` from 00:31Z and our 00:35Z fix commit + reply; no new review
+  or inline comments. `OpenRefine#8191` unchanged (0 comments/reviews). Own-repo PRs
+  0/0/0.
+- Fresh full paginated sweep at 00:40Z: **891 unassigned eligible / 338
+  maintainer-filed** across 23 allow-listed repos (neomjs/neo +1 maint issue
+  `#25387`; all other repo counts unchanged). Live-verified top blockers:
+  `neomjs/neo#25387` (new cream bug; rule 7b Neo slot occupied by open `#25380`),
+  `OpenRefine#672` (rule 7b OPEN `#8191` slot + stale), `OWASP/Nest#6333`
+  (assignment gate + pending unanswered `Nest#3483`), `apache/dolphinscheduler#18819`
+  (OPEN linked `#18878`), `soxoj/maigret#3547` (OPEN `#3663`/`#3705`/`#3882`),
+  `kornia#6791` (OPEN `#7100` + reserved), `OWASP/pytm` #397/#396 (OPEN `#401`/`#400`),
+  `OWASP/wrongsecrets#2845` (acknowledged claim). No new gates discovered; zero new
+  submissions and zero new assignment requests.
