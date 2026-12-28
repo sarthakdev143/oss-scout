@@ -1219,3 +1219,49 @@ wording is read and accepted.
   a retry" on HTTP 503; commenter says server-side; milestone removed
   2026-12-10), not a cream defect. `#2919` NPE appears likely fixed by
   merged `#2879` (`e3d4428`). No PR/fork branch/source edit was produced.
+
+## Cycle 154 gate evidence (2026-12-28 21:35–21:45Z)
+
+- **sugarlabs/musicblocks-v4 — mandatory verified signed commits (repo-wide)
+  plus assignment gate; current tooling cannot satisfy it while keeping the
+  mandated identity.** `CONTRIBUTING.md` ("Before You Submit" and "Signed
+  commits") requires every commit in a PR to be signed and show as Verified
+  on GitHub; "The 'Signed commits' check fails otherwise, and unsigned PRs
+  will not be merged." `AGENTS.md` says "Never ... Make an unsigned commit"
+  and "Every commit is signed and shows as Verified on GitHub."
+  `.github/workflows/signed-commits.yml` runs on pull_request to `develop`
+  and fails if any PR commit has `.commit.verification.verified != true`
+  (checked via `gh api --paginate repos/$REPO/pulls/$PR/commits`). The write
+  token has only `gist, read:org, repo, workflow` scopes (confirmed by
+  GraphQL `INSUFFICIENT_SCOPES` for `viewer.email`), so it cannot read or
+  add GPG/SSH signing keys (`admin:gpg_key` / `admin:ssh_signing_key`
+  needed); the host has no signing key. GraphQL `CreateCommitOnBranchInput`
+  exposes only `branch`, `fileChanges`, `message`, `expectedHeadOid`, and
+  `clientMutationId` (no author override); a server-signed
+  `createCommitOnBranch` commit uses the profile name `Sarthak Parulekar`,
+  not the mandatory rule-4 identity `sarthakdev143
+  <148764141+sarthakdev143@users.noreply.github.com>`, and a local commit
+  with exact identity remains unsigned. Treat sugarlabs/musicblocks-v4 like
+  OpenAEV until the owner supplies a signing key/token scope or relaxes
+  rule 4.
+- **Assignment gate also applies:** `CONTRIBUTING.md` and `AGENTS.md` say to
+  comment `/assign` and wait for assignment; `.github/workflows/assign.yml`
+  auto-assigns a commenter only when the issue has no assignee and the user
+  has no open PR and no other open assigned issue. Candidate `#886`
+  (maintainer-filed `parthdagia05`, MEMBER, label `help wanted`, unassigned,
+  7 comments, no open linked PR; only CLOSED `#938`) is explicit cream
+  (`useDragFromPalette.ts` direct store mutation / leak; steps and acceptance
+  criteria in body) but is blocked by the signed-commit gate above.
+  `#874`/`#876`/`#880` have OPEN linked PRs `#1037`, `#916`/`#1069`, and
+  `#1176`. No assignment request was made this cycle (pending request count
+  remains only `OWASP/Nest#3483`; signed-commit gate makes a request
+  pointless).
+- **Other live re-verifications (no new gates):** `OWASP/pytm#373` is
+  fixed-but-open via merged `#392` (merged test PR `#374` confirms);
+  `#396`→OPEN `#400`/`#395`, `#397`→OPEN `#401`/`#395`.
+  `apache/incubator-graphar#1003`→OPEN `#1027`, `#1000`→OPEN `#1129`,
+  `#1010` fixed by merged `#1147`. `exchange-core/exchange-core` all 8 maint
+  bugs have OPEN linked PRs (`#281/#272/#280/#273/#274/#275/#276/#279/#284`).
+  `apache/kvrocks#3906` has no linked PR but is blocked by rule 7b because
+  today's kvrocks slot is occupied by our open `#3910`. `apache/luovell#1455`
+  is claimed (`DaZuiZui`) with OPEN `#1609`.
