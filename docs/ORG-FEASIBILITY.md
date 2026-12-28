@@ -437,3 +437,35 @@ wording is read and accepted.
   Anti-AI-Spam gate; `OWASP/Threat-Dragon` agent-prohibited AGENTS.md;
   `OWASP/owasp-mastg`/`sugarlabs`/`layer5` no unblocked cream defect for s2b.
   Zero submissions, zero new assignment requests, no new gates discovered.
+
+## Cycle 118 evidence (2026-12-28 03:45–03:59Z)
+
+- Follow-up re-check: `OpenRefine#8191` OPEN/MERGEABLE/BLOCKED/REVIEW_REQUIRED
+  on head `670a84f65f`, updated `2026-12-25T11:57:26Z` unchanged, 0 comments /
+  0 reviews / 0 inline; own-repo `oss-scout#1`, `umbra#44`, `doomscroller#3`
+  likewise 0/0/0. `neomjs/neo#25380` MERGED `01:48:09Z`; reviews unchanged, no
+  new actionable feedback (merge comment is non-actionable bot notice);
+  assigned-issue search for `sarthakdev143` returned `[]`. Scheduler tick
+  `03:46:45Z` (leader yes): followup polled 0 PRs, 0 errors; discovery 0
+  added / 2 known / 226 skipped; selection skipped (no LLM host).
+- Fresh full paginated core-REST sweep at 03:52Z: **892 unassigned eligible /
+  338 maintainer-filed** across 23 allow-listed repos (OWASP 598/179,
+  DependencyTrack 43/14, OpenRefine 22/18, freeCodeCamp 9/1, sugarlabs 14/14,
+  layer5io 10/2, apache 39/21, asyncapi 56/4, openwisp 21/8, kornia 1/1,
+  xerial 3/0, neomjs 74/74, soxoj 2/2).
+- Live-verified top blockers: `neomjs/neo#25400` (maintainer-filed cream bug;
+  rule 7b today's Neo slot used by merged `#25380` + status cooldown until
+  `2027-01-27T01:48Z`), `OWASP/Nest#6333` (assignment gate + unanswered
+  `Nest#3483` request from `2026-12-25T07:54:17Z`, latest external comment
+  `2026-12-25T09:29:00Z`), `OpenRefine#672` (rule 7b OPEN `#8191` slot +
+  latest maintainer comment `wetneb` `2025-03-27` >180d).
+- Other blockers re-verified live: `OWASP/pytm` `#373` fixed by merged `#392`,
+  `#396`→OPEN `#400`/`#395`, `#397`→OPEN `#401`/`#395`; `kornia#6791`→OPEN
+  `#7100` + reserved; `soxoj/maigret` `#3547`→OPEN `#3663`/`#3705`/`#3882`,
+  `#3794`→OPEN `#3932`/`#3935`; `apache/dolphinscheduler#18819`→OPEN `#18878`;
+  `asyncapi/parser-js` `#403`→OPEN `#1135`, `#876`→OPEN `#1184`/`#1268`,
+  `#878`→OPEN `#1182`; `OWASP/wrongsecrets#2845` acknowledged claim;
+  `openwisp` unvalidated/blocked issues under Anti-AI-Spam gate;
+  `OWASP/Threat-Dragon` agent-prohibited AGENTS.md;
+  `OWASP/owasp-mastg`/`sugarlabs`/`layer5` no unblocked cream defect for s2b.
+  Zero submissions, zero new assignment requests, no new gates discovered.
