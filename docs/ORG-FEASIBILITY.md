@@ -1079,3 +1079,37 @@ wording is read and accepted.
   PRs; layer5 epic/visual-design; DependencyTrack enhancements/spikes/docs;
   Hunting `#366` docs mapping; wstg 0 maint. Zero submissions, zero new
   assignment requests, no new gates discovered.
+
+## Cycle 140 evidence (2026-12-28 10:44–10:56Z)
+
+- Follow-up re-check: `OpenRefine#8191` OPEN/MERGEABLE/BLOCKED/REVIEW_REQUIRED
+  on head `670a84f65f`, updated `2026-12-25T11:57:26Z`, 0 comments/reviews/
+  inline; own-repo `umbra#47`/`oss-scout#1`/`doomscroller#3` each 0/0/0;
+  `neomjs/neo#25380` MERGED `01:48:09Z` with no unaddressed feedback.
+  Scheduler tick `10:45:39Z` (leader yes): followup polled 0 PRs, 0 errors;
+  discovery 0 added / 2 known / 226 skipped; screening 0; tasks none; selection
+  skipped. Assigned-issue search for `sarthakdev143` returned `[]`.
+- Fresh full paginated REST sweep at 10:49–10:53Z: **880 unassigned eligible /
+  328 maintainer-filed** across 23 allow-listed repos (OWASP 600/179: Nest
+  400/43, mastg 116/77, Threat-Dragon 67/52 gated, pytm 11/3, wrongsecrets
+  4/3, OWASP-Hunting 1/1, wstg 1/0; DependencyTrack 43/14; OpenRefine 22/18;
+  freeCodeCamp 9/1; sugarlabs 14/14; layer5 10/2; apache 35/21; asyncapi 56/4;
+  openwisp 21/8; kornia 1/1; xerial 3/0; neomjs 64/64; soxoj 2/2).
+- Top blockers live-verified: `neomjs/neo#25363` (maintainer-filed cream bug,
+  unassigned, 0 comments; rule 7b daily slot used by merged `#25380` + Neo
+  cooldown), `OWASP/Nest#6333` (assignment gate + pending unanswered `#3483`
+  request from `2026-12-25T07:54:17Z`, latest comment external
+  `2026-12-25T09:29:00Z`), `OpenRefine#672` (rule 7b OPEN `#8191` slot +
+  linked OPEN `#700` + latest maintainer comment `wetneb` `2025-03-27` >180d).
+- Live re-verified: `OWASP/pytm#396`→OPEN `#400`, `#397`→OPEN `#401`;
+  `kornia#6791`→OPEN `#7100`; `apache/dolphinscheduler#18819`→OPEN `#18878`
+  (assignee `kili-tong`); `asyncapi/parser-js#403`→OPEN `#1135`,
+  `#876`→OPEN `#1184`/`#1268`, `#878`→OPEN `#1182`; `soxoj/maigret#3547`→OPEN
+  `#3663`/`#3705`/`#3882`, `#3794`→OPEN `#3932`/`#3935`;
+  `OWASP/wrongsecrets#2845` maintainer-assigned to `@shreyapatil22-hub`;
+  `openwisp` validation gate; Threat-Dragon AGENTS.md prohibition; mastg
+  content/tests/`TEMPORARILY-BLOCKED-FROM-ASSIGNMENT`; sugarlabs cream items
+  have open PRs/claims; layer5 epic/visual-design (`#4918` updated 2026-12-28,
+  not cream); DependencyTrack enhancements/spikes/docs; Hunting `#366` docs;
+  wstg 0 maint. Zero submissions, zero new assignment requests, no new gates
+  discovered.
