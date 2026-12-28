@@ -1007,3 +1007,40 @@ wording is read and accepted.
   epic/visual-design; DependencyTrack enhancements/spikes/docs; Hunting `#366`
   docs mapping. Zero submissions, zero new assignment requests, no new gates
   discovered.
+
+## Cycle 137 evidence (2026-12-28 08:15–08:20Z)
+
+- Follow-up re-check: `OpenRefine#8191` OPEN/MERGEABLE on head
+  `670a84f65f`, updated `2026-12-25T11:57:26Z`, 0 comments/reviews/inline;
+  own-repo `umbra#47`/`oss-scout#1`/`doomscroller#3` each 0/0/0;
+  `neomjs/neo#25380` MERGED `01:48:09Z` with no unaddressed feedback.
+  Scheduler tick `08:16:22Z` (leader yes): 0 PRs polled, 0 errors; discovery
+  0 added / 2 known / 228 skipped; screening 0; tasks none; selection skipped.
+  Assigned-issue search for `sarthakdev143` returned `[]`. CLI status: token
+  present, 0/42 weekly, OpenRefine open PR count 1, Neo cooldown until
+  `2026-12-29T01:48Z`.
+- Fresh full paginated REST sweep at 08:16–08:17Z: **887 unassigned eligible /
+  332 maintainer-filed** across 23 allow-listed repos, identical to cycle 136
+  (OWASP 599/179: Hunting 1/1, wstg 0/0, mastg 116/77, Nest 400/43,
+  Threat-Dragon 67/52, wrongsecrets 4/3, pytm 11/3; DependencyTrack 43/14;
+  OpenRefine 22/18; freeCodeCamp 9/1; sugarlabs 14/14; layer5 10/2; apache
+  39/21 incl. amoro 2/0; asyncapi 56/4; openwisp 21/8; kornia 1/1; xerial 3/0;
+  neomjs 68/68; soxoj 2/2).
+- Top blockers live-verified: `neomjs/neo#25363` (maintainer-filed cream bug,
+  unassigned, 0 comments, no open linked PR; rule 7b today's Neo slot used by
+  merged `#25380` + cooldown until `2026-12-29T01:48Z`), `OWASP/Nest#6333`
+  (assignment gate + unanswered `#3483` request from `2026-12-25T07:54:17Z`,
+  latest comment external `2026-12-25T09:29:00Z`), `OpenRefine#672` (rule 7b
+  OPEN `#8191` slot + latest maintainer comment `2025-03-27T09:42:41Z` >180d).
+- Live re-verified blockers: `OWASP/pytm#396`→OPEN `#400`, `#397`→OPEN `#401`,
+  `#373` fixed by merged `#392`; `kornia#6791`→OPEN `#7100`;
+  `dolphinscheduler#18819`→OPEN `#18878`; `parser-js` `#403`→`#1135`,
+  `#876`→`#1184`/`#1268`, `#878`→`#1182`; `maigret` `#3547`→OPEN
+  `#3663`/`#3705`/`#3882`, `#3794`→OPEN `#3932`/`#3935`;
+  `freeCodeCamp#65887` feature with OPEN `#69817`/`#71577`; `openwisp` open
+  PRs/upstream `netjsonconfig#448` + validation gate; `wrongsecrets#2845`
+  maintainer-assigned `@shreyapatil22-hub`; `sugarlabs` all cream items retain
+  open PRs; `mastg` content/tests/`temporarily-blocked-from-assignment` only;
+  Threat-Dragon AGENTS.md prohibition; layer5 epic/visual-design;
+  DependencyTrack enhancements/spikes/docs; Hunting `#366` docs mapping.
+  Zero submissions, zero new assignment requests, no new gates discovered.
