@@ -1265,3 +1265,32 @@ wording is read and accepted.
   `apache/kvrocks#3906` has no linked PR but is blocked by rule 7b because
   today's kvrocks slot is occupied by our open `#3910`. `apache/luovell#1455`
   is claimed (`DaZuiZui`) with OPEN `#1609`.
+
+## Cycle 155 evidence (2026-12-28 21:48–21:56Z)
+
+- **DSheirer/sdrtrunk live follow-up:** `#3060` cross-references OPEN PR
+  `#3061`; `#2800` was fixed by merged PR `#2801`
+  (`2026-11-26T09:02:17Z`); `#2189` has a comment saying it is fixed on master
+  by `#2749`; `#2977`/`#3105`/`#3107` lack a reproducible defect without the
+  JavaFX app/browser/recorded baseband, and `#2970` is a bandplan feature
+  request. No new gate.
+- **OWASP/DockSec observation (not a repo gate):** fresh external report
+  `#495` (`rkb32`, assoc NONE) has `bug/cli/config/triaged` labels and
+  describes a real config-path defect, but is not maintainer-filed (rule a)
+  and the reporter already claims a fix/tests, with `docksec-maintainer[bot]`
+  replying `2026-12-28T21:46:04Z` that a PR with their fix and tests would be
+  welcome and that the issue is not marked open for contributions. Do not
+  take external-filed DockSec issues. Remaining maint items are GSoC/feature
+  ideas.
+- **OWASP/owasp-mastg/layer5 s2b re-check:** mastg `#3906`
+  (`request-issue-assignment`) is a content generalization with closed PRs
+  `#3883` (merged) and `#3914` (closed), maintainer says complete other
+  assignments first, and the other 76 maint items are content/tests/tools or
+  `temporarily-blocked-from-assignment`; no cream code defect. layer5 has
+  only `#8298` epic-subissues-block and `#4918` visual design. No assignment
+  request made.
+- **Re-verification summary:** OpenAEV signed-commit gate, openhab
+  sign-off/identity gate, sugarlabs verified-signed-commit gate, NewPipe AI
+  prohibition, Threat-Dragon `AGENTS.md` prohibition, and openwisp Anti-AI-
+  Spam validation gate remain in force. No new gate discovered; zero
+  submissions and zero new assignment requests (cycle 155).
