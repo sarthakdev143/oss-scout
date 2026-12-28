@@ -1113,3 +1113,37 @@ wording is read and accepted.
   not cream); DependencyTrack enhancements/spikes/docs; Hunting `#366` docs;
   wstg 0 maint. Zero submissions, zero new assignment requests, no new gates
   discovered.
+
+## Cycle 149 gate evidence (2026-12-28 14:28Z–)
+
+- **apache/jena — AI policy read; maintainer-filed rule a enforced.**
+  `AGENTS.md` explicitly addresses AI assistants operating on the repository;
+  `CONTRIBUTING.md` permits AI assistance but requires disclosure ("If AI was
+  used to generate code or the PR, mention that the work was AI Assisted") and
+  says PR descriptions should not be raw AI output. No autonomous-agent
+  prohibition. `#4296` has author `ting668` with `author_association: NONE` and
+  a self-applied `bug` label, so it is not maintainer-filed and is disqualified
+  under rule a despite a working local EBV fix. Do not submit external-filed
+  Jena issues.
+- **apache/kvrocks — AI-assistance gate read and accepted; no repo-local DCO
+  check.** Read `AGENTS.md` and
+  https://kvrocks.apache.org/community/contributing/ (AI guidance updated):
+  LLM help is welcome if disclosed (state which tool was used and how it
+  helped), locally tested/formatted, and understood/defended by the submitter;
+  no prohibition on AI-assisted PRs. `.github/workflows/pr-lint.yaml` requires
+  a conventional-commit PR title (`fix`, `feat`, `chore`, etc.; scope allowed
+  and optional); `.github/workflows/pr-ai-guidelines.yaml` only posts a
+  reminder comment for first-time contributors; `.asf.yaml` contains no extra
+  CLA/DCO workflow and repo workflows have no `Signed-off-by` check, though
+  commits are signed off (`git commit -s`) as an ASF repo. `#3903` is
+  maintainer-filed (`jihuayu`, `MEMBER`), labeled `bug`, unassigned, 0 comments,
+  0 timeline xrefs; selected for implementation. `#3906` is excluded because a
+  commenter explicitly claimed it (`saiprasadveluru139`, 2026-12-28); `#3904`
+  is already linked to open draft PR `#3905` (different overflow/immediate-del
+  issue, but overlapping `cmd_key.cc` region — monitor for merge conflict).
+  `#3903` implemented and submitted as PR #3910 (`6b66bac`, base
+  `origin/unstable` `ad29cef`; `src/commands/cmd_key.cc` +63-test-adding
+  `tests/gocase/unit/expire/expire_test.go`), opened `2026-12-28T15:24:51Z`;
+  fresh-clone `ops/verify-claim.sh` positive exit 0 / reverted-source negative
+  exit 1, full `unit/expire` suite passes; ledgered in
+  `docs/daily/SUBMITTED-2026-12-28.md` (cycle 150/151).
