@@ -213,3 +213,23 @@ wording is read and accepted.
   AI-policy gate, or rule 7b caps. No assignment requests were possible/allowed this
   cycle (Nest request #3483 still unanswered; mastg/layer5 no cream defect;
   sugarlabs cream items have open PRs/claims).
+
+## Cycle 99 evidence (2026-12-28 00:26–00:33Z)
+
+- Re-verified current blocker state on the top maintainer-filed cream defects (not
+  carried over from memory): `apache/dolphinscheduler#18819` still has OPEN PR #18878
+  (assignee kili-tong); `soxoj/maigret#3547` still has OPEN PRs #3663, #3705, #3882;
+  `asyncapi/parser-js` #876→OPEN #1268/#1184, #878→OPEN #1182, #403→OPEN #1135;
+  `kornia/kornia#6791` still has OPEN PR #7100 and is maintainer-reserved;
+  `OWASP/pytm` #397→OPEN #401, #396→OPEN #400, #373 is already fixed by merged PR #392
+  (issue remains open with an earlier claimant comment); `OWASP/wrongsecrets#2845`
+  has maintainer comment "assigned to @shreyapatil22-hub" (s2 acknowledged claim).
+- `OWASP/Nest#3483` assignment request from `sarthakdev143` (`2026-12-25T07:54:17Z`)
+  still has no maintainer reply (latest external comment 2026-12-25T09:29:00Z);
+  `#6333` remains under the Nest assignment gate. Sugarlabs cream issues still have
+  open PRs/acknowledged claims (#1052→#1063/#1082/#1148, #876→#916, #880→#1069,
+  #885→#1067, #1145→#1155, #1046→#1062, #874 acknowledged claim). Layer5 maint pool
+  remains epic #8298 + visual design #4918; mastg maint issues are content/tools/tests
+  (bug-labeled #2376/#2230 carry `TEMPORARILY-BLOCKED-FROM-ASSIGNMENT`).
+- Fresh sweep 00:29Z: still 889 unassigned / 337 maintainer-filed across 23 repos.
+  Zero submissions, zero new assignment requests; no new gate discovered.
