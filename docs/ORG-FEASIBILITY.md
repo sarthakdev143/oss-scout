@@ -1169,3 +1169,53 @@ wording is read and accepted.
   44/44, but no PR/fork branch was pushed and no ledger entry was added
   (cycle 152 zero-submission). The prepared diff also exceeds
   `implementation.maxDiffLines` (200).
+
+## Cycle 153 gate evidence (2026-12-28 21:18Z–)
+
+- **openhab/openhab-core — mandatory DCO sign-off plus explicit
+  real-human-identity/no-AI/no-noreply gate; conflicts with rule-4 identity.**
+  `CONTRIBUTING.md:82–133` requires a DCO sign-off using the contributor's
+  real name and reachable email (no pseudonyms or anonymous contributions).
+  `AGENTS.md:178` says "Use the real human contributor name; do not use AI
+  tools, AI assistant names, GitHub usernames, aliases, placeholder names, or
+  invented identities"; `AGENTS.md:208–209` requires signing off every commit
+  using the contributor's real name and reachable email and says "Do not use
+  an AI identity, pseudonym, placeholder, or GitHub noreply address for the
+  sign-off, and do not guess the contributor's identity." The mandatory
+  rule-4 identity (`sarthakdev143
+  <148764141+sarthakdev143@users.noreply.github.com>`) violates both the
+  noreply and no-pseudonym requirements. Treat openhab/openhab-core like
+  `openhab/openhab-addons` as upstream-identity/sign-off gated until the
+  owner supplies a real sign-off identity/email or relaxes rule 4. Candidate
+  `#5323` was maintainer-filed (`weymann`, `MEMBER`, label `bug`,
+  unassigned, `javax.script.ScriptException: Could not cast DateTimeType`);
+  closed PR `#5329` failed due to missing sign-off and maintainer `wborn`
+  suggested the exact fix in `ScriptInterpreter.xtend`. Not submitted
+  (cycle 153 zero-submission).
+- **DSheirer/sdrtrunk — no CONTRIBUTING/AI policy/sign-off file, but no
+  reproducible cream defect completed within the cycle.** Repository has no
+  `CONTRIBUTING*`, `AGENTS.md`, code-of-conduct, or PR template at
+  `origin/master`; build requires JDK 27 BellSoft with JavaFX
+  (`verifyToolchainJavaFx`), while the local host has JDK 25 and no JavaFX
+  toolchain. Candidate `#2977` (owner `DSheirer`, `OWNER`, label `bug`,
+  unassigned, 0 comments, no timeline entries / xrefs / PRs,
+  `2026-12-13T12:09:59Z`; "web server events view not updating in Firefox or
+  Edge. Calls view does update.") was traced statically: `EventManager`
+  broadcasts snapshots, `LiveHub.attach()` registers the listener,
+  `eventChanged` emits `event.created`/`event.updated`, `eventSaved` emits
+  `event.stored`, `Topic.EVENTS` uses `EVENTS_READ`, `parseFilter` uses
+  `RecordFilters.events`, `EventSearchCriteria.matches` accepts an empty
+  filter, `LiveConnection.sendData` queues events, and `views/events.js`
+  subscribes to `events` and prepends/updates rows. No static root cause or
+  browser-specific defect was found, and browser/JavaFX reproduction was not
+  completed; not chosen. `#3017` (maintainer-filed NPE at
+  `ChannelConfigurationEditor.java:886`) is blocked by OPEN PR `#3063`
+  (P25P2 MAC opcode filter covers ungrouped opcodes). Fresh owner-filed
+  survey reports `#3105` (DGPS signal detected, "no protocol identified" on
+  Add to Playlist) and `#3107` (survey not recognizing signal at certain
+  band limits; forum link only) have 0 comments / 0 timeline refs but require
+  the full JavaFX app plus recorded baseband reproduction; not reproduced.
+  `#1736` is a 2023 owner-filed enhancement ("Investigate options to attempt
+  a retry" on HTTP 503; commenter says server-side; milestone removed
+  2026-12-10), not a cream defect. `#2919` NPE appears likely fixed by
+  merged `#2879` (`e3d4428`). No PR/fork branch/source edit was produced.
