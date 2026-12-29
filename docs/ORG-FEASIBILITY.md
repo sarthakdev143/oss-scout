@@ -1603,3 +1603,24 @@ wording is read and accepted.
   unchanged. Rule 7b slots/cooldowns remain consumed for Neo, kvrocks,
   OpenRefine, dolphinscheduler, sdrtrunk. Zero submissions and zero assignment
   requests; no new gates discovered.
+
+## Gate updates (2026-12-29)
+
+- **`OpenAEV-Platform/openaev` — signed-commit gate.** `CONTRIBUTING.md:61` requires every commit to be signed; no local GPG or SSH signing key is available in the cycle environment. Blocked until a signing key is provisioned or the maintainers explicitly waive the requirement.
+- **`openhab/openhab-core` — DCO identity gate conflicts with workflow identity.** `AGENTS.md:208-209` requires a `Signed-off-by` with the contributor's real name and reachable email, explicitly forbids a GitHub noreply address for the sign-off, and says not to guess identity; `CONTRIBUTING.md:78` requires the sign-off to match git configuration. The workflow's mandatory commit identity is `sarthakdev143 <148764141+sarthakdev143@users.noreply.github.com>`, and no other permitted verified reachable email exists (the public gmail address is the dead predecessor identity and is forbidden by the workflow). This blocks all openhab PRs, including cream defect `#5323`, until the identity issue is resolved or a maintainer accepts noreply.
+- **`openwisp/openwisp-controller` — project-board validation gate.** Issues must be validated on the project board; the available token lacks `read:project`, and a bot auto-closes PRs for unvalidated issues. Do not submit until project-board state is readable or validated.
+- **`kornia/kornia` — maintainer-reserved work.** Respect explicit maintainer reservations: `#6791` is reserved for a maintainer implementation and already has open PR `#7100`; check issue comments/PRs immediately before starting.
+
+## Cycle 15 evidence (2026-12-29 12:17–12:22Z)
+
+- Fresh full paginated sweep at 12:20Z across all 45 allow-listed repo entries:
+  **2052 unassigned eligible / 561 maintainer-filed** (no API errors). Delta since
+  09:15Z: new maintainer-filed `apache/magpie#3661` (MEMBER `KatalKavya96`, `bug`,
+  cream defect) already has OPEN PR `#3663` (s2); `kornia/kornia#6601` has OPEN PR
+  `#7205` and maintainer `ducha-aiki` directed `@nirlep1204` to continue it (s2 +
+  recorded maintainer-only scope); new `OpenAEV-Platform/openaev#10800` (MEMBER
+  `damgouj`, `bug`, performance defect) is blocked by the recorded mandatory
+  signed-commit gate; `neomjs/neo#24785` had a `/claim` comment at 09:54Z and remains
+  under the rule 7b Neo cooldown until `2026-12-30T09:00Z`; `sugarlabs/musicblocks-v4#1046`
+  got only rejected external `/assign` attempts and remains under the recorded
+  signed-commit + assignment gate. No new gates discovered; zero submissions.
