@@ -1696,3 +1696,30 @@ wording is read and accepted.
   maigret and kornia bullets still have OPEN linked PRs or maintainer reservations;
   recorded gates and rule 7b slots/cooldowns unchanged. No new gates discovered;
   zero submissions and zero assignment requests.
+
+## Cycle 26 evidence (2026-12-29 16:10–16:16Z)
+
+- Follow-ups: 0 actionable across `apache/dolphinscheduler#19036` (only
+  non-actionable `boring-cyborg` welcome), `apache/kvrocks#3910` (APPROVED by
+  `git-hulk`/`PragmaTwice`), `OpenRefine#8191` (0/0/0), own-repo PRs 0/0/0.
+  Scheduler tick `16:11:01Z` polled 0 PRs, 0 errors; selection skipped (no LLM
+  host). Assigned-issue search returned `[]`.
+- Fresh full paginated sweep (~16:11–16:16Z): **2057 unassigned eligible / 561
+  maintainer-filed** across all 45 allow-listed repo entries (OWASP 652/189;
+  NewPipe 502/54 after full paging; apache 238/93; openhab 126/15; OpenAEV
+  107/45; mozilla 90/31; sdrtrunk 57/18; asyncapi 56/4; neo 48/48;
+  DependencyTrack 43/14; freeCodeCamp 39/1; OpenRefine 22/18; openwisp 21/8;
+  jenkinsci 18/0; sugarlabs 13/13; layer5 10/2; exchange-core 5/5; kornia 5/1;
+  xerial 3/0; maigret 2/2). No maintainer-filed unassigned item updated since
+  `15:35Z`.
+- Top blockers live-verified: `kornia#6791`→OPEN `#7100`/`#7229` (maintainer
+  `ducha-aiki` updated `#7229` `16:12:50Z`) + maintainer reservation;
+  `apache/magpie#3677`→OPEN `#3679`/`#3680`; `soxoj/maigret#3794`→OPEN `#3935`
+  + active external claims; `OWASP/Nest#6333` assignment gate + pending
+  unanswered `#3483` (`2026-12-25`); `OWASP/wrongsecrets#2845` acknowledged
+  claim; `apache/skywalking#14532/#14523/#14522` fix in non-allow-listed
+  `apache/skywalking-banyandb` (rule 1) + OPEN `#1627`; `openwisp#1478`
+  Anti-AI-Spam validation gate; exchange/graphar/parser-js/pytm/luovell/
+  openwisp links and recorded gates unchanged; rule 7b slots/cooldowns active
+  for kvrocks/dolphinscheduler/OpenRefine/neo/sdrtrunk. Zero submissions and
+  zero assignment requests; no new gates discovered.
