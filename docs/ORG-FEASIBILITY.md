@@ -1574,3 +1574,32 @@ wording is read and accepted.
   unlabeled; DockSec maint pool GSoC/enhancement/docs; recorded gates and rule 7b
   slots/cooldowns unchanged. No new AI/CLA gate found in skywalking docs; zero
   submissions and zero assignment requests.
+
+## Cycle 164 evidence (2026-12-29 09:26–09:32Z)
+
+- **Follow-ups:** 0 actionable. `apache/kvrocks#3910` APPROVED by
+  `git-hulk`/`PragmaTwice`, now `BEHIND`; `OpenRefine#8191` unchanged 0/0/0;
+  `apache/dolphinscheduler#19036` only non-actionable `boring-cyborg` welcome;
+  own-repo PRs (`oss-scout#1`, `doomscroller#3`, `umbra#50`) 0/0/0;
+  `neomjs/neo#25477` merged `09:00:28Z`. Scheduler tick `09:26:32Z` polled 3 PRs
+  (1 state change, 0 errors); selection skipped: no LLM host.
+- **Fresh full sweep 09:26Z:** **2038 unassigned eligible / 561 maintainer-filed**
+  across 45 allow-listed repo entries (OWASP 633/189; NewPipe 504/54; apache
+  233/90; openhab 127/15; OpenAEV 108/45; mozilla 90/31; sdrtrunk 57/18;
+  asyncapi 56/4; neo 52/51; DependencyTrack 43/14; freeCodeCamp 39/1; OpenRefine
+  22/18; openwisp 21/8; jenkinsci 18/0; sugarlabs 13/13; layer5 10/2;
+  exchange-core 5/5; xerial 3/0; kornia 2/1; maigret 2/2). A `since=09:18Z`
+  check found no newly active maintainer-filed unassigned issue.
+- **Top blockers live-verified:** `OWASP/Nest#6333` assignment-gated + pending
+  `#3483` (`2026-12-25`, no maintainer reply within 14d); `openwisp#744`
+  Anti-AI-Spam unvalidated + fix belongs to out-of-allow-list
+  `openwisp/netjsonconfig` (`#448`); `apache/skywalking#14523`/`#14522` →
+  OPEN `apache/skywalking-banyandb#1622` and root cause outside allowed repo;
+  `OWASP/pytm#397`→OPEN `#401`/`#395`, `#396`→OPEN `#400`/`#395` (new comment
+  references external `#429`, rule a); `OpenAEV#10687`/`#10796` signed-commit
+  gate; `graphar#1010`→OPEN `#1053`/`#1082`; `rhino#590` stale (last
+  maintainer 2021-07-05, external "fixed" comment 2026-12-22); exchange,
+  parser-js, maigret, kornia, luovell, wrongsecrets links and recorded gates
+  unchanged. Rule 7b slots/cooldowns remain consumed for Neo, kvrocks,
+  OpenRefine, dolphinscheduler, sdrtrunk. Zero submissions and zero assignment
+  requests; no new gates discovered.
