@@ -6,19 +6,20 @@ Curated showcase of merged external pull requests authored by [@sarthakdev143](h
 
 | Metric | Value |
 |---|---|
-| **Merged PRs** | 9 |
+| **Merged PRs** | 10 |
 | **GSoC Org PRs** | 4 |
 | **Organizations** | 6 |
 | **Repositories** | 7 |
 | **Languages** | JavaScript, TypeScript, Python, Java |
 | **Combined Stars** | 108,650 (108.7k) |
-| **Lines Changed** | `+954 / -105` |
-| **Latest Merge** | 2026-12-28 |
+| **Lines Changed** | `+1,155 / -109` |
+| **Latest Merge** | 2026-12-29 |
 
 ## Merged Pull Requests
 
 | Date | Track | Repository | Language | Stars | Pull Request | Diff |
 |---|---|---|---|---:|---|---|
+| 2026-12-29 | OSS | [neomjs/neo](https://github.com/neomjs/neo) | JavaScript | 3.4k | [#25477 — fix(board): omit generated drag zones from saved config (#25388)](https://github.com/neomjs/neo/pull/25477) | `+201 / -4` · 5 files |
 | 2026-12-28 | OSS | [neomjs/neo](https://github.com/neomjs/neo) | JavaScript | 3.4k | [#25380 — fix(splitter): publish dragged separator value after commit (#25088)](https://github.com/neomjs/neo/pull/25380) | `+100 / -7` · 2 files |
 | 2026-12-25 | OSS | [neomjs/neo](https://github.com/neomjs/neo) | JavaScript | 3.4k | [#24784 — fix(collection): reconcile sorter configs and live instances (#24780)](https://github.com/neomjs/neo/pull/24784) | `+232 / -34` · 3 files |
 | 2026-11-28 | OSS | [neomjs/neo](https://github.com/neomjs/neo) | JavaScript | 3.3k | [#22569 — fix(calendar): week numbers follow the local calendar day and the row's own ISO week (#22387)](https://github.com/neomjs/neo/pull/22569) | `+146 / -14` · 5 files |
@@ -57,6 +58,7 @@ Curated showcase of merged external pull requests authored by [@sarthakdev143](h
 
 **[neomjs/neo](https://github.com/neomjs/neo)** · 3.4k stars · JavaScript — Neo.mjs is a self-evolving software organism: a professional end-to-end AI engineering team whose cross-model swarm inhabits live apps via Neural Link, Activ...
 
+- 2026-12-29 — [#25477: fix(board): omit generated drag zones from saved config (#25388)](https://github.com/neomjs/neo/pull/25477) (`+201 / -4` · 5 files) (closes [#25388](https://github.com/neomjs/neo/issues/25388))
 - 2026-12-28 — [#25380: fix(splitter): publish dragged separator value after commit (#25088)](https://github.com/neomjs/neo/pull/25380) (`+100 / -7` · 2 files) (closes [#25088](https://github.com/neomjs/neo/issues/25088))
 - 2026-12-25 — [#24784: fix(collection): reconcile sorter configs and live instances (#24780)](https://github.com/neomjs/neo/pull/24784) (`+232 / -34` · 3 files) (closes [#24780](https://github.com/neomjs/neo/issues/24780))
 - 2026-11-28 — [#22569: fix(calendar): week numbers follow the local calendar day and the row's own ISO week (#22387)](https://github.com/neomjs/neo/pull/22569) (`+146 / -14` · 5 files)
