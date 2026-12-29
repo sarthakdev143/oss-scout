@@ -1429,3 +1429,42 @@ wording is read and accepted.
   sdrtrunk rule 7b slots/cooldown active; Nest assignment request `#3483`
   pending within 14 days. No new gates discovered; zero submissions and zero
   assignment requests.
+
+## Cycle 160 evidence (2026-12-29 08:36–08:45Z)
+
+- **Pending quality violation cleared:** `DSheirer/sdrtrunk#3108` live-verified
+  `CLOSED` at `2026-12-29T01:29:38Z` with closure note
+  `#issuecomment-8170491297`; issue `#1736` remains authored by `DSheirer`;
+  `docs/daily/VIOLATION-2026-12-29.md` emptied and resolution logged in
+  `docs/daily/2026-12-29.md` Cycle 8.
+- **Follow-ups:** no actionable feedback. `neomjs/neo#25477` new MEMBER comment
+  `neo-gemini-julia` 08:30:35Z verified the regex fix and noted the unrelated
+  `e2e-engine` flake `#24968`; Round 2 pending CI rerun. `apache/kvrocks#3910`
+  approved by `git-hulk`/`PragmaTwice`; `OpenRefine#8191` unchanged;
+  `apache/dolphinscheduler#19036` only non-actionable `boring-cyborg` bot;
+  own-repo PRs no activity.
+- **Fresh full sweep 08:37–08:44Z:** **2039 unassigned eligible / 563
+  maintainer-filed** across 45 allow-listed repo entries (OWASP 632/189;
+  NewPipe 505/55; apache 232/89; openhab 127/15; OpenAEV 108/45; mozilla 90/31;
+  sdrtrunk 57/18; asyncapi 56/4; neo 53/52; DependencyTrack 43/14;
+  freeCodeCamp 39/1; OpenRefine 22/18; openwisp 21/8; jenkinsci 18/0;
+  sugarlabs 14/14; layer5 10/2; exchange-core 5/5; xerial 3/0; kornia 2/1;
+  maigret 2/2).
+- **Top blockers live-verified:** exchange-core `#265`→OPEN `#272`,
+  `#266`→OPEN `#281`, `#248`→OPEN `#284` (maint bugs all covered);
+  `OWASP/Nest#6333` assignment-gated + pending request `#3483` (12-25, no
+  maintainer reply within 14d); `openwisp#1478` Anti-AI-Spam unvalidated
+  (PR `#1483` auto-closed `invalid_unvalidated_issue`, depends on open
+  `openwisp-utils#760`); `OWASP/pytm#397`→`#401`/`#395`, `#396`→`#400`/`#395`;
+  `OWASP/wrongsecrets#2845` assigned/claimed to `@shreyapatil22-hub`;
+  `OWASP/mastg` 77 maint items content/tests/tools or
+  `TEMPORARILY-BLOCKED-FROM-ASSIGNMENT`; `OWASP/DockSec#516` external-filed
+  (`NONE`) + OPEN PR `#518`; `mozilla/rhino#590` stale (maint 2021-07-05);
+  `mozilla/bedrock` maint bugs >180d stale; exchange/graphar/parser-js/maigret/
+  luovell links as prior cycle; `apache/shardingsphere-elasticjob` new
+  `#2665/#2671/#2679/#2751/#2790/#2828/#2829` all assigned to maintainer
+  `linghengqian` (s2); new `apache/magpie#3636` 
+  (`fix(agent-guard): refuse more lines that shells read differently`, MEMBER
+  `potiuk`) lacks any target label (only `backport-to-v0-9-test`), ineligible
+  rule a; rule 7b slots for neo/OpenRefine/kvrocks/dolphinscheduler/sdrtrunk.
+  No new gates discovered; zero submissions and zero assignment requests.
