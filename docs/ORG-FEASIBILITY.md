@@ -1624,3 +1624,22 @@ wording is read and accepted.
   under the rule 7b Neo cooldown until `2026-12-30T09:00Z`; `sugarlabs/musicblocks-v4#1046`
   got only rejected external `/assign` attempts and remains under the recorded
   signed-commit + assignment gate. No new gates discovered; zero submissions.
+
+## Cycle 16 evidence (2026-12-29 12:22–12:30Z)
+
+- Fresh full paginated sweep at ~12:25Z across all 45 allow-listed repo entries:
+  **2053 unassigned eligible / 561 maintainer-filed** (no API errors). Delta vs
+  cycle 15: +`OWASP/DockSec#548` (external report, rule a) and new maintainer-filed
+  `apache/skywalking#14532` (MEMBER `wu-sheng`, `bug, database`, BanyanDB index-mode
+  update contention/lost rows). Root cause and reproductions live in
+  non-allow-listed `apache/skywalking-banyandb` (`pkg/index/native/owner.go`), same
+  rule 1 scope blocker as `#14522`/`#14523`.
+- Live-verified top blockers: `neomjs/neo#24785` (cream `component.Timer` bug;
+  external `/claim` 09:54Z) under rule 7b Neo cooldown from merged `#25477`
+  (`2026-12-29T09:00:28Z`, until `2026-12-30T09:00Z`); `OWASP/Nest#6333`
+  assignment-gated with our pending unanswered `#3483` request (`2026-12-25`);
+  `kornia#6601`→OPEN `#7205` + maintainer direction to `@nirlep1204`; `apache/
+  magpie#3661`→OPEN `#3663`; `OpenAEV#10800` under signed-commit gate; kvrocks,
+  OpenRefine, dolphinscheduler repo slots occupied by our open PRs; exchange-core,
+  graphar, parser-js, maigret, pytm, luovell links unchanged. No new gates
+  discovered; zero submissions and zero assignment requests.
