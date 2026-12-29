@@ -1357,3 +1357,30 @@ wording is read and accepted.
   graphar, kornia, maigret, luovell blockers unchanged. Assignment requests: 0
   (Nest `#3483` pending within 14 days; mastg/layer5 no cream; sugarlabs
   signed-commit gate). Pool 2033 unassigned / 557 maintainer-filed.
+
+## Cycle 158 evidence (2026-12-29 05:10–05:22Z)
+
+- **Pending violation re-cleared:** `docs/daily/VIOLATION-2026-12-29.md`
+  re-populated at 05:08Z (`issue: VIOLATION (self-filed by DSheirer)`); verified
+  `DSheirer/sdrtrunk#3108` remains `CLOSED` at `2026-12-29T01:29:38Z` with the
+  closure note, and emptied the file again.
+- **Follow-ups:** all 7 open PRs authored by `sarthakdev143` checked (issue
+  comments/reviews/inline): only non-actionable `boring-cyborg[bot]` welcome on
+  `apache/dolphinscheduler#19036`; 0 actionable feedback elsewhere.
+- **Fresh full paginated sweep at 05:11–05:15Z:** **2034 unassigned eligible /
+  557 maintainer-filed** across all 45 allow-listed repo entries (NewPipe paged
+  through page 14 to recover 504/54; neo 49/48; all other counts unchanged).
+- **Top blockers live-verified:** exchange-core `#248`→OPEN `#284`,
+  `#265`→OPEN `#272`, `#266`→OPEN `#281` (`#249/#253/#254/#267/#268` closed
+  today); `OWASP/pytm#397`→OPEN `#401`/`#395`, `#396`→OPEN `#400`/`#395`,
+  `#373` fixed by merged `#392`; `OWASP/wrongsecrets#2845` maintainer comment
+  `commjoen` `2026-12-23T07:08:21Z` "assigned to @shreyapatil22-hub";
+  `OpenAEV#10796` cream regression blocked by mandatory signed-commit gate;
+  `kornia#6791`→OPEN `#7100`; graphar `#1003`→`#1027`, `#1000`→`#1098`/`#1129`,
+  `#1010`→`#1082`/`#1053`; parser-js `#403`→`#1135`, `#876`→`#1184`/`#1268`,
+  `#878`→`#1182`; maigret `#3547`→`#3663`/`#3705`/`#3882`, `#3794`→`#3932`/
+  `#3935`; jena `#2402` stale (closed `#2408`), `#2419` stale + OPEN `#4605`;
+  `mozilla/rhino#590` stale (last maintainer `p-bakker` 2021-07-05, only
+  external 2026-12-22 comment); luovell `#1455` claimed + OPEN `#1609`;
+  shardingsphere-elasticjob `#2545` discussion. Recorded gates unchanged; zero
+  submissions and zero assignment requests.
