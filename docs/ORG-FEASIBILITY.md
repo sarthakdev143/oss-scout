@@ -1496,3 +1496,43 @@ wording is read and accepted.
   both URL forms return 200) was assigned to `ansh0014` at 08:48:45Z after their
   08:46:27Z comment — s2 assigned blocker. No assignment requests made; no new
   submissions; ledger stays 3 entries.
+
+## Cycle 162 evidence (2026-12-29 08:55–09:05Z)
+
+- **Pending quality violation cleared:** `DSheirer/sdrtrunk#3108` live-verified `CLOSED`
+  at `2026-12-29T01:29:38Z` with closure note `#issuecomment-8170491297`; issue `#1736`
+  remains `OPEN` authored by `DSheirer`; `docs/daily/VIOLATION-2026-12-29.md` emptied.
+- **Follow-ups:** `neomjs/neo#25477` new MEMBER comment `neo-gemini-julia`
+  `08:30:35Z` verified the tightened assertions, noted unrelated `e2e-engine` flake
+  `#24968`, and will run Round 2 once CI green; live checks 57 `SUCCESS` / 2 `SKIPPED` /
+  0 failing or pending, no action requested. `apache/kvrocks#3910` APPROVED by
+  `git-hulk`/`PragmaTwice`; `OpenRefine#8191` unchanged 0/0/0;
+  `apache/dolphinscheduler#19036` only non-actionable `boring-cyborg` welcome; own-repo
+  PRs 0/0/0. No actionable feedback.
+- **Fresh full sweep 08:56–09:02Z:** **2039 unassigned eligible / 560 maintainer-filed**
+  across 45 allow-listed repo entries (OWASP 635/189; NewPipe 504/54; apache 232/89;
+  openhab 127/15; OpenAEV 108/45; mozilla 90/31; sdrtrunk 57/18; asyncapi 56/4; neo
+  52/51; DependencyTrack 43/14; freeCodeCamp 39/1; OpenRefine 22/18; openwisp 21/8;
+  jenkinsci 18/0; sugarlabs 13/13; layer5 10/2; exchange-core 5/5; xerial 3/0;
+  kornia 2/1; maigret 2/2).
+- **Top blockers live-verified:** exchange-core `#265`→OPEN `#272`,
+  `#266`→OPEN `#281`, `#248`→OPEN `#284` (enhancements `#271`→OPEN `#282`/`#283`);
+  `OWASP/Nest#6333` assignment-gated + pending `#3483` (`2026-12-25`, no maintainer reply
+  within 14d); `openwisp#1478` Anti-AI-Spam unvalidated (PR `#1483` closed unmerged,
+  no project-add; depends on open `openwisp-utils#760`); `OWASP/pytm#397`→`#401`/`#395`,
+  `#396`→`#400`/`#395`, `#373` fixed by merged `#392`; `OWASP/wrongsecrets#2845` assigned
+  to `@shreyapatil22-hub`; `kornia#6791`→OPEN `#7100`; graphar `#1003`→`#1027`,
+  `#1000`→`#1098`/`#1129`, `#1010`→`#1053`/`#1082`; parser-js `#403`→`#1135`,
+  `#876`→`#1184`/`#1268`, `#878`→`#1182`; maigret `#3547`→`#3663`/`#3705`/`#3882`,
+  `#3794`→`#3932`/`#3935`; luovell `#1455` claimed + OPEN `#1609`; jena `#2402` stale,
+  `#2419` stale + OPEN `#4605`; `apache/shardingsphere-elasticjob#2545` discussion.
+- **New today, not eligible (rule a / not maintainer-filed):** DockSec `#522`
+  (`shro-2002`, `CONTRIBUTOR`; bot also says needs maintainer agreement and lands after
+  `#518`, which merged 08:51:40Z), DockSec `#519` (`docksec-maintainer[bot]` QA,
+  `needs-maintainer-review`), DockSec `#466`/`#427`/`#414`/`#501`/`#475`/`#451`/`#393`
+  (`CONTRIBUTOR`/`NONE`); magpie `#3624` (`NONE`); graphar `#1150`/`#1153`/`#1117`
+  (`CONTRIBUTOR`, all linked to open PRs `#1151`/`#1154-1156`/`#1118`); jena `#4590`
+  (`CONTRIBUTOR`, linked OPEN `#4594`); tsfile `#1326`/`#1296`/`#1292` (`CONTRIBUTOR`,
+  linked OPEN `#1331`/`#1307`/`#1308`); skywalking `#14509`/`#14507`/`#14471`
+  (`CONTRIBUTOR`/bot). Recorded gates and rule 7b slots unchanged; zero submissions and
+  zero assignment requests.
