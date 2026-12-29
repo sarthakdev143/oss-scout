@@ -1537,3 +1537,40 @@ wording is read and accepted.
   linked OPEN `#1331`/`#1307`/`#1308`); skywalking `#14509`/`#14507`/`#14471`
   (`CONTRIBUTOR`/bot). Recorded gates and rule 7b slots unchanged; zero submissions and
   zero assignment requests.
+
+## Cycle 163 evidence (2026-12-29 09:06–09:12Z)
+
+- **Pending quality violation cleared:** `DSheirer/sdrtrunk#3108` live-verified
+  `CLOSED` at `2026-12-29T01:29:38Z` with closure note `#issuecomment-8170491297`;
+  issue `#1736` remains authored by `DSheirer` (`OWNER`); re-emptied
+  `docs/daily/VIOLATION-2026-12-29.md` and recorded resolution in daily log.
+- **Follow-ups:** 0 actionable. `apache/kvrocks#3910` APPROVED by
+  `git-hulk`/`PragmaTwice`; `OpenRefine#8191` unchanged 0/0/0;
+  `apache/dolphinscheduler#19036` only non-actionable `boring-cyborg` welcome;
+  own-repo PRs (`oss-scout#1`, `doomscroller#3`, `umbra#50`) 0/0/0;
+  `neomjs/neo#25477` merged `09:00:28Z`.
+- **Fresh full sweep 09:06–09:09Z:** **2039 unassigned eligible / 561 maintainer-filed**
+  across 45 allow-listed repo entries (OWASP 634/189; NewPipe 504/54; apache
+  233/90; openhab 127/15; OpenAEV 108/45; mozilla 90/31; sdrtrunk 57/18; asyncapi
+  56/4; neo 52/51; DependencyTrack 43/14; freeCodeCamp 39/1; OpenRefine 22/18;
+  openwisp 21/8; jenkinsci 18/0; sugarlabs 13/13; layer5 10/2; exchange-core 5/5;
+  xerial 3/0; kornia 2/1; maigret 2/2).
+- **Top blockers live-verified:** new `apache/skywalking#14523` and `#14522`
+  (MEMBER `wu-sheng`, `bug, database`, unassigned, fresh cream performance bugs)
+  have their fix code in `apache/skywalking-banyandb` (`banyand/trace/write_standalone.go`,
+  `pkg/index/native/owner.go`), which is NOT in `repos.allow` (rule 1) -> not
+  fixable in the allow-listed `apache/skywalking` Java repo. `apache/luovell#1455`
+  -> OPEN `#1609`; exchange-core `#265`→OPEN `#272`, `#266`→OPEN `#281`,
+  `#248`→OPEN `#284`; `OWASP/Nest#6333` assignment-gated + pending `#3483`
+  (2026-12-25, no maintainer reply within 14d); `openwisp#1478` Anti-AI-Spam
+  unvalidated; `OWASP/pytm#397` external comment only, still OPEN
+  `#401`/`#395`, `#396`→OPEN `#400`/`#395`; `OWASP/wrongsecrets#2845` assigned
+  to `@shreyapatil22-hub`; `kornia#6791`→OPEN `#7100`; graphar `#1003`→`#1027`,
+  `#1000`→`#1098`/`#1129`, `#1010`→`#1053`/`#1082`; parser-js `#403`→`#1135`,
+  `#876`→`#1184`/`#1268`, `#878`→`#1182`; maigret `#3547`→`#3663`/`#3705`/`#3882`,
+  `#3794`→`#3932`/`#3935`; jena `#2402`/`#2419` stale; magpie `#3636` no target
+  label; `apache/kvrocks` new `#3845`/`#3906`/`#3904`/`#3903` blocked by rule 7b
+  (our OPEN `#3910`); `apache/skywalking#14496` feature / `#14520` external
+  unlabeled; DockSec maint pool GSoC/enhancement/docs; recorded gates and rule 7b
+  slots/cooldowns unchanged. No new AI/CLA gate found in skywalking docs; zero
+  submissions and zero assignment requests.
