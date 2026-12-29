@@ -1643,3 +1643,30 @@ wording is read and accepted.
   OpenRefine, dolphinscheduler repo slots occupied by our open PRs; exchange-core,
   graphar, parser-js, maigret, pytm, luovell links unchanged. No new gates
   discovered; zero submissions and zero assignment requests.
+
+## Cycle 17 evidence (2026-12-29 12:29–12:40Z)
+
+- Fresh full paginated sweep ~12:31Z across all 45 allow-listed repo entries:
+  **2054 unassigned eligible / 561 maintainer-filed** (no API errors); broader
+  label-token sweep (catching `bug :bug:`, `Type: Documentation`, `testing`) found
+  **2122 / 574**. New variant-label maint items were all blocked: `kornia#6319`
+  (body explicitly reserved for maintainer implementation), `kornia#6601`
+  (maintainer `ducha-aiki` directed `@nirlep1204` to continue OPEN `#7205`),
+  `kornia#6791`→OPEN `#7100`; OpenRefine docs under its occupied slot;
+  `openwisp#1317` under project-board gate; `neo` testing items under cooldown;
+  `rhino#1109/#973` stale/features.
+- Live-verified top blockers: `apache/kvrocks#3845` updated today by maintainer
+  `jihuayu` but rule 7b slot occupied by our OPEN `#3910` and OPEN linked
+  `#3870`/`#3871`; `apache/magpie#3661`→OPEN `#3663`; `OWASP/Nest#6333`
+  assignment-gated with pending unanswered `#3483` (`2026-12-25`); OWASP
+  `wrongsecrets#2845` GitHub assignee empty but maintainer `commjoen` commented
+  `assigned to @shreyapatil22-hub` (`2026-12-23`, maintainer-acknowledged claim);
+  `apache/skywalking#14532/#14522/#14523` root cause in non-allow-listed
+  `apache/skywalking-banyandb`; graphar, luovell, parser-js, exchange-core, pytm,
+  maigret, openwisp bullets still have OPEN linked PRs; `rhino#590` only external
+  "cannot reproduce/fixed #2091" comment with no maintainer activity in 180d.
+- Follow-ups: 0 actionable (`apache/kvrocks#3910` approved, BEHIND;
+  `apache/dolphinscheduler#19036` only welcome bot; `OpenRefine#8191` unchanged
+  0/0/0). Scheduler tick `12:30:02Z` polled 0 PRs, 0 state changes, 0 errors.
+  Assigned issues: none. Zero submissions and zero assignment requests; no new
+  gates discovered.
