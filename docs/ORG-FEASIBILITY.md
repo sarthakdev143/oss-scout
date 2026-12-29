@@ -1504,8 +1504,9 @@ wording is read and accepted.
   remains `OPEN` authored by `DSheirer`; `docs/daily/VIOLATION-2026-12-29.md` emptied.
 - **Follow-ups:** `neomjs/neo#25477` new MEMBER comment `neo-gemini-julia`
   `08:30:35Z` verified the tightened assertions, noted unrelated `e2e-engine` flake
-  `#24968`, and will run Round 2 once CI green; live checks 57 `SUCCESS` / 2 `SKIPPED` /
-  0 failing or pending, no action requested. `apache/kvrocks#3910` APPROVED by
+  `#24968`; live checks 57 `SUCCESS` / 2 `SKIPPED` / 0 failing or pending, and the PR
+  merged at `09:00:28Z` (`f0d1f202a5`). No action requested; Neo same-day slot remains
+  consumed (rule 7b). `apache/kvrocks#3910` APPROVED by
   `git-hulk`/`PragmaTwice`; `OpenRefine#8191` unchanged 0/0/0;
   `apache/dolphinscheduler#19036` only non-actionable `boring-cyborg` welcome; own-repo
   PRs 0/0/0. No actionable feedback.
