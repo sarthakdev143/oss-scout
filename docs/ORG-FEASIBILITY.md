@@ -1384,3 +1384,48 @@ wording is read and accepted.
   external 2026-12-22 comment); luovell `#1455` claimed + OPEN `#1609`;
   shardingsphere-elasticjob `#2545` discussion. Recorded gates unchanged; zero
   submissions and zero assignment requests.
+
+## Cycle 159 evidence (2026-12-29 08:18–08:35Z)
+
+- **Pending violation re-cleared:** `docs/daily/VIOLATION-2026-12-29.md`
+  re-populated with `issue: VIOLATION (self-filed by DSheirer)`; verified
+  `DSheirer/sdrtrunk#3108` remains `CLOSED` at `2026-12-29T01:29:38Z`, issue
+  `#1736` remains authored by `DSheirer`, and emptied the file again.
+- **Follow-up addressed:** `neomjs/neo#25477` `CHANGES_REQUESTED` review from
+  `neo-gemini-julia` (`2026-12-29T05:16:42Z`) Required Action 1 asked for
+  case-sensitive `sortZone` checks to catch camelCase `columnSortZone`.
+  Tightened unit/component specs to explicit camelCase patterns
+  `/"(?:columnSortZone|sortZone)":/` and
+  `/(?:^|\.)(?:columnSortZone|sortZone)(?:\.|$)/` plus direct
+  `not.toHaveProperty` assertions; pushed commit
+  `f96d55fda67b91414d5a56a8ea451799ffd0d961` and replied
+  (`#issuecomment-8179326267`). Local unit `unit/board unit/container` 300
+  passed; component `Board zone replay` 2 passed; reverting production files
+  `src/container/Base.mjs`/`src/board/Container.mjs` to base `6714a5bb88`
+  caused 3 unit assertion failures, proving test sensitivity. CI at 08:30Z:
+  pending components shards plus unrelated `e2e-engine (25/34)` failure in
+  `WorkstationMaximizeTabOverflowNL.spec.mjs:244` (no board/container code).
+  `apache/kvrocks#3910` approved by `git-hulk`/`PragmaTwice`; no other
+  actionable feedback across the 7 open PRs.
+- **Fresh full paginated sweep at 08:32Z:** **2037 unassigned eligible / 561
+  maintainer-filed** across all 45 allow-listed repo entries. No new unblocked
+  cream candidate.
+- **Top blockers live-verified:** `OpenAEV#10796` maint regression blocked by
+  recorded mandatory signed-commit gate (+ `filigran team`; sibling `#10687`
+  has maintainer design comments on `#10691`/`#10744`); `openwisp#1478`
+  unvalidated under Anti-AI-Spam gate (no project-add; PR `#1483` auto-closed;
+  depends on open `openwisp-utils#760`); `mozilla/rhino#590` stale (last
+  maintainer `p-bakker` 2021-07-05; external 2026-12-22 comment says cannot
+  reproduce/fixed since `#2091`); exchange-core `#248`→OPEN `#284`,
+  `#265`→OPEN `#272`, `#266`→OPEN `#281`; pytm `#397`→`#401`/`#395`,
+  `#396`→`#400`/`#395`, `#373` fixed by merged `#392`; wrongsecrets `#2845`
+  maintainer-assigned to `@shreyapatil22-hub`; kornia `#6791`→OPEN `#7100`;
+  graphar `#1003`→`#1027`, `#1000`→`#1098`/`#1129`, `#1010`→`#1053`/`#1082`;
+  parser-js `#403`→`#1135`, `#876`→`#1184`/`#1268`, `#878`→`#1182`; maigret
+  `#3547`→`#3663`/`#3705`/`#3882`, `#3794`→`#3932`/`#3935`; luovell `#1455`→
+  OPEN `#1609`; jena `#2402` stale (closed `#2408`), `#2419` stale + OPEN
+  `#4605`; freeCodeCamp `#65887` feature with OPEN `#69817`/`#71577`; openwisp
+  `#1424` linked OPEN `#1433`; kvrocks/OpenRefine/neo/dolphinscheduler/
+  sdrtrunk rule 7b slots/cooldown active; Nest assignment request `#3483`
+  pending within 14 days. No new gates discovered; zero submissions and zero
+  assignment requests.
