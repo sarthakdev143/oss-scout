@@ -1670,3 +1670,29 @@ wording is read and accepted.
   0/0/0). Scheduler tick `12:30:02Z` polled 0 PRs, 0 state changes, 0 errors.
   Assigned issues: none. Zero submissions and zero assignment requests; no new
   gates discovered.
+
+## Cycle 18 evidence (2026-12-29 12:41–12:50Z)
+
+- Follow-ups checked: 0 actionable (`apache/dolphinscheduler#19036` welcome bot
+  only, `MERGEABLE`/`BEHIND`; `apache/kvrocks#3910` approved by two maintainers,
+  `BEHIND`, 0 comments/inline; `OpenRefine#8191` unchanged 0/0/0; own-repo PRs
+  0/0/0). Scheduler tick `12:41:18Z` polled 0 PRs, 0 state changes, 0 errors.
+  Assigned-issue search returned `[]`.
+- Fresh full paginated sweep ~12:42Z across all 45 allow-listed repo entries:
+  **2055 unassigned eligible / 561 maintainer-filed** (no API errors). Broader
+  no-label sweep for maintainer-filed items updated since 2026-11-15 found no new
+  unblocked cream defect. Post-sweep delta since 12:40Z added only
+  `apache/skywalking#14497` (external NONE), `OWASP/DockSec#551` (`CONTRIBUTOR`,
+  not maintainer-filed) and `#501` (external NONE).
+- Live-verified top blockers: new `apache/skywalking#14532` (MEMBER `wu-sheng`,
+  `bug, database`, index-mode update contention/lost rows) has root cause in
+  non-allow-listed `apache/skywalking-banyandb` (`pkg/index/native/owner.go`, OPEN
+  PR `apache/skywalking-banyandb#1627`) — rule 1 scope + s2; new
+  `OpenAEV-Platform/openaev#10800` (MEMBER `damgouj`, `bug, feature-flag`) under the
+  recorded signed-commit gate; `OWASP/Nest#6333` assignment-gated + pending
+  unanswered `#3483` (2026-12-25, within 14 days); `apache/magpie#3661`→OPEN
+  `#3663` (`#2773` no target label); `OWASP/pytm#397` still OPEN `#401`/`#395`
+  (latest 12-29 comment external only); graphar, luovell, parser-js, exchange-core,
+  maigret and kornia bullets still have OPEN linked PRs or maintainer reservations;
+  recorded gates and rule 7b slots/cooldowns unchanged. No new gates discovered;
+  zero submissions and zero assignment requests.
