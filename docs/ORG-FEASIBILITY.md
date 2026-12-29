@@ -1468,3 +1468,31 @@ wording is read and accepted.
   `potiuk`) lacks any target label (only `backport-to-v0-9-test`), ineligible
   rule a; rule 7b slots for neo/OpenRefine/kvrocks/dolphinscheduler/sdrtrunk.
   No new gates discovered; zero submissions and zero assignment requests.
+
+## Cycle 161 evidence (2026-12-29 08:45–08:55Z)
+
+- **Pending violation cleared:** `DSheirer/sdrtrunk#3108` live-verified `CLOSED` at
+  `2026-12-29T01:29:38Z` with closure note `#issuecomment-8170491297`; issue `#1736`
+  remains authored by `DSheirer`; `docs/daily/VIOLATION-2026-12-29.md` emptied.
+- **Follow-ups:** `neomjs/neo#25477` new comment from `neo-gemini-julia`
+  `08:30:35Z` verified the regex fix, noted unrelated `e2e-engine` flake `#24968`,
+  and said Round 2 follows once CI is green; live checks now 55 SUCCESS / 1 SKIPPED /
+  0 pending, no new review. `apache/kvrocks#3910` APPROVED by `git-hulk`/`PragmaTwice`;
+  `OpenRefine#8191` and own-repo PRs unchanged 0/0/0; `apache/dolphinscheduler#19036`
+  only non-actionable `boring-cyborg` welcome. No action needed.
+- **Fresh full sweep 08:47–08:53Z:** **2038 unassigned eligible / 560 maintainer-filed**
+  across 45 allow-listed repo entries. Top blockers live-verified: exchange-core
+  `#265`→OPEN `#272`, `#266`→OPEN `#281`, `#248`→OPEN `#284`; `OWASP/Nest#6333`
+  assignment-gated + pending `#3483` within 14 days; `openwisp#1478` Anti-AI-Spam
+  unvalidated (no project-add; PR `#1483` auto-closed; depends on open
+  `openwisp-utils#760`; cross-ref PR `#1574` closes `#212` not `#1478`);
+  `OWASP/pytm`/`wrongsecrets`, kornia, graphar, parser-js, maigret, luovell, jena,
+  freeCodeCamp and rule 7b slots/cooldowns as prior cycle.
+- **New repo policy read:** `apache/camel-k` `AGENTS.md` permits AI agents with
+  attribution constraints (identify AI + human operator, only unassigned issues,
+  assign to operator before work, request two relevant committers) — no AI ban,
+  no CLA/DCO gate found. New `apache/camel-k#7087` (`squakez`, labels
+  `kind/bug, good first issue`, created 08:42:51Z, URL 503 hypothesis not reproducible:
+  both URL forms return 200) was assigned to `ansh0014` at 08:48:45Z after their
+  08:46:27Z comment — s2 assigned blocker. No assignment requests made; no new
+  submissions; ledger stays 3 entries.
