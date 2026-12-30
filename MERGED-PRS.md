@@ -6,19 +6,20 @@ Curated showcase of merged external pull requests authored by [@sarthakdev143](h
 
 | Metric | Value |
 |---|---|
-| **Merged PRs** | 10 |
-| **GSoC Org PRs** | 4 |
+| **Merged PRs** | 11 |
+| **GSoC Org PRs** | 5 |
 | **Organizations** | 6 |
-| **Repositories** | 7 |
-| **Languages** | JavaScript, TypeScript, Python, Java |
-| **Combined Stars** | 108,650 (108.7k) |
-| **Lines Changed** | `+1,155 / -109` |
-| **Latest Merge** | 2026-12-29 |
+| **Repositories** | 8 |
+| **Languages** | JavaScript, Java, TypeScript, Python |
+| **Combined Stars** | 116,843 (116.8k) |
+| **Lines Changed** | `+1,195 / -127` |
+| **Latest Merge** | 2026-12-30 |
 
 ## Merged Pull Requests
 
 | Date | Track | Repository | Language | Stars | Pull Request | Diff |
 |---|---|---|---|---:|---|---|
+| 2026-12-30 | **GSoC** | [apache/shardingsphere-elasticjob](https://github.com/apache/shardingsphere-elasticjob) | Java | 8.2k | [#2906 — Support multiple cc and bcc recipients in email error handler](https://github.com/apache/shardingsphere-elasticjob/pull/2906) | `+40 / -18` · 5 files |
 | 2026-12-29 | OSS | [neomjs/neo](https://github.com/neomjs/neo) | JavaScript | 3.4k | [#25477 — fix(board): omit generated drag zones from saved config (#25388)](https://github.com/neomjs/neo/pull/25477) | `+201 / -4` · 5 files |
 | 2026-12-28 | OSS | [neomjs/neo](https://github.com/neomjs/neo) | JavaScript | 3.4k | [#25380 — fix(splitter): publish dragged separator value after commit (#25088)](https://github.com/neomjs/neo/pull/25380) | `+100 / -7` · 2 files |
 | 2026-12-25 | OSS | [neomjs/neo](https://github.com/neomjs/neo) | JavaScript | 3.4k | [#24784 — fix(collection): reconcile sorter configs and live instances (#24780)](https://github.com/neomjs/neo/pull/24784) | `+232 / -34` · 3 files |
@@ -31,6 +32,16 @@ Curated showcase of merged external pull requests authored by [@sarthakdev143](h
 | 2026-11-06 | **GSoC** | [OWASP/cve-lite-cli](https://github.com/OWASP/cve-lite-cli) | TypeScript | 806 | [#1534 — fix(cli): reject flag-like --ca-cert value on advisories sync](https://github.com/OWASP/cve-lite-cli/pull/1534) | `+41 / -10` · 2 files |
 
 ## Highlights by Organization
+
+### apache *(GSoC Organization)*
+
+**[apache/shardingsphere-elasticjob](https://github.com/apache/shardingsphere-elasticjob)** · 8.2k stars · Java — Distributed scheduled job
+
+- 2026-12-30 — [#2906: Support multiple cc and bcc recipients in email error handler](https://github.com/apache/shardingsphere-elasticjob/pull/2906) (`+40 / -18` · 5 files) (closes [#2696](https://github.com/apache/shardingsphere-elasticjob/issues/2696))
+
+**[apache/amoro](https://github.com/apache/amoro)** · 1.2k stars · Java — Apache Amoro(incubating) is a Lakehouse management system built on open data lake formats.
+
+- 2026-11-24 — [#4507: [AMORO-4455][flink] Preserve projection and watermark in LogDynamicSource#copy](https://github.com/apache/amoro/pull/4507) (`+72 / -7` · 2 files)
 
 ### OWASP *(GSoC Organization)*
 
@@ -47,12 +58,6 @@ Curated showcase of merged external pull requests authored by [@sarthakdev143](h
 **[kornia/kornia](https://github.com/kornia/kornia)** · 12.4k stars · Python — 🐍 Geometric Computer Vision Library for Spatial AI
 
 - 2026-11-25 — [#6809: fix(enhance): take image_histogram2d's default bandwidth from explicit centers](https://github.com/kornia/kornia/pull/6809) (`+123 / -13` · 3 files)
-
-### apache *(GSoC Organization)*
-
-**[apache/amoro](https://github.com/apache/amoro)** · 1.2k stars · Java — Apache Amoro(incubating) is a Lakehouse management system built on open data lake formats.
-
-- 2026-11-24 — [#4507: [AMORO-4455][flink] Preserve projection and watermark in LogDynamicSource#copy](https://github.com/apache/amoro/pull/4507) (`+72 / -7` · 2 files)
 
 ### neomjs
 
