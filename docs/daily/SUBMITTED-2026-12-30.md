@@ -1,0 +1,1 @@
+- soxoj/maigret https://github.com/soxoj/maigret/pull/3996 831ba77031568c54a907f205b75c82924ee9a69f code+tests https://github.com/soxoj/maigret/issues/3547 maigret/checking.py python -m pytest tests/test_checking.py -k "cert_none_ssl_context or disables_cert_verification" -q
