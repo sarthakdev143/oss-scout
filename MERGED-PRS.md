@@ -6,19 +6,20 @@ Curated showcase of merged external pull requests authored by [@sarthakdev143](h
 
 | Metric | Value |
 |---|---|
-| **Merged PRs** | 11 |
+| **Merged PRs** | 12 |
 | **GSoC Org PRs** | 5 |
-| **Organizations** | 6 |
-| **Repositories** | 8 |
+| **Organizations** | 7 |
+| **Repositories** | 9 |
 | **Languages** | JavaScript, Java, TypeScript, Python |
-| **Combined Stars** | 116,843 (116.8k) |
-| **Lines Changed** | `+1,195 / -127` |
-| **Latest Merge** | 2026-12-30 |
+| **Combined Stars** | 119,547 (119.5k) |
+| **Lines Changed** | `+1,223 / -130` |
+| **Latest Merge** | 2026-12-31 |
 
 ## Merged Pull Requests
 
 | Date | Track | Repository | Language | Stars | Pull Request | Diff |
 |---|---|---|---|---:|---|---|
+| 2026-12-31 | OSS | [exchange-core/exchange-core](https://github.com/exchange-core/exchange-core) | Java | 2.7k | [#294 — fix(orderbook): preserve settlement fields on rejected Direct move](https://github.com/exchange-core/exchange-core/pull/294) | `+28 / -3` · 2 files |
 | 2026-12-30 | **GSoC** | [apache/shardingsphere-elasticjob](https://github.com/apache/shardingsphere-elasticjob) | Java | 8.2k | [#2906 — Support multiple cc and bcc recipients in email error handler](https://github.com/apache/shardingsphere-elasticjob/pull/2906) | `+40 / -18` · 5 files |
 | 2026-12-29 | OSS | [neomjs/neo](https://github.com/neomjs/neo) | JavaScript | 3.4k | [#25477 — fix(board): omit generated drag zones from saved config (#25388)](https://github.com/neomjs/neo/pull/25477) | `+201 / -4` · 5 files |
 | 2026-12-28 | OSS | [neomjs/neo](https://github.com/neomjs/neo) | JavaScript | 3.4k | [#25380 — fix(splitter): publish dragged separator value after commit (#25088)](https://github.com/neomjs/neo/pull/25380) | `+100 / -7` · 2 files |
@@ -79,5 +80,11 @@ Curated showcase of merged external pull requests authored by [@sarthakdev143](h
 **[TabularisDB/tabularis](https://github.com/TabularisDB/tabularis)** · 5.6k stars · TypeScript — Open-source desktop SQL workspace with 3 built-in database drivers and 29 shipped driver plugins, including SQL Server, DuckDB, ClickHouse and Redis. Built-i...
 
 - 2026-11-17 — [#1597: fix(plugins): resolve native Windows ARM64 assets as win-arm64](https://github.com/TabularisDB/tabularis/pull/1597) (`+26 / -3` · 2 files)
+
+### exchange-core
+
+**[exchange-core/exchange-core](https://github.com/exchange-core/exchange-core)** · 2.7k stars · Java — Ultra-fast matching engine written in Java based on LMAX Disruptor, Eclipse Collections, Real Logic Agrona, OpenHFT, LZ4 Java, and Adaptive Radix Trees.
+
+- 2026-12-31 — [#294: fix(orderbook): preserve settlement fields on rejected Direct move](https://github.com/exchange-core/exchange-core/pull/294) (`+28 / -3` · 2 files) (closes [#290](https://github.com/exchange-core/exchange-core/issues/290))
 
 *Automatically maintained by [ops/update-merged-prs.py](ops/update-merged-prs.py) via [.github/workflows/daily-ops.yml](.github/workflows/daily-ops.yml).*
