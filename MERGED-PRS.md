@@ -6,19 +6,20 @@ Curated showcase of merged external pull requests authored by [@sarthakdev143](h
 
 | Metric | Value |
 |---|---|
-| **Merged PRs** | 12 |
-| **GSoC Org PRs** | 5 |
+| **Merged PRs** | 13 |
+| **GSoC Org PRs** | 6 |
 | **Organizations** | 7 |
-| **Repositories** | 9 |
-| **Languages** | JavaScript, Java, TypeScript, Python |
-| **Combined Stars** | 119,547 (119.5k) |
-| **Lines Changed** | `+1,223 / -130` |
+| **Repositories** | 10 |
+| **Languages** | JavaScript, Java, TypeScript, C++, Python |
+| **Combined Stars** | 124,096 (124.1k) |
+| **Lines Changed** | `+1,298 / -134` |
 | **Latest Merge** | 2026-12-31 |
 
 ## Merged Pull Requests
 
 | Date | Track | Repository | Language | Stars | Pull Request | Diff |
 |---|---|---|---|---:|---|---|
+| 2026-12-31 | **GSoC** | [apache/kvrocks](https://github.com/apache/kvrocks) | C++ | 4.5k | [#3910 — fix(commands): propagate non-NotFound errors from expire commands](https://github.com/apache/kvrocks/pull/3910) | `+75 / -4` · 2 files |
 | 2026-12-31 | OSS | [exchange-core/exchange-core](https://github.com/exchange-core/exchange-core) | Java | 2.7k | [#294 — fix(orderbook): preserve settlement fields on rejected Direct move](https://github.com/exchange-core/exchange-core/pull/294) | `+28 / -3` · 2 files |
 | 2026-12-30 | **GSoC** | [apache/shardingsphere-elasticjob](https://github.com/apache/shardingsphere-elasticjob) | Java | 8.2k | [#2906 — Support multiple cc and bcc recipients in email error handler](https://github.com/apache/shardingsphere-elasticjob/pull/2906) | `+40 / -18` · 5 files |
 | 2026-12-29 | OSS | [neomjs/neo](https://github.com/neomjs/neo) | JavaScript | 3.4k | [#25477 — fix(board): omit generated drag zones from saved config (#25388)](https://github.com/neomjs/neo/pull/25477) | `+201 / -4` · 5 files |
@@ -39,6 +40,10 @@ Curated showcase of merged external pull requests authored by [@sarthakdev143](h
 **[apache/shardingsphere-elasticjob](https://github.com/apache/shardingsphere-elasticjob)** · 8.2k stars · Java — Distributed scheduled job
 
 - 2026-12-30 — [#2906: Support multiple cc and bcc recipients in email error handler](https://github.com/apache/shardingsphere-elasticjob/pull/2906) (`+40 / -18` · 5 files) (closes [#2696](https://github.com/apache/shardingsphere-elasticjob/issues/2696))
+
+**[apache/kvrocks](https://github.com/apache/kvrocks)** · 4.5k stars · C++ — Apache Kvrocks is a distributed key value NoSQL database that uses RocksDB as storage engine and is compatible with Redis protocol.
+
+- 2026-12-31 — [#3910: fix(commands): propagate non-NotFound errors from expire commands](https://github.com/apache/kvrocks/pull/3910) (`+75 / -4` · 2 files) (closes [#3903](https://github.com/apache/kvrocks/issues/3903))
 
 **[apache/amoro](https://github.com/apache/amoro)** · 1.2k stars · Java — Apache Amoro(incubating) is a Lakehouse management system built on open data lake formats.
 
