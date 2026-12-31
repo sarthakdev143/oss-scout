@@ -1723,3 +1723,23 @@ wording is read and accepted.
   openwisp links and recorded gates unchanged; rule 7b slots/cooldowns active
   for kvrocks/dolphinscheduler/OpenRefine/neo/sdrtrunk. Zero submissions and
   zero assignment requests; no new gates discovered.
+
+## Gate updates (2026-12-31)
+
+- **`OWASP/DockSec` — assignment-gated.** `AGENTS.md`: "Work only on an issue
+  that is assigned to you, and link it in the PR." `CONTRIBUTING.md` workflow
+  requires "Get Assigned to Issue" before resolving. Triage bot on `#559`
+  (`2026-12-29`) also asks contributors to wait for a maintainer on open
+  design questions before opening a PR. Maintainer-filed pool is
+  GSoC/feature/docs only (`#262`, `#279`, `#256`, `#287`, `#288`); the cream
+  `#559` (Trivy image secrets dropped) is external-filed (`CONTRIBUTOR`), so
+  not eligible under rule a and no assignment request was made. Do not open
+  unassigned PRs there.
+- **`kornia/kornia-rs` — unattended-agent prohibition + assignment gate.**
+  `AI_POLICY.md` section 3: "An agent opens a pull request, issue or comment
+  only when a named human started that task and is the submitter. Unattended
+  agents do not post in Kornia repositories." Section 6 / `CONTRIBUTING.md`
+  also require the issue to be assigned by a core maintainer (or their agent)
+  before work. `AGENTS.md` requires reading `.claude/skills` first. Treat the
+  repo as blocked for unattended autonomy; `#2165` (kl_divergence NaN) is also
+  external-filed (`CONTRIBUTOR`), not maintainer-filed.
