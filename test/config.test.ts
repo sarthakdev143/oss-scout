@@ -3,6 +3,7 @@ import { existsSync, mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:
 import { homedir, tmpdir } from "node:os"
 import { join, resolve } from "node:path"
 import { CONFIG_FILENAME, deepMerge, loadConfig } from "../src/config/load.ts"
+import { PACKAGE_ROOT } from "../src/util/paths.ts"
 import {
   ALLOW_CUSTOM_GITHUB_API_ENV,
   ConfigError,
@@ -457,5 +458,26 @@ describe("github token / API host restrictions", () => {
     for (const u of ["http://api.github.com", "https://api.github.com/x", "https://api.github.com?x=1", "not a url", "https://github.com"]) {
       expect(`${u}:${isDefaultGithubApiUrl(u)}`).toBe(`${u}:false`)
     }
+  })
+})
+
+// ---------------------------------------------------------------------------
+// example config (T4: the example covers every top-level config key)
+// ---------------------------------------------------------------------------
+
+describe("example config", () => {
+  test("oss-scout.config.example.json loads (config keys agree with the schema)", () => {
+    const file = join(PACKAGE_ROOT, "oss-scout.config.example.json")
+    const loaded = loadConfig({ directory: process.cwd(), explicitPath: file, env: {} })
+    expect(loaded.file).toBe(file)
+    expect(loaded.config.mode).toBe("dry-run")
+    expect(loaded.config.autoApprove).toBe(true)
+    expect(loaded.config.homeDirectory).toBeDefined()
+    expect(loaded.config.github).toBeDefined()
+    expect(loaded.config.discovery).toBeDefined()
+    expect(loaded.config.issues).toBeDefined()
+    expect(loaded.config.followup).toBeDefined()
+    expect(loaded.config.scheduler).toBeDefined()
+    expect(loaded.config.logging).toBeDefined()
   })
 })

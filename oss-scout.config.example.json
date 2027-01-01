@@ -39,5 +39,51 @@
   },
   "disclosure": {
     "line": "Prepared with AI assistance; reviewed and tested by me."
+  },
+  "autoApprove": true,
+  "homeDirectory": null,
+  "github": {
+    "tokenEnv": "GITHUB_TOKEN",
+    "writeTokenEnv": "OSS_SCOUT_WRITE_TOKEN",
+    "apiBaseUrl": "https://api.github.com",
+    "apiVersion": "2022-11-28",
+    "concurrency": 1,
+    "minWriteIntervalMs": 1500
+  },
+  "discovery": {
+    "fromDependencies": true,
+    "fromSearch": true,
+    "intervalHours": 24,
+    "maxOwnRepos": 30,
+    "maxNewReposPerRun": 40,
+    "searchPushedWithinDays": 60,
+    "searchResultsPerQuery": 20,
+    "includeDevDependencies": false
+  },
+  "issues": {
+    "labels": ["good first issue", "help wanted", "bug", "confirmed", "documentation", "docs", "tests", "testing"],
+    "excludeLabels": ["wontfix", "won't fix", "invalid", "duplicate", "question", "discussion", "needs design", "needs-design", "rfc", "proposal", "breaking", "blocked", "on hold", "needs decision", "needs triage", "security"],
+    "staleAfterDays": 180,
+    "maxComments": 15,
+    "minScore": 0.5,
+    "maxCandidatesPerRepo": 15
+  },
+  "followup": {
+    "enabled": true,
+    "pollIntervalMinutes": 60,
+    "draftReplies": true,
+    "draftFixes": true,
+    "model": null
+  },
+  "scheduler": {
+    "autostart": true,
+    "tickSeconds": 60,
+    "backoffBaseSeconds": 60,
+    "backoffMaxSeconds": 21600,
+    "leaseSeconds": 300
+  },
+  "logging": {
+    "level": "info",
+    "console": false
   }
 }
