@@ -163,3 +163,14 @@ wording is read and accepted.
   - `asyncapi/parser-js` (50% merge, TypeScript, clean `CONTRIBUTING.md`)
   - `openwisp/openwisp-controller` (59% merge, Python, `AGENTS.md` project guide)
   - `apache/dolphinscheduler` (53% merge, Java, `AGENTS.md` project guide)
+
+## New gate found (2027-01-01): sugarlabs/musicblocks-v4
+
+- **PROHIBITED for autonomous use without explicit human approval (assignment + approval).**
+  `CONTRIBUTING.md` "AI coding agents" requires contributors using an AI agent to follow
+  `AGENTS.md`. `AGENTS.md` requires working only on an issue assigned to the user, forbids
+  committing, pushing or opening a pull request without explicit approval from the user, and
+  forbids posting comments, reviews or `/assign` on GitHub on the user's behalf without approval.
+  Therefore neither an unsolicited PR nor an s2b assignment request is allowed. All current cream
+  candidates also have OPEN linked PRs. The owner should add `sugarlabs/musicblocks-v4` to
+  `repos.deny`; do not submit there until a human explicitly approves and supervises the work.
