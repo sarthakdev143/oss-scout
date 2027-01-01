@@ -1,0 +1,1 @@
+- neomjs/neo https://github.com/neomjs/neo/pull/25615 d4b1c99eb5152d965d0dfcc5db72d7a2672d9e8a code+tests https://github.com/neomjs/neo/issues/25609 src/timeline/Column.mjs npm run test-unit -- test/playwright/unit/timeline/Column.spec.mjs test/playwright/unit/gantt/Container.spec.mjs test/playwright/unit/scheduler/Container.spec.mjs
