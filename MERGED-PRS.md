@@ -6,19 +6,20 @@ Curated showcase of merged external pull requests authored by [@sarthakdev143](h
 
 | Metric | Value |
 |---|---|
-| **Merged PRs** | 13 |
+| **Merged PRs** | 14 |
 | **GSoC Org PRs** | 6 |
 | **Organizations** | 7 |
 | **Repositories** | 10 |
 | **Languages** | JavaScript, Java, TypeScript, C++, Python |
 | **Combined Stars** | 124,096 (124.1k) |
-| **Lines Changed** | `+1,298 / -134` |
-| **Latest Merge** | 2026-12-31 |
+| **Lines Changed** | `+1,537 / -140` |
+| **Latest Merge** | 2027-01-01 |
 
 ## Merged Pull Requests
 
 | Date | Track | Repository | Language | Stars | Pull Request | Diff |
 |---|---|---|---|---:|---|---|
+| 2027-01-01 | OSS | [neomjs/neo](https://github.com/neomjs/neo) | JavaScript | 3.4k | [#25615 — fix(gantt): keep empty-track drag-create in subclasses (#25609)](https://github.com/neomjs/neo/pull/25615) | `+239 / -6` · 6 files |
 | 2026-12-31 | **GSoC** | [apache/kvrocks](https://github.com/apache/kvrocks) | C++ | 4.5k | [#3910 — fix(commands): propagate non-NotFound errors from expire commands](https://github.com/apache/kvrocks/pull/3910) | `+75 / -4` · 2 files |
 | 2026-12-31 | OSS | [exchange-core/exchange-core](https://github.com/exchange-core/exchange-core) | Java | 2.7k | [#294 — fix(orderbook): preserve settlement fields on rejected Direct move](https://github.com/exchange-core/exchange-core/pull/294) | `+28 / -3` · 2 files |
 | 2026-12-30 | **GSoC** | [apache/shardingsphere-elasticjob](https://github.com/apache/shardingsphere-elasticjob) | Java | 8.2k | [#2906 — Support multiple cc and bcc recipients in email error handler](https://github.com/apache/shardingsphere-elasticjob/pull/2906) | `+40 / -18` · 5 files |
@@ -69,6 +70,7 @@ Curated showcase of merged external pull requests authored by [@sarthakdev143](h
 
 **[neomjs/neo](https://github.com/neomjs/neo)** · 3.4k stars · JavaScript — Neo.mjs is a self-evolving software organism: a professional end-to-end AI engineering team whose cross-model swarm inhabits live apps via Neural Link, Activ...
 
+- 2027-01-01 — [#25615: fix(gantt): keep empty-track drag-create in subclasses (#25609)](https://github.com/neomjs/neo/pull/25615) (`+239 / -6` · 6 files) (closes [#25609](https://github.com/neomjs/neo/issues/25609))
 - 2026-12-29 — [#25477: fix(board): omit generated drag zones from saved config (#25388)](https://github.com/neomjs/neo/pull/25477) (`+201 / -4` · 5 files) (closes [#25388](https://github.com/neomjs/neo/issues/25388))
 - 2026-12-28 — [#25380: fix(splitter): publish dragged separator value after commit (#25088)](https://github.com/neomjs/neo/pull/25380) (`+100 / -7` · 2 files) (closes [#25088](https://github.com/neomjs/neo/issues/25088))
 - 2026-12-25 — [#24784: fix(collection): reconcile sorter configs and live instances (#24780)](https://github.com/neomjs/neo/pull/24784) (`+232 / -34` · 3 files) (closes [#24780](https://github.com/neomjs/neo/issues/24780))
