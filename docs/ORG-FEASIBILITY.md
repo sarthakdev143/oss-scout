@@ -174,3 +174,19 @@ wording is read and accepted.
   Therefore neither an unsolicited PR nor an s2b assignment request is allowed. All current cream
   candidates also have OPEN linked PRs. The owner should add `sugarlabs/musicblocks-v4` to
   `repos.deny`; do not submit there until a human explicitly approves and supervises the work.
+
+## Gate confirmed (2027-01-02): openwisp/openwisp-controller
+
+- **Validated-issue board + Anti-AI-Spam gate.** `CONTRIBUTING.rst` points to the OpenWISP
+  contribution guidelines, which state that contributors who are not OpenWISP org members or repo
+  collaborators must only open PRs for issues validated by maintainers. An issue is validated only
+  when it is open and added to either the OpenWISP Contributor's Board (project 42) or the OpenWISP
+  Priorities for next releases board (project 37). The linked Anti-AI-Spam Policy explicitly lists
+  "unsolicited or unvalidated pull requests" as a violation. Open issue `#1478` (cream REST bug:
+  `Template.clean()` corrections land one write late) has no `added_to_project_v2` timeline events
+  and an external contributor comment confirms it is on neither board, so it is unvalidated and
+  blocked. Open issues `#744`, `#864`, and `#1428` are on a board but have open linked PRs / blocked
+  status; `#1396`, `#1419`, `#1424` have no board entry (and `#1424` also has open PR `#1433`).
+  Evidence: https://openwisp.io/docs/dev/developer/contributing.html and
+  https://openwisp.io/docs/dev/general/code-of-conduct.html#anti-ai-spam-policy; live issue check
+  2027-01-02.
