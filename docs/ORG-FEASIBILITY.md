@@ -190,3 +190,16 @@ wording is read and accepted.
   Evidence: https://openwisp.io/docs/dev/developer/contributing.html and
   https://openwisp.io/docs/dev/general/code-of-conduct.html#anti-ai-spam-policy; live issue check
   2027-01-02.
+
+## Gate confirmed (2027-01-02): openhab/openhab-core
+
+- **Mandatory DCO sign-off identity gate.** `CONTRIBUTING.md` requires a `Signed-off-by:` trailer
+  using the contributor's real name ("no pseudonyms or anonymous contributions"), and `AGENTS.md`
+  (Commits) explicitly requires sign-off with the contributor's real name and a reachable email
+  address and says: "Do not use an AI identity, pseudonym, placeholder, or GitHub noreply address
+  for the sign-off." Our mandatory contributor identity is
+  `sarthakdev143 <148764141+sarthakdev143@users.noreply.github.com>`, so no commit can satisfy both
+  the repo policy and the identity rule. Open issue `#5323` (cream cast bug: `NULL` cast failure
+  reports a stale post-update `DateTimeType` value because the cast target is evaluated twice;
+  attempted PR `#5329` was closed unmerged solely for missing sign-off) is therefore blocked; do
+  not submit until a human resolves the identity/sign-off conflict.
