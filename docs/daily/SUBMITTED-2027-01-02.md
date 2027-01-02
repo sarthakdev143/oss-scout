@@ -1,0 +1,1 @@
+- neomjs/neo https://github.com/neomjs/neo/pull/25725 510199a21bc438935f4a6ef05f82c3b6ec573ffc code+tests https://github.com/neomjs/neo/issues/25697 src/chat/part/Interrupt.mjs npm run test-components -- test/playwright/component/chat/Container.spec.mjs test/playwright/component/chat/part/Interrupt.spec.mjs test/playwright/component/chat/InterruptFocus.spec.mjs
