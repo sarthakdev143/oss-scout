@@ -6,19 +6,20 @@ Curated showcase of merged external pull requests authored by [@sarthakdev143](h
 
 | Metric | Value |
 |---|---|
-| **Merged PRs** | 14 |
+| **Merged PRs** | 15 |
 | **GSoC Org PRs** | 6 |
 | **Organizations** | 7 |
 | **Repositories** | 10 |
 | **Languages** | JavaScript, Java, TypeScript, C++, Python |
-| **Combined Stars** | 124,096 (124.1k) |
-| **Lines Changed** | `+1,537 / -140` |
-| **Latest Merge** | 2027-01-01 |
+| **Combined Stars** | 124,098 (124.1k) |
+| **Lines Changed** | `+2,575 / -140` |
+| **Latest Merge** | 2027-01-02 |
 
 ## Merged Pull Requests
 
 | Date | Track | Repository | Language | Stars | Pull Request | Diff |
 |---|---|---|---|---:|---|---|
+| 2027-01-02 | OSS | [neomjs/neo](https://github.com/neomjs/neo) | JavaScript | 3.4k | [#25725 — fix(chat): hand interrupt focus to the transcript (#25697)](https://github.com/neomjs/neo/pull/25725) | `+1038 / -0` · 2 files |
 | 2027-01-01 | OSS | [neomjs/neo](https://github.com/neomjs/neo) | JavaScript | 3.4k | [#25615 — fix(gantt): keep empty-track drag-create in subclasses (#25609)](https://github.com/neomjs/neo/pull/25615) | `+239 / -6` · 6 files |
 | 2026-12-31 | **GSoC** | [apache/kvrocks](https://github.com/apache/kvrocks) | C++ | 4.5k | [#3910 — fix(commands): propagate non-NotFound errors from expire commands](https://github.com/apache/kvrocks/pull/3910) | `+75 / -4` · 2 files |
 | 2026-12-31 | OSS | [exchange-core/exchange-core](https://github.com/exchange-core/exchange-core) | Java | 2.7k | [#294 — fix(orderbook): preserve settlement fields on rejected Direct move](https://github.com/exchange-core/exchange-core/pull/294) | `+28 / -3` · 2 files |
@@ -70,6 +71,7 @@ Curated showcase of merged external pull requests authored by [@sarthakdev143](h
 
 **[neomjs/neo](https://github.com/neomjs/neo)** · 3.4k stars · JavaScript — Neo.mjs is a self-evolving software organism: a professional end-to-end AI engineering team whose cross-model swarm inhabits live apps via Neural Link, Activ...
 
+- 2027-01-02 — [#25725: fix(chat): hand interrupt focus to the transcript (#25697)](https://github.com/neomjs/neo/pull/25725) (`+1038 / -0` · 2 files) (closes [#25697](https://github.com/neomjs/neo/issues/25697))
 - 2027-01-01 — [#25615: fix(gantt): keep empty-track drag-create in subclasses (#25609)](https://github.com/neomjs/neo/pull/25615) (`+239 / -6` · 6 files) (closes [#25609](https://github.com/neomjs/neo/issues/25609))
 - 2026-12-29 — [#25477: fix(board): omit generated drag zones from saved config (#25388)](https://github.com/neomjs/neo/pull/25477) (`+201 / -4` · 5 files) (closes [#25388](https://github.com/neomjs/neo/issues/25388))
 - 2026-12-28 — [#25380: fix(splitter): publish dragged separator value after commit (#25088)](https://github.com/neomjs/neo/pull/25380) (`+100 / -7` · 2 files) (closes [#25088](https://github.com/neomjs/neo/issues/25088))
